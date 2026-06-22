@@ -1,0 +1,243 @@
+{
+  "metadata": {
+    "package_name": "com.pavelkozemirov.guesstheartist",
+    "app_name": "Learn Art History & Painting",
+    "rating": 4.5255475,
+    "rating_count": 23647,
+    "review_count": 320,
+    "installs": "1,000,000+",
+    "category": "Education",
+    "developer": "Artly.",
+    "description": "Improve your knowledge of visual art history. Learn the Western art history. Study the basics of Impressionism, Modernism, Renaissance etc. Guess who is the artist of masterpiece in a quiz!\r\n\r\n\"Artly\" is a fascinating intellectual game, museum and art gallery. You can recognize the paintings of great artists, as well as test your erudition and strengthen your knowledge of culture. As you progress through the art quiz levels, masterpieces will be less popular. \r\n\r\nFollowing topics in the app:\r\n\u2022 ",
+    "icon_url": "https://play-lh.googleusercontent.com/qYTRZ8iTLFynhg2C6VGiWl7QTbv0-yxXkHfT91JYBcGHX7Kc-vlK7n1Z2d1tX6zp6g",
+    "content_rating": "Teen",
+    "updated": 1755180939,
+    "version": "2.42.0",
+    "min_android": ""
+  },
+  "review_analysis": {
+    "categories": {
+      "crashes": {
+        "review_count": 2,
+        "verified_count": 2,
+        "keyword_count": 0,
+        "keyword_candidate_count": 2,
+        "reviews": [
+          {
+            "content": "The app does not work. I installed it. The app then advises me to use the assistant and then hangs. My phone is a new Oppo Reno running Android 11. No other app I have tried fails to work.",
+            "score": 1,
+            "thumbsUpCount": 1,
+            "keyword": "hangs",
+            "llm_reason": "The review says the app \u201changs\u201d after advising to use the assistant, indicating it becomes unresponsive/stops working unexpectedly.",
+            "llm_verified": true
+          },
+          {
+            "content": "There's a bug, I just passed some levels and for some reasons when I press \"My profile\" it closes itself. Please fix it, otherwise I really enjoy this app.",
+            "score": 3,
+            "thumbsUpCount": 7,
+            "keyword": "closes itself",
+            "llm_reason": "User reports the app closes itself when pressing \u201cMy profile,\u201d indicating an unexpected app termination rather than a figurative use of \u201cbug/crash.\u201d",
+            "llm_verified": true
+          }
+        ],
+        "aj_also_flagged": false,
+        "aj_check_classes": [],
+        "crash_data_confirms": true,
+        "corroborated": true,
+        "evidence": [
+          "DroidBot recorded 11 crash/ANR events in logcat"
+        ]
+      },
+      "accessibility": {
+        "review_count": 2,
+        "verified_count": 1,
+        "keyword_count": 1,
+        "keyword_candidate_count": 2,
+        "reviews": [
+          {
+            "content": "This app is great but the images of the art have to be at least HD. Whoever is trying to observe need to zoom in and with the current state of it, it's all blurry with zooming just twice.",
+            "score": 5,
+            "thumbsUpCount": 11,
+            "keyword": "zoom in",
+            "llm_reason": "The reviewer says the images are blurry when zooming in, requiring zoom to observe\u2014an issue affecting visual readability/clarity.",
+            "llm_verified": true
+          },
+          {
+            "content": "enjoying this app. you can even zoom into the works and get some details. Gamification is a plus",
+            "score": 4,
+            "thumbsUpCount": 1,
+            "keyword": "zoom in",
+            "llm_verified": false
+          }
+        ],
+        "aj_also_flagged": true,
+        "aj_check_classes": [
+          "ItemTypeLabelCheck",
+          "TouchTargetSizeCheck",
+          "ImageContrastCheck",
+          "TextContrastCheck",
+          "SpeakableTextPresentCheck"
+        ],
+        "crash_data_confirms": false,
+        "corroborated": true,
+        "evidence": [
+          "App Judge found 63 related issues algorithmically"
+        ]
+      },
+      "content_quality": {
+        "review_count": 3,
+        "verified_count": 1,
+        "keyword_count": 2,
+        "keyword_candidate_count": 5,
+        "reviews": [
+          {
+            "content": "No information initially about premium subscription or any subscription at all. Very misleading.",
+            "score": 2,
+            "thumbsUpCount": 1,
+            "keyword": "misleading",
+            "llm_reason": "The reviewer says there was no initial information about the premium subscription, calling it misleading\u2014this is about clarity of information provided to users (content/information usefulness), not navigation or visual design.",
+            "llm_verified": true
+          },
+          {
+            "content": "3 stars for misleading description. The app is excellent for what it is and what it does. Premium for 1 year 7.99, gave me unlimited access to using this as a bunch of flashcards. That's it. You can learn & test the art piece vs the artist, the artpiece vs the art epoch, the artist vs the art style, etc associations. If you want to read about all these, you can - just not in this app.",
+            "score": 3,
+            "thumbsUpCount": 125,
+            "keyword": "misleading",
+            "llm_verified": false
+          },
+          {
+            "content": "Application is very helpful also interesting,self upgrading, regards to creators with little suggestion : would like to have application same like Artly but instead of history of Art would be nice to create history of music with name Musicly \ud83d\ude0a Happy new year \ud83c\udf8a\ud83c\udf89",
+            "score": 5,
+            "thumbsUpCount": 1,
+            "keyword": "very helpful",
+            "llm_verified": false
+          }
+        ],
+        "aj_also_flagged": false,
+        "aj_check_classes": [],
+        "crash_data_confirms": false,
+        "corroborated": false,
+        "evidence": []
+      },
+      "visual_design": {
+        "review_count": 3,
+        "verified_count": 0,
+        "keyword_count": 3,
+        "keyword_candidate_count": 8,
+        "reviews": [
+          {
+            "content": "This app shows and explains paintings throughout history. super educational and beautiful. without it I for sure wouldn't be exposed to these works of art. it also gives you a little insight to the artists and the stories behind the paintings. I'm glad I tripped over this app and super Super greatful that I downloaded it!!! Thanks to the creator, or creators. excellent idea!!!",
+            "score": 5,
+            "thumbsUpCount": 76,
+            "keyword": "beautiful",
+            "llm_verified": false
+          },
+          {
+            "content": "This app is great.. At worst, one is spending their time looking at beautiful art. I've only just started and am already finding artists (new to me) that I want to learn more about.",
+            "score": 4,
+            "thumbsUpCount": 17,
+            "keyword": "beautiful",
+            "llm_verified": false
+          },
+          {
+            "content": "A beautiful working museum. I have loved and learned do much from. you. Bravo Art's team! I may buy this one! Thanks \ud83d\ude0a so much!",
+            "score": 5,
+            "thumbsUpCount": 6,
+            "keyword": "beautiful",
+            "llm_verified": false
+          }
+        ],
+        "aj_also_flagged": false,
+        "aj_check_classes": [],
+        "crash_data_confirms": false,
+        "corroborated": false,
+        "evidence": []
+      },
+      "navigation_clarity": {
+        "review_count": 3,
+        "verified_count": 1,
+        "keyword_count": 2,
+        "keyword_candidate_count": 9,
+        "reviews": [
+          {
+            "content": "very difficult to navigate and cannot log in",
+            "score": 1,
+            "thumbsUpCount": 1,
+            "keyword": "difficult to navigate",
+            "llm_reason": "The reviewer explicitly says the app is \"very difficult to navigate,\" indicating difficulty finding/using the app\u2019s screens.",
+            "llm_verified": true
+          },
+          {
+            "content": "I got scammed for extra very expensive features that I don't want, and I can't get a refund. As I intered my card details paid the yearly subscription, another misleading window opened, asking if I wanted some extra feature for 40$, when I touched the screen, like a trap I received a notification of payment of 40$ from my bank application. Is this even legal? Touch to pay, no confirmation not whatsoever? Unfortunately, you can't find a refund secrion on the app, like in most scam apps..",
+            "score": 1,
+            "thumbsUpCount": 13,
+            "keyword": "can't find",
+            "llm_verified": false
+          },
+          {
+            "content": "Not intuitive at all. You click \"start\" and it just tests you. You have to scroll right to see the various paintings and it is not easy to even see the little blurb under the painting. Doesn't actually TEACH anything just the painting name and artist",
+            "score": 2,
+            "thumbsUpCount": 29,
+            "keyword": "not intuitive",
+            "llm_verified": false
+          }
+        ],
+        "aj_also_flagged": true,
+        "aj_check_classes": [
+          "LinkPurposeUnclearCheck",
+          "DuplicateClickableBoundsCheck"
+        ],
+        "crash_data_confirms": false,
+        "corroborated": true,
+        "evidence": [
+          "App Judge found 9 related issues algorithmically"
+        ]
+      },
+      "overall_ux": {
+        "review_count": 3,
+        "verified_count": 3,
+        "keyword_count": 0,
+        "keyword_candidate_count": 73,
+        "reviews": [
+          {
+            "content": "I love it... looking at art and I never really understood the painting and artists. but this really helped and it's easy to use and brilliant... I'll be walking into a gallery now looking at paintings rather than spending time looking at the narrative.",
+            "score": 5,
+            "thumbsUpCount": 3,
+            "keyword": "love it",
+            "llm_reason": "User describes overall experience: it\u2019s easy to use and helped them understand paintings, leading to a better overall experience with the app.",
+            "llm_verified": true
+          },
+          {
+            "content": "Love this app. Thought I'd reviewed before on previous phone. Great learning tool, enough variety you don't get bored. If you want to expand your art knowledge this is a fantastic starting point. Turns out I enjoy art/artists much more than I realized and best of all I now recognize paintings and know who painted them. Quiz programs and trivia nights no longer make me feel uneducated. I'm in my mid 50s, you're never to old to learn.",
+            "score": 5,
+            "thumbsUpCount": 21,
+            "keyword": "love this app",
+            "llm_reason": "The review describes a holistic overall experience (love the app, learning value, variety, no boredom, feels more knowledgeable) rather than a single specific issue.",
+            "llm_verified": true
+          },
+          {
+            "content": "Great app! I am learning a lot! The quiz part helps me to reinforce what I have learned. However, I don't know if it's just with my phone but I am having trouble loading the pictures of the paintings. Hope it will load faster! Overall, it is a good app to learn about art pieces!",
+            "score": 4,
+            "thumbsUpCount": 2,
+            "keyword": "great app",
+            "llm_reason": "The reviewer gives a holistic assessment of the app (\u201cOverall, it is a good app\u2026\u201d) and mentions general experience (learning, quiz helps), with only a minor overall concern about loading pictures.",
+            "llm_verified": true
+          }
+        ],
+        "aj_also_flagged": false,
+        "aj_check_classes": [],
+        "crash_data_confirms": false,
+        "corroborated": false,
+        "evidence": []
+      }
+    },
+    "total_reviews_analysed": 400,
+    "total_keyword_candidates": 99,
+    "total_verified": 8,
+    "total_keyword_shown": 8,
+    "corroborated_categories": 3,
+    "methodology": "keyword_prefilter + llm_verification + data_corroboration"
+  },
+  "aj_overall_score": 46.8,
+  "playstore_rating": 4.5255475
+}

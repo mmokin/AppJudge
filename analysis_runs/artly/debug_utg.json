@@ -1,0 +1,2344 @@
+
+{
+  "nodes": [
+    {
+      "id": "83052bb91b473df4591da2233827451f",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_031232.png",
+      "label": "NexusLauncherActivity [OUTSIDE]\n<FIRST>",
+      "package": "com.google.android.apps.nexuslauncher",
+      "activity": ".NexusLauncherActivity",
+      "state_str": "83052bb91b473df4591da2233827451f",
+      "structure_str": "2b550d7c9f5f15c2d0aa719e631e6a26",
+      "is_outside_app": true,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.google.android.apps.nexuslauncher</td></tr>\n<tr><th>activity</th><td>.NexusLauncherActivity</td></tr>\n<tr><th>state_str</th><td>83052bb91b473df4591da2233827451f</td></tr>\n<tr><th>structure_str</th><td>2b550d7c9f5f15c2d0aa719e631e6a26</td></tr>\n</table>",
+      "content": "com.google.android.apps.nexuslauncher\n.NexusLauncherActivity\n83052bb91b473df4591da2233827451f\n",
+      "font": "14px Arial red"
+    },
+    {
+      "id": "f0bcb01418fac2049184bedbd1530368",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_031242.png",
+      "label": "MainActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.Main.MainActivity",
+      "state_str": "f0bcb01418fac2049184bedbd1530368",
+      "structure_str": "3dcf2f49bb5ff17b046dd99b647fb9a9",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.Main.MainActivity</td></tr>\n<tr><th>state_str</th><td>f0bcb01418fac2049184bedbd1530368</td></tr>\n<tr><th>structure_str</th><td>3dcf2f49bb5ff17b046dd99b647fb9a9</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.Main.MainActivity\nf0bcb01418fac2049184bedbd1530368\n"
+    },
+    {
+      "id": "f44436ce03043773d9429e66e3c7f061",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_031307.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "f44436ce03043773d9429e66e3c7f061",
+      "structure_str": "ce298db8fa053723a8dcc1ab18dd56e6",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>f44436ce03043773d9429e66e3c7f061</td></tr>\n<tr><th>structure_str</th><td>ce298db8fa053723a8dcc1ab18dd56e6</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\nf44436ce03043773d9429e66e3c7f061\n"
+    },
+    {
+      "id": "59cee9b7b02e54211361dccad2659b29",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_031331.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "59cee9b7b02e54211361dccad2659b29",
+      "structure_str": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>59cee9b7b02e54211361dccad2659b29</td></tr>\n<tr><th>structure_str</th><td>51f0a35e9a7310cf718bb40d685c2d7f</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\n59cee9b7b02e54211361dccad2659b29\n"
+    },
+    {
+      "id": "4fcb713e51e17ed0b19fe9d735bd8671",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_031355.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "4fcb713e51e17ed0b19fe9d735bd8671",
+      "structure_str": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>4fcb713e51e17ed0b19fe9d735bd8671</td></tr>\n<tr><th>structure_str</th><td>51f0a35e9a7310cf718bb40d685c2d7f</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\n4fcb713e51e17ed0b19fe9d735bd8671\n"
+    },
+    {
+      "id": "92beadbc92acd7929bcd2bd8c61938f0",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_031406.png",
+      "label": "MainActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.Main.MainActivity",
+      "state_str": "92beadbc92acd7929bcd2bd8c61938f0",
+      "structure_str": "a5300d1399c6a817fd0fb006b1f352b4",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.Main.MainActivity</td></tr>\n<tr><th>state_str</th><td>92beadbc92acd7929bcd2bd8c61938f0</td></tr>\n<tr><th>structure_str</th><td>a5300d1399c6a817fd0fb006b1f352b4</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.Main.MainActivity\n92beadbc92acd7929bcd2bd8c61938f0\n"
+    },
+    {
+      "id": "4cade7c863040bdbb341529c4482636c",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_031430.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "4cade7c863040bdbb341529c4482636c",
+      "structure_str": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>4cade7c863040bdbb341529c4482636c</td></tr>\n<tr><th>structure_str</th><td>51f0a35e9a7310cf718bb40d685c2d7f</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\n4cade7c863040bdbb341529c4482636c\n"
+    },
+    {
+      "id": "95dc2ebcd81921cc5cc01dd7d6bcba06",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_031453.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "95dc2ebcd81921cc5cc01dd7d6bcba06",
+      "structure_str": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>95dc2ebcd81921cc5cc01dd7d6bcba06</td></tr>\n<tr><th>structure_str</th><td>51f0a35e9a7310cf718bb40d685c2d7f</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\n95dc2ebcd81921cc5cc01dd7d6bcba06\n"
+    },
+    {
+      "id": "fe7b7a141e6d89d312e05f833696d235",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_031517.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "fe7b7a141e6d89d312e05f833696d235",
+      "structure_str": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>fe7b7a141e6d89d312e05f833696d235</td></tr>\n<tr><th>structure_str</th><td>51f0a35e9a7310cf718bb40d685c2d7f</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\nfe7b7a141e6d89d312e05f833696d235\n"
+    },
+    {
+      "id": "01aa0cae53f82037fd7063c6ddd2494b",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_031540.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "01aa0cae53f82037fd7063c6ddd2494b",
+      "structure_str": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>01aa0cae53f82037fd7063c6ddd2494b</td></tr>\n<tr><th>structure_str</th><td>51f0a35e9a7310cf718bb40d685c2d7f</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\n01aa0cae53f82037fd7063c6ddd2494b\n"
+    },
+    {
+      "id": "4397f1ce339348920b1da44ec2876c4e",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_031604.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "4397f1ce339348920b1da44ec2876c4e",
+      "structure_str": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>4397f1ce339348920b1da44ec2876c4e</td></tr>\n<tr><th>structure_str</th><td>51f0a35e9a7310cf718bb40d685c2d7f</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\n4397f1ce339348920b1da44ec2876c4e\n"
+    },
+    {
+      "id": "65aa8ada4841c11a3bc3803ac52c476f",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_031628.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "65aa8ada4841c11a3bc3803ac52c476f",
+      "structure_str": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>65aa8ada4841c11a3bc3803ac52c476f</td></tr>\n<tr><th>structure_str</th><td>51f0a35e9a7310cf718bb40d685c2d7f</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\n65aa8ada4841c11a3bc3803ac52c476f\n"
+    },
+    {
+      "id": "66afe5fe41699cde45bc3127f28b3ded",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_031651.png",
+      "label": "MainActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.Main.MainActivity",
+      "state_str": "66afe5fe41699cde45bc3127f28b3ded",
+      "structure_str": "967c69972fdfa1ec75ac435fde0c1e44",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.Main.MainActivity</td></tr>\n<tr><th>state_str</th><td>66afe5fe41699cde45bc3127f28b3ded</td></tr>\n<tr><th>structure_str</th><td>967c69972fdfa1ec75ac435fde0c1e44</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.Main.MainActivity\n66afe5fe41699cde45bc3127f28b3ded\n"
+    },
+    {
+      "id": "3893014ee435e5b8e50b3f09b5c1a8c5",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_031702.png",
+      "label": "PaywallActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.Paywall.PaywallActivity",
+      "state_str": "3893014ee435e5b8e50b3f09b5c1a8c5",
+      "structure_str": "c8257efb6e216d13dc25ee2e62fe3e97",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.Paywall.PaywallActivity</td></tr>\n<tr><th>state_str</th><td>3893014ee435e5b8e50b3f09b5c1a8c5</td></tr>\n<tr><th>structure_str</th><td>c8257efb6e216d13dc25ee2e62fe3e97</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.Paywall.PaywallActivity\n3893014ee435e5b8e50b3f09b5c1a8c5\n"
+    },
+    {
+      "id": "e559ebadc04c3988c7c88ea5b424e9d0",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_031726.png",
+      "label": "PaywallActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.Paywall.PaywallActivity",
+      "state_str": "e559ebadc04c3988c7c88ea5b424e9d0",
+      "structure_str": "c8257efb6e216d13dc25ee2e62fe3e97",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.Paywall.PaywallActivity</td></tr>\n<tr><th>state_str</th><td>e559ebadc04c3988c7c88ea5b424e9d0</td></tr>\n<tr><th>structure_str</th><td>c8257efb6e216d13dc25ee2e62fe3e97</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.Paywall.PaywallActivity\ne559ebadc04c3988c7c88ea5b424e9d0\n"
+    },
+    {
+      "id": "c7a45187c208082cba6fd9c9d0937366",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_031800.png",
+      "label": "MainActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.Main.MainActivity",
+      "state_str": "c7a45187c208082cba6fd9c9d0937366",
+      "structure_str": "c3e4d23453a3ae418f41a5393edaf6bc",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.Main.MainActivity</td></tr>\n<tr><th>state_str</th><td>c7a45187c208082cba6fd9c9d0937366</td></tr>\n<tr><th>structure_str</th><td>c3e4d23453a3ae418f41a5393edaf6bc</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.Main.MainActivity\nc7a45187c208082cba6fd9c9d0937366\n"
+    },
+    {
+      "id": "6a1bae3361580446e7e8efd0e4bab1de",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_031923.png",
+      "label": "MainActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.Main.MainActivity",
+      "state_str": "6a1bae3361580446e7e8efd0e4bab1de",
+      "structure_str": "55d08767d66dde71e495b766e0383dff",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.Main.MainActivity</td></tr>\n<tr><th>state_str</th><td>6a1bae3361580446e7e8efd0e4bab1de</td></tr>\n<tr><th>structure_str</th><td>55d08767d66dde71e495b766e0383dff</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.Main.MainActivity\n6a1bae3361580446e7e8efd0e4bab1de\n"
+    },
+    {
+      "id": "8cf81350f2affae02b201e19dfcd05d2",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_031934.png",
+      "label": "SettingsActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.Main.SettingsActivity",
+      "state_str": "8cf81350f2affae02b201e19dfcd05d2",
+      "structure_str": "9ac63a32f875d09d7f03d5849b91cae5",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.Main.SettingsActivity</td></tr>\n<tr><th>state_str</th><td>8cf81350f2affae02b201e19dfcd05d2</td></tr>\n<tr><th>structure_str</th><td>9ac63a32f875d09d7f03d5849b91cae5</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.Main.SettingsActivity\n8cf81350f2affae02b201e19dfcd05d2\n"
+    },
+    {
+      "id": "1d43cea9158d195c549fac2bf64c8e74",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_031945.png",
+      "label": "SettingsActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.Main.SettingsActivity",
+      "state_str": "1d43cea9158d195c549fac2bf64c8e74",
+      "structure_str": "9ac63a32f875d09d7f03d5849b91cae5",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.Main.SettingsActivity</td></tr>\n<tr><th>state_str</th><td>1d43cea9158d195c549fac2bf64c8e74</td></tr>\n<tr><th>structure_str</th><td>9ac63a32f875d09d7f03d5849b91cae5</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.Main.SettingsActivity\n1d43cea9158d195c549fac2bf64c8e74\n"
+    },
+    {
+      "id": "f5947793335c843ceceed68572182cf2",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_032027.png",
+      "label": "SettingsActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.Main.SettingsActivity",
+      "state_str": "f5947793335c843ceceed68572182cf2",
+      "structure_str": "f30ed3296c5e216831c2ff94177d7be7",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.Main.SettingsActivity</td></tr>\n<tr><th>state_str</th><td>f5947793335c843ceceed68572182cf2</td></tr>\n<tr><th>structure_str</th><td>f30ed3296c5e216831c2ff94177d7be7</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.Main.SettingsActivity\nf5947793335c843ceceed68572182cf2\n"
+    },
+    {
+      "id": "eb9a60cd6bb7b2f51ab19b5772c1b100",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_032109.png",
+      "label": "SettingsActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.Main.SettingsActivity",
+      "state_str": "eb9a60cd6bb7b2f51ab19b5772c1b100",
+      "structure_str": "57fcee7cb49597c03c41fd4d3e70b39a",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.Main.SettingsActivity</td></tr>\n<tr><th>state_str</th><td>eb9a60cd6bb7b2f51ab19b5772c1b100</td></tr>\n<tr><th>structure_str</th><td>57fcee7cb49597c03c41fd4d3e70b39a</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.Main.SettingsActivity\neb9a60cd6bb7b2f51ab19b5772c1b100\n"
+    },
+    {
+      "id": "353f0ae9af0ad69e7c84c98558eebd54",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_032151.png",
+      "label": "ComposeActivityGmailExternal [OUTSIDE]",
+      "package": "com.google.android.gm",
+      "activity": ".ComposeActivityGmailExternal",
+      "state_str": "353f0ae9af0ad69e7c84c98558eebd54",
+      "structure_str": "372f5682bdd9c2213e514511368fc67b",
+      "is_outside_app": true,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.google.android.gm</td></tr>\n<tr><th>activity</th><td>.ComposeActivityGmailExternal</td></tr>\n<tr><th>state_str</th><td>353f0ae9af0ad69e7c84c98558eebd54</td></tr>\n<tr><th>structure_str</th><td>372f5682bdd9c2213e514511368fc67b</td></tr>\n</table>",
+      "content": "com.google.android.gm\n.ComposeActivityGmailExternal\n353f0ae9af0ad69e7c84c98558eebd54\n"
+    },
+    {
+      "id": "7e2324545a2dbb4b205a106288e59687",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_032246.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "7e2324545a2dbb4b205a106288e59687",
+      "structure_str": "ce298db8fa053723a8dcc1ab18dd56e6",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>7e2324545a2dbb4b205a106288e59687</td></tr>\n<tr><th>structure_str</th><td>ce298db8fa053723a8dcc1ab18dd56e6</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\n7e2324545a2dbb4b205a106288e59687\n"
+    },
+    {
+      "id": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_032323.png",
+      "label": "MainActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.Main.MainActivity",
+      "state_str": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "structure_str": "d122beda25f3a9a478c916ebf4845c53",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.Main.MainActivity</td></tr>\n<tr><th>state_str</th><td>1ef3f4aa22ff9f3d63fa25baed745a75</td></tr>\n<tr><th>structure_str</th><td>d122beda25f3a9a478c916ebf4845c53</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.Main.MainActivity\n1ef3f4aa22ff9f3d63fa25baed745a75\n"
+    },
+    {
+      "id": "4a8bb26db0d9554c3cdf71b537542686",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_032358.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "4a8bb26db0d9554c3cdf71b537542686",
+      "structure_str": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>4a8bb26db0d9554c3cdf71b537542686</td></tr>\n<tr><th>structure_str</th><td>51f0a35e9a7310cf718bb40d685c2d7f</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\n4a8bb26db0d9554c3cdf71b537542686\n"
+    },
+    {
+      "id": "a7a038bca138525f47628cf74ca690be",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_032520.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "a7a038bca138525f47628cf74ca690be",
+      "structure_str": "e48dfeae963ce2acd8e3522949aca11d",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>a7a038bca138525f47628cf74ca690be</td></tr>\n<tr><th>structure_str</th><td>e48dfeae963ce2acd8e3522949aca11d</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\na7a038bca138525f47628cf74ca690be\n"
+    },
+    {
+      "id": "c9423361cb7d9ad9b70530a013ca8249",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_032621.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "c9423361cb7d9ad9b70530a013ca8249",
+      "structure_str": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>c9423361cb7d9ad9b70530a013ca8249</td></tr>\n<tr><th>structure_str</th><td>51f0a35e9a7310cf718bb40d685c2d7f</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\nc9423361cb7d9ad9b70530a013ca8249\n"
+    },
+    {
+      "id": "b49977d5d3f3ad1ab83467d79abc5a53",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_032707.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "b49977d5d3f3ad1ab83467d79abc5a53",
+      "structure_str": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>b49977d5d3f3ad1ab83467d79abc5a53</td></tr>\n<tr><th>structure_str</th><td>51f0a35e9a7310cf718bb40d685c2d7f</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\nb49977d5d3f3ad1ab83467d79abc5a53\n"
+    },
+    {
+      "id": "84bfff916bba9105596bbec2b2d124de",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_032754.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "84bfff916bba9105596bbec2b2d124de",
+      "structure_str": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>84bfff916bba9105596bbec2b2d124de</td></tr>\n<tr><th>structure_str</th><td>51f0a35e9a7310cf718bb40d685c2d7f</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\n84bfff916bba9105596bbec2b2d124de\n"
+    },
+    {
+      "id": "4834de62ec7a170bb04b7159e91905d3",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_032838.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "4834de62ec7a170bb04b7159e91905d3",
+      "structure_str": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>4834de62ec7a170bb04b7159e91905d3</td></tr>\n<tr><th>structure_str</th><td>51f0a35e9a7310cf718bb40d685c2d7f</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\n4834de62ec7a170bb04b7159e91905d3\n"
+    },
+    {
+      "id": "485e4a63ea80e76b43b41859dbc9c4b9",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_032901.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "485e4a63ea80e76b43b41859dbc9c4b9",
+      "structure_str": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>485e4a63ea80e76b43b41859dbc9c4b9</td></tr>\n<tr><th>structure_str</th><td>51f0a35e9a7310cf718bb40d685c2d7f</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\n485e4a63ea80e76b43b41859dbc9c4b9\n"
+    },
+    {
+      "id": "e77b22329d74100238dd4908deb253e8",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_032925.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "e77b22329d74100238dd4908deb253e8",
+      "structure_str": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>e77b22329d74100238dd4908deb253e8</td></tr>\n<tr><th>structure_str</th><td>51f0a35e9a7310cf718bb40d685c2d7f</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\ne77b22329d74100238dd4908deb253e8\n"
+    },
+    {
+      "id": "a040c7fc92cdf663a66f9f1b15f9c07e",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_032948.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "a040c7fc92cdf663a66f9f1b15f9c07e",
+      "structure_str": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>a040c7fc92cdf663a66f9f1b15f9c07e</td></tr>\n<tr><th>structure_str</th><td>51f0a35e9a7310cf718bb40d685c2d7f</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\na040c7fc92cdf663a66f9f1b15f9c07e\n"
+    },
+    {
+      "id": "c948acbe56abbebc484a43500a21a670",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_033011.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "c948acbe56abbebc484a43500a21a670",
+      "structure_str": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>c948acbe56abbebc484a43500a21a670</td></tr>\n<tr><th>structure_str</th><td>51f0a35e9a7310cf718bb40d685c2d7f</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\nc948acbe56abbebc484a43500a21a670\n"
+    },
+    {
+      "id": "8a1ba370cb1f283b2c21a9e9cfec33f4",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_033034.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "8a1ba370cb1f283b2c21a9e9cfec33f4",
+      "structure_str": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>8a1ba370cb1f283b2c21a9e9cfec33f4</td></tr>\n<tr><th>structure_str</th><td>51f0a35e9a7310cf718bb40d685c2d7f</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\n8a1ba370cb1f283b2c21a9e9cfec33f4\n"
+    },
+    {
+      "id": "4a620c644be9f82b5d41be7f2d23d7c9",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_033058.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "4a620c644be9f82b5d41be7f2d23d7c9",
+      "structure_str": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>4a620c644be9f82b5d41be7f2d23d7c9</td></tr>\n<tr><th>structure_str</th><td>51f0a35e9a7310cf718bb40d685c2d7f</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\n4a620c644be9f82b5d41be7f2d23d7c9\n"
+    },
+    {
+      "id": "b6b32acf167563a1c5b51aa3dd77495b",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_033121.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "b6b32acf167563a1c5b51aa3dd77495b",
+      "structure_str": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>b6b32acf167563a1c5b51aa3dd77495b</td></tr>\n<tr><th>structure_str</th><td>51f0a35e9a7310cf718bb40d685c2d7f</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\nb6b32acf167563a1c5b51aa3dd77495b\n"
+    },
+    {
+      "id": "e7939da5700f51f13c32c03d71140fc4",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_033143.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "e7939da5700f51f13c32c03d71140fc4",
+      "structure_str": "4c2bae18b8ce72309b1246b6e78c6eaf",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>e7939da5700f51f13c32c03d71140fc4</td></tr>\n<tr><th>structure_str</th><td>4c2bae18b8ce72309b1246b6e78c6eaf</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\ne7939da5700f51f13c32c03d71140fc4\n"
+    },
+    {
+      "id": "30c887edf9df83dd11beab4ba1ed7cea",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_033156.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "30c887edf9df83dd11beab4ba1ed7cea",
+      "structure_str": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>30c887edf9df83dd11beab4ba1ed7cea</td></tr>\n<tr><th>structure_str</th><td>51f0a35e9a7310cf718bb40d685c2d7f</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\n30c887edf9df83dd11beab4ba1ed7cea\n"
+    },
+    {
+      "id": "09526cb8d3f1ffdd615db90567a912d2",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_033219.png",
+      "label": "TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "state_str": "09526cb8d3f1ffdd615db90567a912d2",
+      "structure_str": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.TopicDetail.TopicDetailActivity</td></tr>\n<tr><th>state_str</th><td>09526cb8d3f1ffdd615db90567a912d2</td></tr>\n<tr><th>structure_str</th><td>51f0a35e9a7310cf718bb40d685c2d7f</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.TopicDetail.TopicDetailActivity\n09526cb8d3f1ffdd615db90567a912d2\n"
+    },
+    {
+      "id": "96071e142045854e0e531150969df48c",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_033314.png",
+      "label": "PaywallActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.Paywall.PaywallActivity",
+      "state_str": "96071e142045854e0e531150969df48c",
+      "structure_str": "c8257efb6e216d13dc25ee2e62fe3e97",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.Paywall.PaywallActivity</td></tr>\n<tr><th>state_str</th><td>96071e142045854e0e531150969df48c</td></tr>\n<tr><th>structure_str</th><td>c8257efb6e216d13dc25ee2e62fe3e97</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.Paywall.PaywallActivity\n96071e142045854e0e531150969df48c\n"
+    },
+    {
+      "id": "e8896f9e4e9d694879496d836f369dd8",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_033400.png",
+      "label": "ArtworkWithDetailsActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.Main.ArtworkWithDetailsActivity",
+      "state_str": "e8896f9e4e9d694879496d836f369dd8",
+      "structure_str": "1bb03666d55c868f2240c4eaae407a76",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.Main.ArtworkWithDetailsActivity</td></tr>\n<tr><th>state_str</th><td>e8896f9e4e9d694879496d836f369dd8</td></tr>\n<tr><th>structure_str</th><td>1bb03666d55c868f2240c4eaae407a76</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.Main.ArtworkWithDetailsActivity\ne8896f9e4e9d694879496d836f369dd8\n"
+    },
+    {
+      "id": "b5becb6a31d269fa4dfd7a5629afdc19",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_033833.png",
+      "label": "NexusLauncherActivity [OUTSIDE]",
+      "package": "com.google.android.apps.nexuslauncher",
+      "activity": ".NexusLauncherActivity",
+      "state_str": "b5becb6a31d269fa4dfd7a5629afdc19",
+      "structure_str": "cd5f20e25338c3c04b07bb18a4aff714",
+      "is_outside_app": true,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.google.android.apps.nexuslauncher</td></tr>\n<tr><th>activity</th><td>.NexusLauncherActivity</td></tr>\n<tr><th>state_str</th><td>b5becb6a31d269fa4dfd7a5629afdc19</td></tr>\n<tr><th>structure_str</th><td>cd5f20e25338c3c04b07bb18a4aff714</td></tr>\n</table>",
+      "content": "com.google.android.apps.nexuslauncher\n.NexusLauncherActivity\nb5becb6a31d269fa4dfd7a5629afdc19\n"
+    },
+    {
+      "id": "8db58f32215e334345b129ffb2024a79",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_033844.png",
+      "label": "MainActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "activity": ".Views.Main.MainActivity",
+      "state_str": "8db58f32215e334345b129ffb2024a79",
+      "structure_str": "15aedcfca8573e59581f306e0ef87197",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.pavelkozemirov.guesstheartist</td></tr>\n<tr><th>activity</th><td>.Views.Main.MainActivity</td></tr>\n<tr><th>state_str</th><td>8db58f32215e334345b129ffb2024a79</td></tr>\n<tr><th>structure_str</th><td>15aedcfca8573e59581f306e0ef87197</td></tr>\n</table>",
+      "content": "com.pavelkozemirov.guesstheartist\n.Views.Main.MainActivity\n8db58f32215e334345b129ffb2024a79\n"
+    },
+    {
+      "id": "b9b6369d7ec5e31e77cc5c7c615c8d11",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_034001.png",
+      "label": "InAppReviewActivity [OUTSIDE]",
+      "package": "com.android.vending",
+      "activity": "com.google.android.finsky.inappreviewdialog.InAppReviewActivity",
+      "state_str": "b9b6369d7ec5e31e77cc5c7c615c8d11",
+      "structure_str": "d8825d30df7a2b0b83bf435ff07c223e",
+      "is_outside_app": true,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.android.vending</td></tr>\n<tr><th>activity</th><td>com.google.android.finsky.inappreviewdialog.InAppReviewActivity</td></tr>\n<tr><th>state_str</th><td>b9b6369d7ec5e31e77cc5c7c615c8d11</td></tr>\n<tr><th>structure_str</th><td>d8825d30df7a2b0b83bf435ff07c223e</td></tr>\n</table>",
+      "content": "com.android.vending\ncom.google.android.finsky.inappreviewdialog.InAppReviewActivity\nb9b6369d7ec5e31e77cc5c7c615c8d11\n"
+    },
+    {
+      "id": "46d602aabf7a9d992d5957c3383346bb",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_034044.png",
+      "label": "ChromeTabbedActivity [OUTSIDE]",
+      "package": "com.android.chrome",
+      "activity": "org.chromium.chrome.browser.ChromeTabbedActivity",
+      "state_str": "46d602aabf7a9d992d5957c3383346bb",
+      "structure_str": "c4935cae39b33e98a4bf84e7e2757ced",
+      "is_outside_app": true,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.android.chrome</td></tr>\n<tr><th>activity</th><td>org.chromium.chrome.browser.ChromeTabbedActivity</td></tr>\n<tr><th>state_str</th><td>46d602aabf7a9d992d5957c3383346bb</td></tr>\n<tr><th>structure_str</th><td>c4935cae39b33e98a4bf84e7e2757ced</td></tr>\n</table>",
+      "content": "com.android.chrome\norg.chromium.chrome.browser.ChromeTabbedActivity\n46d602aabf7a9d992d5957c3383346bb\n"
+    },
+    {
+      "id": "2b1989e2199939e3eeb673a225827405",
+      "shape": "image",
+      "image": "states\\screen_2026-03-28_034116.png",
+      "label": "NexusLauncherActivity [OUTSIDE]\n<LAST>",
+      "package": "com.google.android.apps.nexuslauncher",
+      "activity": ".NexusLauncherActivity",
+      "state_str": "2b1989e2199939e3eeb673a225827405",
+      "structure_str": "2b1989e2199939e3eeb673a225827405",
+      "is_outside_app": true,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.google.android.apps.nexuslauncher</td></tr>\n<tr><th>activity</th><td>.NexusLauncherActivity</td></tr>\n<tr><th>state_str</th><td>2b1989e2199939e3eeb673a225827405</td></tr>\n<tr><th>structure_str</th><td>2b1989e2199939e3eeb673a225827405</td></tr>\n</table>",
+      "content": "com.google.android.apps.nexuslauncher\n.NexusLauncherActivity\n2b1989e2199939e3eeb673a225827405\n",
+      "font": "14px Arial red"
+    }
+  ],
+  "edges": [
+    {
+      "from": "83052bb91b473df4591da2233827451f",
+      "to": "f0bcb01418fac2049184bedbd1530368",
+      "id": "83052bb91b473df4591da2233827451f-->f0bcb01418fac2049184bedbd1530368",
+      "title": "<table class=\"table\">\n<tr><th>1</th><td>IntentEvent(intent='am start com.pavelkozemirov.guesstheartist/com.pavelkozemirov.guesstheartist.Views.SplashActivity')</td></tr>\n</table>",
+      "label": "1",
+      "events": [
+        {
+          "event_str": "IntentEvent(intent='am start com.pavelkozemirov.guesstheartist/com.pavelkozemirov.guesstheartist.Views.SplashActivity')",
+          "event_id": 1,
+          "event_type": "intent",
+          "view_images": []
+        }
+      ]
+    },
+    {
+      "from": "f0bcb01418fac2049184bedbd1530368",
+      "to": "f44436ce03043773d9429e66e3c7f061",
+      "id": "f0bcb01418fac2049184bedbd1530368-->f44436ce03043773d9429e66e3c7f061",
+      "title": "<table class=\"table\">\n<tr><th>2</th><td>TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[53, 176], [1027, 595]](MainActivity/RelativeLayout-))</td></tr>\n</table>",
+      "label": "2",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[53, 176], [1027, 595]](MainActivity/RelativeLayout-))",
+          "event_id": 2,
+          "event_type": "click",
+          "view_images": [
+            "views/view_1321618ca48df6aeb038792bed63890d.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "f0bcb01418fac2049184bedbd1530368",
+      "to": "59cee9b7b02e54211361dccad2659b29",
+      "id": "f0bcb01418fac2049184bedbd1530368-->59cee9b7b02e54211361dccad2659b29",
+      "title": "<table class=\"table\">\n<tr><th>4</th><td>TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[53, 595], [540, 1014]](MainActivity/RelativeLayout-))</td></tr>\n</table>",
+      "label": "4",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[53, 595], [540, 1014]](MainActivity/RelativeLayout-))",
+          "event_id": 4,
+          "event_type": "click",
+          "view_images": [
+            "views/view_eef216b22fb6693945490759caaf20e1.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "f0bcb01418fac2049184bedbd1530368",
+      "to": "4fcb713e51e17ed0b19fe9d735bd8671",
+      "id": "f0bcb01418fac2049184bedbd1530368-->4fcb713e51e17ed0b19fe9d735bd8671",
+      "title": "<table class=\"table\">\n<tr><th>6</th><td>TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[540, 595], [1027, 1014]](MainActivity/RelativeLayout-))</td></tr>\n</table>",
+      "label": "6",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[540, 595], [1027, 1014]](MainActivity/RelativeLayout-))",
+          "event_id": 6,
+          "event_type": "click",
+          "view_images": [
+            "views/view_963968bd1f17087dc4224f3344440450.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "f0bcb01418fac2049184bedbd1530368",
+      "to": "4cade7c863040bdbb341529c4482636c",
+      "id": "f0bcb01418fac2049184bedbd1530368-->4cade7c863040bdbb341529c4482636c",
+      "title": "<table class=\"table\">\n<tr><th>9</th><td>TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[53, 1014], [540, 1433]](MainActivity/RelativeLayout-))</td></tr>\n</table>",
+      "label": "9",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[53, 1014], [540, 1433]](MainActivity/RelativeLayout-))",
+          "event_id": 9,
+          "event_type": "click",
+          "view_images": [
+            "views/view_ccb0c72c0886d862485dd70f12ca8fa6.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "f0bcb01418fac2049184bedbd1530368",
+      "to": "95dc2ebcd81921cc5cc01dd7d6bcba06",
+      "id": "f0bcb01418fac2049184bedbd1530368-->95dc2ebcd81921cc5cc01dd7d6bcba06",
+      "title": "<table class=\"table\">\n<tr><th>11</th><td>TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[540, 1014], [1027, 1433]](MainActivity/RelativeLayout-))</td></tr>\n</table>",
+      "label": "11",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[540, 1014], [1027, 1433]](MainActivity/RelativeLayout-))",
+          "event_id": 11,
+          "event_type": "click",
+          "view_images": [
+            "views/view_830646fcaf529ca5038351b761765413.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "f0bcb01418fac2049184bedbd1530368",
+      "to": "fe7b7a141e6d89d312e05f833696d235",
+      "id": "f0bcb01418fac2049184bedbd1530368-->fe7b7a141e6d89d312e05f833696d235",
+      "title": "<table class=\"table\">\n<tr><th>13</th><td>TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[53, 1433], [540, 1852]](MainActivity/RelativeLayout-))</td></tr>\n</table>",
+      "label": "13",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[53, 1433], [540, 1852]](MainActivity/RelativeLayout-))",
+          "event_id": 13,
+          "event_type": "click",
+          "view_images": [
+            "views/view_75c398764ef33544ce0c25331a65d068.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "f0bcb01418fac2049184bedbd1530368",
+      "to": "01aa0cae53f82037fd7063c6ddd2494b",
+      "id": "f0bcb01418fac2049184bedbd1530368-->01aa0cae53f82037fd7063c6ddd2494b",
+      "title": "<table class=\"table\">\n<tr><th>15</th><td>TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[540, 1433], [1027, 1852]](MainActivity/RelativeLayout-))</td></tr>\n</table>",
+      "label": "15",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[540, 1433], [1027, 1852]](MainActivity/RelativeLayout-))",
+          "event_id": 15,
+          "event_type": "click",
+          "view_images": [
+            "views/view_e5b7c51961df0da55b6934498f12e38d.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "f0bcb01418fac2049184bedbd1530368",
+      "to": "4397f1ce339348920b1da44ec2876c4e",
+      "id": "f0bcb01418fac2049184bedbd1530368-->4397f1ce339348920b1da44ec2876c4e",
+      "title": "<table class=\"table\">\n<tr><th>17</th><td>TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[53, 1852], [540, 2253]](MainActivity/RelativeLayout-))</td></tr>\n</table>",
+      "label": "17",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[53, 1852], [540, 2253]](MainActivity/RelativeLayout-))",
+          "event_id": 17,
+          "event_type": "click",
+          "view_images": [
+            "views/view_5ed1cda9d2e8423e8d105eeb702baa29.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "f0bcb01418fac2049184bedbd1530368",
+      "to": "65aa8ada4841c11a3bc3803ac52c476f",
+      "id": "f0bcb01418fac2049184bedbd1530368-->65aa8ada4841c11a3bc3803ac52c476f",
+      "title": "<table class=\"table\">\n<tr><th>19</th><td>TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[540, 1852], [1027, 2253]](MainActivity/RelativeLayout-))</td></tr>\n</table>",
+      "label": "19",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[540, 1852], [1027, 2253]](MainActivity/RelativeLayout-))",
+          "event_id": 19,
+          "event_type": "click",
+          "view_images": [
+            "views/view_17774d7a76dc813e3a6f3ea8f4622010.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "f0bcb01418fac2049184bedbd1530368",
+      "to": "66afe5fe41699cde45bc3127f28b3ded",
+      "id": "f0bcb01418fac2049184bedbd1530368-->66afe5fe41699cde45bc3127f28b3ded",
+      "title": "<table class=\"table\">\n<tr><th>21</th><td>TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.TextView;res=com.pavelkozemirov.guesstheartist:id/textView_lifes_count;text= 7;desc=;bounds=[[926, 32], [1048, 116]](MainActivity/TextView- 7))</td></tr>\n</table>",
+      "label": "21",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.TextView;res=com.pavelkozemirov.guesstheartist:id/textView_lifes_count;text= 7;desc=;bounds=[[926, 32], [1048, 116]](MainActivity/TextView- 7))",
+          "event_id": 21,
+          "event_type": "click",
+          "view_images": [
+            "views/view_b547d828babfc7798b0a71c4e305ff17.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "f0bcb01418fac2049184bedbd1530368",
+      "to": "e559ebadc04c3988c7c88ea5b424e9d0",
+      "id": "f0bcb01418fac2049184bedbd1530368-->e559ebadc04c3988c7c88ea5b424e9d0",
+      "title": "<table class=\"table\">\n<tr><th>24</th><td>TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.Button;res=com.pavelkozemirov.guesstheartist:id/subscription_button_topics;text=PREMIUM;desc=;bounds=[[828, 137], [1059, 263]](MainActivity/Button-PREMIUM))</td></tr>\n</table>",
+      "label": "24",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.Button;res=com.pavelkozemirov.guesstheartist:id/subscription_button_topics;text=PREMIUM;desc=;bounds=[[828, 137], [1059, 263]](MainActivity/Button-PREMIUM))",
+          "event_id": 24,
+          "event_type": "click",
+          "view_images": [
+            "views/view_b0ca3309bd93ff561a6493d2a6da9757.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "f0bcb01418fac2049184bedbd1530368",
+      "to": "c7a45187c208082cba6fd9c9d0937366",
+      "id": "f0bcb01418fac2049184bedbd1530368-->c7a45187c208082cba6fd9c9d0937366",
+      "title": "<table class=\"table\">\n<tr><th>27</th><td>TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.FrameLayout;res=com.pavelkozemirov.guesstheartist:id/navigation_daily;text=;desc=Today;bounds=[[360, 2253], [720, 2400]](MainActivity/FrameLayout-))</td></tr>\n</table>",
+      "label": "27",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.FrameLayout;res=com.pavelkozemirov.guesstheartist:id/navigation_daily;text=;desc=Today;bounds=[[360, 2253], [720, 2400]](MainActivity/FrameLayout-))",
+          "event_id": 27,
+          "event_type": "click",
+          "view_images": [
+            "views/view_4fc8efc4780561a4982acdf82dc1dd5a.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "f0bcb01418fac2049184bedbd1530368",
+      "to": "6a1bae3361580446e7e8efd0e4bab1de",
+      "id": "f0bcb01418fac2049184bedbd1530368-->6a1bae3361580446e7e8efd0e4bab1de",
+      "title": "<table class=\"table\">\n<tr><th>96</th><td>TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.FrameLayout;res=com.pavelkozemirov.guesstheartist:id/navigation_profile;text=;desc=Profile;bounds=[[720, 2253], [1080, 2400]](MainActivity/FrameLayout-))</td></tr>\n</table>",
+      "label": "96",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=android.widget.FrameLayout;res=com.pavelkozemirov.guesstheartist:id/navigation_profile;text=;desc=Profile;bounds=[[720, 2253], [1080, 2400]](MainActivity/FrameLayout-))",
+          "event_id": 96,
+          "event_type": "click",
+          "view_images": [
+            "views/view_7e604fef9500970a88d5a68811810586.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "f0bcb01418fac2049184bedbd1530368",
+      "to": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "id": "f0bcb01418fac2049184bedbd1530368-->1ef3f4aa22ff9f3d63fa25baed745a75",
+      "title": "<table class=\"table\">\n<tr><th>44</th><td>ScrollEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=androidx.recyclerview.widget.RecyclerView;res=com.pavelkozemirov.guesstheartist:id/fragment_courses_recycler_view;text=;desc=;bounds=[[0, 0], [1080, 2253]](MainActivity/RecyclerView-), direction=DOWN)</td></tr>\n</table>",
+      "label": "44",
+      "events": [
+        {
+          "event_str": "ScrollEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=androidx.recyclerview.widget.RecyclerView;res=com.pavelkozemirov.guesstheartist:id/fragment_courses_recycler_view;text=;desc=;bounds=[[0, 0], [1080, 2253]](MainActivity/RecyclerView-), direction=DOWN)",
+          "event_id": 44,
+          "event_type": "scroll",
+          "view_images": [
+            "views/view_7ac12804b1ca40444735ac066edcf56d.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "f0bcb01418fac2049184bedbd1530368",
+      "to": "b5becb6a31d269fa4dfd7a5629afdc19",
+      "id": "f0bcb01418fac2049184bedbd1530368-->b5becb6a31d269fa4dfd7a5629afdc19",
+      "title": "<table class=\"table\">\n<tr><th>94</th><td>KeyEvent(state=f0bcb01418fac2049184bedbd1530368, name=BACK)</td></tr>\n</table>",
+      "label": "94",
+      "events": [
+        {
+          "event_str": "KeyEvent(state=f0bcb01418fac2049184bedbd1530368, name=BACK)",
+          "event_id": 94,
+          "event_type": "key",
+          "view_images": []
+        }
+      ]
+    },
+    {
+      "from": "f44436ce03043773d9429e66e3c7f061",
+      "to": "f0bcb01418fac2049184bedbd1530368",
+      "id": "f44436ce03043773d9429e66e3c7f061-->f0bcb01418fac2049184bedbd1530368",
+      "title": "<table class=\"table\">\n<tr><th>3</th><td>TouchEvent(state=f44436ce03043773d9429e66e3c7f061, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "3",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=f44436ce03043773d9429e66e3c7f061, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))",
+          "event_id": 3,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "f44436ce03043773d9429e66e3c7f061",
+      "to": "7e2324545a2dbb4b205a106288e59687",
+      "id": "f44436ce03043773d9429e66e3c7f061-->7e2324545a2dbb4b205a106288e59687",
+      "title": "<table class=\"table\">\n<tr><th>42</th><td>TouchEvent(state=f44436ce03043773d9429e66e3c7f061, view=class=android.widget.TextView;res=com.pavelkozemirov.guesstheartist:id/button;text=Read More;desc=;bounds=[[53, 783], [282, 846]](TopicDetailActivity/TextView-Read More))</td></tr>\n</table>",
+      "label": "42",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=f44436ce03043773d9429e66e3c7f061, view=class=android.widget.TextView;res=com.pavelkozemirov.guesstheartist:id/button;text=Read More;desc=;bounds=[[53, 783], [282, 846]](TopicDetailActivity/TextView-Read More))",
+          "event_id": 42,
+          "event_type": "click",
+          "view_images": [
+            "views/view_8f293009652317b70ffbf1cffefd316c.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "59cee9b7b02e54211361dccad2659b29",
+      "to": "f0bcb01418fac2049184bedbd1530368",
+      "id": "59cee9b7b02e54211361dccad2659b29-->f0bcb01418fac2049184bedbd1530368",
+      "title": "<table class=\"table\">\n<tr><th>5</th><td>TouchEvent(state=59cee9b7b02e54211361dccad2659b29, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "5",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=59cee9b7b02e54211361dccad2659b29, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))",
+          "event_id": 5,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "4fcb713e51e17ed0b19fe9d735bd8671",
+      "to": "92beadbc92acd7929bcd2bd8c61938f0",
+      "id": "4fcb713e51e17ed0b19fe9d735bd8671-->92beadbc92acd7929bcd2bd8c61938f0",
+      "title": "<table class=\"table\">\n<tr><th>7</th><td>TouchEvent(state=4fcb713e51e17ed0b19fe9d735bd8671, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "7",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=4fcb713e51e17ed0b19fe9d735bd8671, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))",
+          "event_id": 7,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "92beadbc92acd7929bcd2bd8c61938f0",
+      "to": "f0bcb01418fac2049184bedbd1530368",
+      "id": "92beadbc92acd7929bcd2bd8c61938f0-->f0bcb01418fac2049184bedbd1530368",
+      "title": "<table class=\"table\">\n<tr><th>26</th><td>TouchEvent(state=92beadbc92acd7929bcd2bd8c61938f0, view=class=android.widget.Button;res=android:id/aerr_wait;text=Wait;desc=;bounds=[[70, 1268], [1010, 1394]](MainActivity/Button-Wait))</td></tr>\n<tr><th>93</th><td>TouchEvent(state=92beadbc92acd7929bcd2bd8c61938f0, view=class=android.widget.Button;res=android:id/aerr_close;text=Close app;desc=;bounds=[[70, 1142], [1010, 1268]](MainActivity/Button-Close app))</td></tr>\n</table>",
+      "label": "26, 93",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=92beadbc92acd7929bcd2bd8c61938f0, view=class=android.widget.Button;res=android:id/aerr_wait;text=Wait;desc=;bounds=[[70, 1268], [1010, 1394]](MainActivity/Button-Wait))",
+          "event_id": 26,
+          "event_type": "click",
+          "view_images": [
+            "views/view_265e918edafda98de8d3d47e605dc932.png"
+          ]
+        },
+        {
+          "event_str": "TouchEvent(state=92beadbc92acd7929bcd2bd8c61938f0, view=class=android.widget.Button;res=android:id/aerr_close;text=Close app;desc=;bounds=[[70, 1142], [1010, 1268]](MainActivity/Button-Close app))",
+          "event_id": 93,
+          "event_type": "click",
+          "view_images": [
+            "views/view_77cba30996e1975385c784eae51a36be.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "92beadbc92acd7929bcd2bd8c61938f0",
+      "to": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "id": "92beadbc92acd7929bcd2bd8c61938f0-->1ef3f4aa22ff9f3d63fa25baed745a75",
+      "title": "<table class=\"table\">\n<tr><th>57</th><td>TouchEvent(state=92beadbc92acd7929bcd2bd8c61938f0, view=class=android.widget.Button;res=android:id/aerr_close;text=Close app;desc=;bounds=[[70, 1142], [1010, 1268]](MainActivity/Button-Close app))</td></tr>\n</table>",
+      "label": "57",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=92beadbc92acd7929bcd2bd8c61938f0, view=class=android.widget.Button;res=android:id/aerr_close;text=Close app;desc=;bounds=[[70, 1142], [1010, 1268]](MainActivity/Button-Close app))",
+          "event_id": 57,
+          "event_type": "click",
+          "view_images": [
+            "views/view_77cba30996e1975385c784eae51a36be.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "92beadbc92acd7929bcd2bd8c61938f0",
+      "to": "c7a45187c208082cba6fd9c9d0937366",
+      "id": "92beadbc92acd7929bcd2bd8c61938f0-->c7a45187c208082cba6fd9c9d0937366",
+      "title": "<table class=\"table\">\n<tr><th>91</th><td>TouchEvent(state=92beadbc92acd7929bcd2bd8c61938f0, view=class=android.widget.Button;res=android:id/aerr_close;text=Close app;desc=;bounds=[[70, 1142], [1010, 1268]](MainActivity/Button-Close app))</td></tr>\n</table>",
+      "label": "91",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=92beadbc92acd7929bcd2bd8c61938f0, view=class=android.widget.Button;res=android:id/aerr_close;text=Close app;desc=;bounds=[[70, 1142], [1010, 1268]](MainActivity/Button-Close app))",
+          "event_id": 91,
+          "event_type": "click",
+          "view_images": [
+            "views/view_77cba30996e1975385c784eae51a36be.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "4cade7c863040bdbb341529c4482636c",
+      "to": "f0bcb01418fac2049184bedbd1530368",
+      "id": "4cade7c863040bdbb341529c4482636c-->f0bcb01418fac2049184bedbd1530368",
+      "title": "<table class=\"table\">\n<tr><th>10</th><td>TouchEvent(state=4cade7c863040bdbb341529c4482636c, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "10",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=4cade7c863040bdbb341529c4482636c, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))",
+          "event_id": 10,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "95dc2ebcd81921cc5cc01dd7d6bcba06",
+      "to": "f0bcb01418fac2049184bedbd1530368",
+      "id": "95dc2ebcd81921cc5cc01dd7d6bcba06-->f0bcb01418fac2049184bedbd1530368",
+      "title": "<table class=\"table\">\n<tr><th>12</th><td>TouchEvent(state=95dc2ebcd81921cc5cc01dd7d6bcba06, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "12",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=95dc2ebcd81921cc5cc01dd7d6bcba06, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))",
+          "event_id": 12,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "fe7b7a141e6d89d312e05f833696d235",
+      "to": "f0bcb01418fac2049184bedbd1530368",
+      "id": "fe7b7a141e6d89d312e05f833696d235-->f0bcb01418fac2049184bedbd1530368",
+      "title": "<table class=\"table\">\n<tr><th>14</th><td>TouchEvent(state=fe7b7a141e6d89d312e05f833696d235, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "14",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=fe7b7a141e6d89d312e05f833696d235, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))",
+          "event_id": 14,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "fe7b7a141e6d89d312e05f833696d235",
+      "to": "4a8bb26db0d9554c3cdf71b537542686",
+      "id": "fe7b7a141e6d89d312e05f833696d235-->4a8bb26db0d9554c3cdf71b537542686",
+      "title": "<table class=\"table\">\n<tr><th>46</th><td>TouchEvent(state=fe7b7a141e6d89d312e05f833696d235, view=class=android.widget.TextView;res=com.pavelkozemirov.guesstheartist:id/button;text=Read More;desc=;bounds=[[53, 783], [282, 846]](TopicDetailActivity/TextView-Read More))</td></tr>\n</table>",
+      "label": "46",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=fe7b7a141e6d89d312e05f833696d235, view=class=android.widget.TextView;res=com.pavelkozemirov.guesstheartist:id/button;text=Read More;desc=;bounds=[[53, 783], [282, 846]](TopicDetailActivity/TextView-Read More))",
+          "event_id": 46,
+          "event_type": "click",
+          "view_images": [
+            "views/view_8f293009652317b70ffbf1cffefd316c.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "01aa0cae53f82037fd7063c6ddd2494b",
+      "to": "f0bcb01418fac2049184bedbd1530368",
+      "id": "01aa0cae53f82037fd7063c6ddd2494b-->f0bcb01418fac2049184bedbd1530368",
+      "title": "<table class=\"table\">\n<tr><th>16</th><td>TouchEvent(state=01aa0cae53f82037fd7063c6ddd2494b, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "16",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=01aa0cae53f82037fd7063c6ddd2494b, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))",
+          "event_id": 16,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "01aa0cae53f82037fd7063c6ddd2494b",
+      "to": "a7a038bca138525f47628cf74ca690be",
+      "id": "01aa0cae53f82037fd7063c6ddd2494b-->a7a038bca138525f47628cf74ca690be",
+      "title": "<table class=\"table\">\n<tr><th>49</th><td>TouchEvent(state=01aa0cae53f82037fd7063c6ddd2494b, view=class=android.view.ViewGroup;res=None;text=;desc=;bounds=[[32, 967], [371, 1230]](TopicDetailActivity/ViewGroup-))</td></tr>\n</table>",
+      "label": "49",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=01aa0cae53f82037fd7063c6ddd2494b, view=class=android.view.ViewGroup;res=None;text=;desc=;bounds=[[32, 967], [371, 1230]](TopicDetailActivity/ViewGroup-))",
+          "event_id": 49,
+          "event_type": "click",
+          "view_images": [
+            "views/view_f561aa224e0b6fb7e0591105220dc206.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "4397f1ce339348920b1da44ec2876c4e",
+      "to": "f0bcb01418fac2049184bedbd1530368",
+      "id": "4397f1ce339348920b1da44ec2876c4e-->f0bcb01418fac2049184bedbd1530368",
+      "title": "<table class=\"table\">\n<tr><th>18</th><td>TouchEvent(state=4397f1ce339348920b1da44ec2876c4e, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "18",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=4397f1ce339348920b1da44ec2876c4e, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))",
+          "event_id": 18,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "4397f1ce339348920b1da44ec2876c4e",
+      "to": "b49977d5d3f3ad1ab83467d79abc5a53",
+      "id": "4397f1ce339348920b1da44ec2876c4e-->b49977d5d3f3ad1ab83467d79abc5a53",
+      "title": "<table class=\"table\">\n<tr><th>53</th><td>TouchEvent(state=4397f1ce339348920b1da44ec2876c4e, view=class=android.widget.TextView;res=com.pavelkozemirov.guesstheartist:id/button;text=Read More;desc=;bounds=[[53, 783], [282, 846]](TopicDetailActivity/TextView-Read More))</td></tr>\n</table>",
+      "label": "53",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=4397f1ce339348920b1da44ec2876c4e, view=class=android.widget.TextView;res=com.pavelkozemirov.guesstheartist:id/button;text=Read More;desc=;bounds=[[53, 783], [282, 846]](TopicDetailActivity/TextView-Read More))",
+          "event_id": 53,
+          "event_type": "click",
+          "view_images": [
+            "views/view_8f293009652317b70ffbf1cffefd316c.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "65aa8ada4841c11a3bc3803ac52c476f",
+      "to": "f0bcb01418fac2049184bedbd1530368",
+      "id": "65aa8ada4841c11a3bc3803ac52c476f-->f0bcb01418fac2049184bedbd1530368",
+      "title": "<table class=\"table\">\n<tr><th>20</th><td>TouchEvent(state=65aa8ada4841c11a3bc3803ac52c476f, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "20",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=65aa8ada4841c11a3bc3803ac52c476f, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))",
+          "event_id": 20,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "65aa8ada4841c11a3bc3803ac52c476f",
+      "to": "84bfff916bba9105596bbec2b2d124de",
+      "id": "65aa8ada4841c11a3bc3803ac52c476f-->84bfff916bba9105596bbec2b2d124de",
+      "title": "<table class=\"table\">\n<tr><th>56</th><td>TouchEvent(state=65aa8ada4841c11a3bc3803ac52c476f, view=class=android.widget.TextView;res=com.pavelkozemirov.guesstheartist:id/button;text=Read More;desc=;bounds=[[53, 783], [282, 846]](TopicDetailActivity/TextView-Read More))</td></tr>\n</table>",
+      "label": "56",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=65aa8ada4841c11a3bc3803ac52c476f, view=class=android.widget.TextView;res=com.pavelkozemirov.guesstheartist:id/button;text=Read More;desc=;bounds=[[53, 783], [282, 846]](TopicDetailActivity/TextView-Read More))",
+          "event_id": 56,
+          "event_type": "click",
+          "view_images": [
+            "views/view_8f293009652317b70ffbf1cffefd316c.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "66afe5fe41699cde45bc3127f28b3ded",
+      "to": "3893014ee435e5b8e50b3f09b5c1a8c5",
+      "id": "66afe5fe41699cde45bc3127f28b3ded-->3893014ee435e5b8e50b3f09b5c1a8c5",
+      "title": "<table class=\"table\">\n<tr><th>22</th><td>TouchEvent(state=66afe5fe41699cde45bc3127f28b3ded, view=class=android.widget.Button;res=com.pavelkozemirov.guesstheartist:id/hp_dialog_try_button;text=UNLIMITED LESSONS;desc=;bounds=[[215, 1458], [865, 1602]](MainActivity/Button-UNLIMITED ))</td></tr>\n</table>",
+      "label": "22",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=66afe5fe41699cde45bc3127f28b3ded, view=class=android.widget.Button;res=com.pavelkozemirov.guesstheartist:id/hp_dialog_try_button;text=UNLIMITED LESSONS;desc=;bounds=[[215, 1458], [865, 1602]](MainActivity/Button-UNLIMITED ))",
+          "event_id": 22,
+          "event_type": "click",
+          "view_images": [
+            "views/view_21e16bc43a8891d09873bc526903737c.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "66afe5fe41699cde45bc3127f28b3ded",
+      "to": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "id": "66afe5fe41699cde45bc3127f28b3ded-->1ef3f4aa22ff9f3d63fa25baed745a75",
+      "title": "<table class=\"table\">\n<tr><th>80</th><td>TouchEvent(state=66afe5fe41699cde45bc3127f28b3ded, view=class=android.widget.Button;res=com.pavelkozemirov.guesstheartist:id/hp_dialog_skip_button;text=WAIT FOR HEART RECOV;desc=;bounds=[[215, 1602], [865, 1728]](MainActivity/Button-WAIT FOR H))</td></tr>\n</table>",
+      "label": "80",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=66afe5fe41699cde45bc3127f28b3ded, view=class=android.widget.Button;res=com.pavelkozemirov.guesstheartist:id/hp_dialog_skip_button;text=WAIT FOR HEART RECOV;desc=;bounds=[[215, 1602], [865, 1728]](MainActivity/Button-WAIT FOR H))",
+          "event_id": 80,
+          "event_type": "click",
+          "view_images": [
+            "views/view_960f2070a42a63390a374724d3dc0574.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "3893014ee435e5b8e50b3f09b5c1a8c5",
+      "to": "f0bcb01418fac2049184bedbd1530368",
+      "id": "3893014ee435e5b8e50b3f09b5c1a8c5-->f0bcb01418fac2049184bedbd1530368",
+      "title": "<table class=\"table\">\n<tr><th>23</th><td>TouchEvent(state=3893014ee435e5b8e50b3f09b5c1a8c5, view=class=android.widget.ImageButton;res=com.pavelkozemirov.guesstheartist:id/subscription_act_close_button;text=;desc=;bounds=[[32, 32], [106, 106]](PaywallActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "23",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=3893014ee435e5b8e50b3f09b5c1a8c5, view=class=android.widget.ImageButton;res=com.pavelkozemirov.guesstheartist:id/subscription_act_close_button;text=;desc=;bounds=[[32, 32], [106, 106]](PaywallActivity/ImageButton-))",
+          "event_id": 23,
+          "event_type": "click",
+          "view_images": [
+            "views/view_440cedbd432c58ed6b8932e20d78e061.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "3893014ee435e5b8e50b3f09b5c1a8c5",
+      "to": "96071e142045854e0e531150969df48c",
+      "id": "3893014ee435e5b8e50b3f09b5c1a8c5-->96071e142045854e0e531150969df48c",
+      "title": "<table class=\"table\">\n<tr><th>82</th><td>TouchEvent(state=3893014ee435e5b8e50b3f09b5c1a8c5, view=class=android.widget.RadioButton;res=com.pavelkozemirov.guesstheartist:id/paywall_rb_1;text=;desc=;bounds=[[53, 1471], [1027, 1671]](PaywallActivity/RadioButton-))</td></tr>\n</table>",
+      "label": "82",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=3893014ee435e5b8e50b3f09b5c1a8c5, view=class=android.widget.RadioButton;res=com.pavelkozemirov.guesstheartist:id/paywall_rb_1;text=;desc=;bounds=[[53, 1471], [1027, 1671]](PaywallActivity/RadioButton-))",
+          "event_id": 82,
+          "event_type": "click",
+          "view_images": [
+            "views/view_7695ea52183e766563f43dd77a5e6e66.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "e559ebadc04c3988c7c88ea5b424e9d0",
+      "to": "92beadbc92acd7929bcd2bd8c61938f0",
+      "id": "e559ebadc04c3988c7c88ea5b424e9d0-->92beadbc92acd7929bcd2bd8c61938f0",
+      "title": "<table class=\"table\">\n<tr><th>25</th><td>TouchEvent(state=e559ebadc04c3988c7c88ea5b424e9d0, view=class=android.widget.ImageButton;res=com.pavelkozemirov.guesstheartist:id/subscription_act_close_button;text=;desc=;bounds=[[32, 32], [106, 106]](PaywallActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "25",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=e559ebadc04c3988c7c88ea5b424e9d0, view=class=android.widget.ImageButton;res=com.pavelkozemirov.guesstheartist:id/subscription_act_close_button;text=;desc=;bounds=[[32, 32], [106, 106]](PaywallActivity/ImageButton-))",
+          "event_id": 25,
+          "event_type": "click",
+          "view_images": [
+            "views/view_440cedbd432c58ed6b8932e20d78e061.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "c7a45187c208082cba6fd9c9d0937366",
+      "to": "f0bcb01418fac2049184bedbd1530368",
+      "id": "c7a45187c208082cba6fd9c9d0937366-->f0bcb01418fac2049184bedbd1530368",
+      "title": "<table class=\"table\">\n<tr><th>28</th><td>TouchEvent(state=c7a45187c208082cba6fd9c9d0937366, view=class=android.widget.FrameLayout;res=com.pavelkozemirov.guesstheartist:id/navigation_learning;text=;desc=Learning;bounds=[[0, 2253], [360, 2400]](MainActivity/FrameLayout-))</td></tr>\n</table>",
+      "label": "28",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=c7a45187c208082cba6fd9c9d0937366, view=class=android.widget.FrameLayout;res=com.pavelkozemirov.guesstheartist:id/navigation_learning;text=;desc=Learning;bounds=[[0, 2253], [360, 2400]](MainActivity/FrameLayout-))",
+          "event_id": 28,
+          "event_type": "click",
+          "view_images": [
+            "views/view_c3410c621bf3e310345d7f752509bfc7.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "c7a45187c208082cba6fd9c9d0937366",
+      "to": "6a1bae3361580446e7e8efd0e4bab1de",
+      "id": "c7a45187c208082cba6fd9c9d0937366-->6a1bae3361580446e7e8efd0e4bab1de",
+      "title": "<table class=\"table\">\n<tr><th>91</th><td>TouchEvent(state=c7a45187c208082cba6fd9c9d0937366, view=class=android.widget.FrameLayout;res=com.pavelkozemirov.guesstheartist:id/navigation_profile;text=;desc=Profile;bounds=[[720, 2253], [1080, 2400]](MainActivity/FrameLayout-))</td></tr>\n</table>",
+      "label": "91",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=c7a45187c208082cba6fd9c9d0937366, view=class=android.widget.FrameLayout;res=com.pavelkozemirov.guesstheartist:id/navigation_profile;text=;desc=Profile;bounds=[[720, 2253], [1080, 2400]](MainActivity/FrameLayout-))",
+          "event_id": 91,
+          "event_type": "click",
+          "view_images": [
+            "views/view_7e604fef9500970a88d5a68811810586.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "c7a45187c208082cba6fd9c9d0937366",
+      "to": "92beadbc92acd7929bcd2bd8c61938f0",
+      "id": "c7a45187c208082cba6fd9c9d0937366-->92beadbc92acd7929bcd2bd8c61938f0",
+      "title": "<table class=\"table\">\n<tr><th>91</th><td>TouchEvent(state=c7a45187c208082cba6fd9c9d0937366, view=class=android.widget.TextView;res=com.pavelkozemirov.guesstheartist:id/pager_artwork_name_text_view;text=St Mary Magdalene;desc=;bounds=[[53, 1070], [1027, 1148]](MainActivity/TextView-St Mary Ma))</td></tr>\n</table>",
+      "label": "91",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=c7a45187c208082cba6fd9c9d0937366, view=class=android.widget.TextView;res=com.pavelkozemirov.guesstheartist:id/pager_artwork_name_text_view;text=St Mary Magdalene;desc=;bounds=[[53, 1070], [1027, 1148]](MainActivity/TextView-St Mary Ma))",
+          "event_id": 91,
+          "event_type": "click",
+          "view_images": [
+            "views/view_bda14d7e7377d2b0f327e8af0246b203.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "6a1bae3361580446e7e8efd0e4bab1de",
+      "to": "8cf81350f2affae02b201e19dfcd05d2",
+      "id": "6a1bae3361580446e7e8efd0e4bab1de-->8cf81350f2affae02b201e19dfcd05d2",
+      "title": "<table class=\"table\">\n<tr><th>96</th><td>TouchEvent(state=6a1bae3361580446e7e8efd0e4bab1de, view=class=android.widget.ImageView;res=com.pavelkozemirov.guesstheartist:id/settings_button;text=;desc=;bounds=[[943, 0], [1027, 168]](MainActivity/ImageView-))</td></tr>\n</table>",
+      "label": "96",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=6a1bae3361580446e7e8efd0e4bab1de, view=class=android.widget.ImageView;res=com.pavelkozemirov.guesstheartist:id/settings_button;text=;desc=;bounds=[[943, 0], [1027, 168]](MainActivity/ImageView-))",
+          "event_id": 96,
+          "event_type": "click",
+          "view_images": [
+            "views/view_6189db4f295d3f434f5605689552c5b8.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "6a1bae3361580446e7e8efd0e4bab1de",
+      "to": "f44436ce03043773d9429e66e3c7f061",
+      "id": "6a1bae3361580446e7e8efd0e4bab1de-->f44436ce03043773d9429e66e3c7f061",
+      "title": "<table class=\"table\">\n<tr><th>41</th><td>TouchEvent(state=6a1bae3361580446e7e8efd0e4bab1de, view=class=android.widget.Button;res=com.pavelkozemirov.guesstheartist:id/subscription_button_profile;text=GET MORE FEATURES;desc=;bounds=[[156, 168], [923, 315]](MainActivity/Button-GET MORE F))</td></tr>\n</table>",
+      "label": "41",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=6a1bae3361580446e7e8efd0e4bab1de, view=class=android.widget.Button;res=com.pavelkozemirov.guesstheartist:id/subscription_button_profile;text=GET MORE FEATURES;desc=;bounds=[[156, 168], [923, 315]](MainActivity/Button-GET MORE F))",
+          "event_id": 41,
+          "event_type": "click",
+          "view_images": [
+            "views/view_7403d63dcaeb7cc1c71feb2044eb554e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "6a1bae3361580446e7e8efd0e4bab1de",
+      "to": "e8896f9e4e9d694879496d836f369dd8",
+      "id": "6a1bae3361580446e7e8efd0e4bab1de-->e8896f9e4e9d694879496d836f369dd8",
+      "title": "<table class=\"table\">\n<tr><th>86</th><td>TouchEvent(state=6a1bae3361580446e7e8efd0e4bab1de, view=class=android.view.ViewGroup;res=None;text=;desc=;bounds=[[53, 733], [378, 996]](MainActivity/ViewGroup-))</td></tr>\n</table>",
+      "label": "86",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=6a1bae3361580446e7e8efd0e4bab1de, view=class=android.view.ViewGroup;res=None;text=;desc=;bounds=[[53, 733], [378, 996]](MainActivity/ViewGroup-))",
+          "event_id": 86,
+          "event_type": "click",
+          "view_images": [
+            "views/view_5307092e7c25a1441407ff279df45dd9.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "6a1bae3361580446e7e8efd0e4bab1de",
+      "to": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "id": "6a1bae3361580446e7e8efd0e4bab1de-->1ef3f4aa22ff9f3d63fa25baed745a75",
+      "title": "<table class=\"table\">\n<tr><th>88</th><td>TouchEvent(state=6a1bae3361580446e7e8efd0e4bab1de, view=class=android.widget.FrameLayout;res=com.pavelkozemirov.guesstheartist:id/navigation_learning;text=;desc=Learning;bounds=[[0, 2253], [360, 2400]](MainActivity/FrameLayout-))</td></tr>\n</table>",
+      "label": "88",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=6a1bae3361580446e7e8efd0e4bab1de, view=class=android.widget.FrameLayout;res=com.pavelkozemirov.guesstheartist:id/navigation_learning;text=;desc=Learning;bounds=[[0, 2253], [360, 2400]](MainActivity/FrameLayout-))",
+          "event_id": 88,
+          "event_type": "click",
+          "view_images": [
+            "views/view_c3410c621bf3e310345d7f752509bfc7.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "6a1bae3361580446e7e8efd0e4bab1de",
+      "to": "c7a45187c208082cba6fd9c9d0937366",
+      "id": "6a1bae3361580446e7e8efd0e4bab1de-->c7a45187c208082cba6fd9c9d0937366",
+      "title": "<table class=\"table\">\n<tr><th>90</th><td>TouchEvent(state=6a1bae3361580446e7e8efd0e4bab1de, view=class=android.widget.FrameLayout;res=com.pavelkozemirov.guesstheartist:id/navigation_daily;text=;desc=Today;bounds=[[360, 2253], [720, 2400]](MainActivity/FrameLayout-))</td></tr>\n</table>",
+      "label": "90",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=6a1bae3361580446e7e8efd0e4bab1de, view=class=android.widget.FrameLayout;res=com.pavelkozemirov.guesstheartist:id/navigation_daily;text=;desc=Today;bounds=[[360, 2253], [720, 2400]](MainActivity/FrameLayout-))",
+          "event_id": 90,
+          "event_type": "click",
+          "view_images": [
+            "views/view_4fc8efc4780561a4982acdf82dc1dd5a.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "6a1bae3361580446e7e8efd0e4bab1de",
+      "to": "b5becb6a31d269fa4dfd7a5629afdc19",
+      "id": "6a1bae3361580446e7e8efd0e4bab1de-->b5becb6a31d269fa4dfd7a5629afdc19",
+      "title": "<table class=\"table\">\n<tr><th>92</th><td>KeyEvent(state=6a1bae3361580446e7e8efd0e4bab1de, name=BACK)</td></tr>\n</table>",
+      "label": "92",
+      "events": [
+        {
+          "event_str": "KeyEvent(state=6a1bae3361580446e7e8efd0e4bab1de, name=BACK)",
+          "event_id": 92,
+          "event_type": "key",
+          "view_images": []
+        }
+      ]
+    },
+    {
+      "from": "8cf81350f2affae02b201e19dfcd05d2",
+      "to": "1d43cea9158d195c549fac2bf64c8e74",
+      "id": "8cf81350f2affae02b201e19dfcd05d2-->1d43cea9158d195c549fac2bf64c8e74",
+      "title": "<table class=\"table\">\n<tr><th>31</th><td>TouchEvent(state=8cf81350f2affae02b201e19dfcd05d2, view=class=android.widget.LinearLayout;res=None;text=;desc=;bounds=[[0, 135], [1080, 276]](SettingsActivity/LinearLayout-))</td></tr>\n<tr><th>33</th><td>TouchEvent(state=8cf81350f2affae02b201e19dfcd05d2, view=class=android.widget.LinearLayout;res=None;text=;desc=;bounds=[[0, 411], [1080, 552]](SettingsActivity/LinearLayout-))</td></tr>\n</table>",
+      "label": "31, 33",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=8cf81350f2affae02b201e19dfcd05d2, view=class=android.widget.LinearLayout;res=None;text=;desc=;bounds=[[0, 135], [1080, 276]](SettingsActivity/LinearLayout-))",
+          "event_id": 31,
+          "event_type": "click",
+          "view_images": [
+            "views/view_20d41e9dbb2d202f740288f6af1a28dd.png"
+          ]
+        },
+        {
+          "event_str": "TouchEvent(state=8cf81350f2affae02b201e19dfcd05d2, view=class=android.widget.LinearLayout;res=None;text=;desc=;bounds=[[0, 411], [1080, 552]](SettingsActivity/LinearLayout-))",
+          "event_id": 33,
+          "event_type": "click",
+          "view_images": [
+            "views/view_68cbde3ed31f9f879fdc6aa581f22267.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "8cf81350f2affae02b201e19dfcd05d2",
+      "to": "f5947793335c843ceceed68572182cf2",
+      "id": "8cf81350f2affae02b201e19dfcd05d2-->f5947793335c843ceceed68572182cf2",
+      "title": "<table class=\"table\">\n<tr><th>35</th><td>TouchEvent(state=8cf81350f2affae02b201e19dfcd05d2, view=class=android.view.ViewGroup;res=None;text=;desc=;bounds=[[0, 552], [1080, 744]](SettingsActivity/ViewGroup-))</td></tr>\n</table>",
+      "label": "35",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=8cf81350f2affae02b201e19dfcd05d2, view=class=android.view.ViewGroup;res=None;text=;desc=;bounds=[[0, 552], [1080, 744]](SettingsActivity/ViewGroup-))",
+          "event_id": 35,
+          "event_type": "click",
+          "view_images": [
+            "views/view_218f93839cf704fd892d2bf94c1c8b12.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "8cf81350f2affae02b201e19dfcd05d2",
+      "to": "6a1bae3361580446e7e8efd0e4bab1de",
+      "id": "8cf81350f2affae02b201e19dfcd05d2-->6a1bae3361580446e7e8efd0e4bab1de",
+      "title": "<table class=\"table\">\n<tr><th>40</th><td>TouchEvent(state=8cf81350f2affae02b201e19dfcd05d2, view=class=android.widget.Switch;res=com.pavelkozemirov.guesstheartist:id/layout_settings_timepicker_switch;text=;desc=;bounds=[[916, 613], [1038, 684]](SettingsActivity/Switch-))</td></tr>\n</table>",
+      "label": "40",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=8cf81350f2affae02b201e19dfcd05d2, view=class=android.widget.Switch;res=com.pavelkozemirov.guesstheartist:id/layout_settings_timepicker_switch;text=;desc=;bounds=[[916, 613], [1038, 684]](SettingsActivity/Switch-))",
+          "event_id": 40,
+          "event_type": "click",
+          "view_images": [
+            "views/view_aed1fd8c4bb7928db90c36c475e4943c.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "8cf81350f2affae02b201e19dfcd05d2",
+      "to": "46d602aabf7a9d992d5957c3383346bb",
+      "id": "8cf81350f2affae02b201e19dfcd05d2-->46d602aabf7a9d992d5957c3383346bb",
+      "title": "<table class=\"table\">\n<tr><th>97</th><td>TouchEvent(state=8cf81350f2affae02b201e19dfcd05d2, view=class=android.widget.LinearLayout;res=None;text=;desc=;bounds=[[0, 879], [1080, 1020]](SettingsActivity/LinearLayout-))</td></tr>\n</table>",
+      "label": "97",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=8cf81350f2affae02b201e19dfcd05d2, view=class=android.widget.LinearLayout;res=None;text=;desc=;bounds=[[0, 879], [1080, 1020]](SettingsActivity/LinearLayout-))",
+          "event_id": 97,
+          "event_type": "click",
+          "view_images": [
+            "views/view_6b8780f2321b7192200250d8ac438acc.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "8cf81350f2affae02b201e19dfcd05d2",
+      "to": "353f0ae9af0ad69e7c84c98558eebd54",
+      "id": "8cf81350f2affae02b201e19dfcd05d2-->353f0ae9af0ad69e7c84c98558eebd54",
+      "title": "<table class=\"table\">\n<tr><th>98</th><td>TouchEvent(state=8cf81350f2affae02b201e19dfcd05d2, view=class=android.widget.LinearLayout;res=None;text=;desc=;bounds=[[0, 1020], [1080, 1161]](SettingsActivity/LinearLayout-))</td></tr>\n</table>",
+      "label": "98",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=8cf81350f2affae02b201e19dfcd05d2, view=class=android.widget.LinearLayout;res=None;text=;desc=;bounds=[[0, 1020], [1080, 1161]](SettingsActivity/LinearLayout-))",
+          "event_id": 98,
+          "event_type": "click",
+          "view_images": [
+            "views/view_2fc3d1c5a57a4a1750432d92e87fe137.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1d43cea9158d195c549fac2bf64c8e74",
+      "to": "8cf81350f2affae02b201e19dfcd05d2",
+      "id": "1d43cea9158d195c549fac2bf64c8e74-->8cf81350f2affae02b201e19dfcd05d2",
+      "title": "<table class=\"table\">\n<tr><th>32</th><td>TouchEvent(state=1d43cea9158d195c549fac2bf64c8e74, view=class=android.widget.LinearLayout;res=None;text=;desc=;bounds=[[0, 135], [1080, 276]](SettingsActivity/LinearLayout-))</td></tr>\n<tr><th>34</th><td>TouchEvent(state=1d43cea9158d195c549fac2bf64c8e74, view=class=android.widget.LinearLayout;res=None;text=;desc=;bounds=[[0, 411], [1080, 552]](SettingsActivity/LinearLayout-))</td></tr>\n</table>",
+      "label": "32, 34",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=1d43cea9158d195c549fac2bf64c8e74, view=class=android.widget.LinearLayout;res=None;text=;desc=;bounds=[[0, 135], [1080, 276]](SettingsActivity/LinearLayout-))",
+          "event_id": 32,
+          "event_type": "click",
+          "view_images": [
+            "views/view_20d41e9dbb2d202f740288f6af1a28dd.png"
+          ]
+        },
+        {
+          "event_str": "TouchEvent(state=1d43cea9158d195c549fac2bf64c8e74, view=class=android.widget.LinearLayout;res=None;text=;desc=;bounds=[[0, 411], [1080, 552]](SettingsActivity/LinearLayout-))",
+          "event_id": 34,
+          "event_type": "click",
+          "view_images": [
+            "views/view_68cbde3ed31f9f879fdc6aa581f22267.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "f5947793335c843ceceed68572182cf2",
+      "to": "eb9a60cd6bb7b2f51ab19b5772c1b100",
+      "id": "f5947793335c843ceceed68572182cf2-->eb9a60cd6bb7b2f51ab19b5772c1b100",
+      "title": "<table class=\"table\">\n<tr><th>36</th><td>TouchEvent(state=f5947793335c843ceceed68572182cf2, view=class=android.widget.Button;res=None;text=30;desc=;bounds=[[455, 896], [623, 1069]](SettingsActivity/Button-30))</td></tr>\n</table>",
+      "label": "36",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=f5947793335c843ceceed68572182cf2, view=class=android.widget.Button;res=None;text=30;desc=;bounds=[[455, 896], [623, 1069]](SettingsActivity/Button-30))",
+          "event_id": 36,
+          "event_type": "click",
+          "view_images": [
+            "views/view_f7fa0bccd0b758a0a2b15d9e0eddd7c8.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "f5947793335c843ceceed68572182cf2",
+      "to": "353f0ae9af0ad69e7c84c98558eebd54",
+      "id": "f5947793335c843ceceed68572182cf2-->353f0ae9af0ad69e7c84c98558eebd54",
+      "title": "<table class=\"table\">\n<tr><th>38</th><td>TouchEvent(state=f5947793335c843ceceed68572182cf2, view=class=android.widget.EditText;res=android:id/numberpicker_input;text=AM;desc=;bounds=[[665, 1069], [833, 1195]](SettingsActivity/EditText-AM))</td></tr>\n</table>",
+      "label": "38",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=f5947793335c843ceceed68572182cf2, view=class=android.widget.EditText;res=android:id/numberpicker_input;text=AM;desc=;bounds=[[665, 1069], [833, 1195]](SettingsActivity/EditText-AM))",
+          "event_id": 38,
+          "event_type": "click",
+          "view_images": [
+            "views/view_adf88247cd6407005540289b41c1daa7.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "eb9a60cd6bb7b2f51ab19b5772c1b100",
+      "to": "f5947793335c843ceceed68572182cf2",
+      "id": "eb9a60cd6bb7b2f51ab19b5772c1b100-->f5947793335c843ceceed68572182cf2",
+      "title": "<table class=\"table\">\n<tr><th>37</th><td>TouchEvent(state=eb9a60cd6bb7b2f51ab19b5772c1b100, view=class=android.widget.Button;res=android:id/aerr_close;text=Close app;desc=;bounds=[[70, 1142], [1010, 1268]](SettingsActivity/Button-Close app))</td></tr>\n</table>",
+      "label": "37",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=eb9a60cd6bb7b2f51ab19b5772c1b100, view=class=android.widget.Button;res=android:id/aerr_close;text=Close app;desc=;bounds=[[70, 1142], [1010, 1268]](SettingsActivity/Button-Close app))",
+          "event_id": 37,
+          "event_type": "click",
+          "view_images": [
+            "views/view_77cba30996e1975385c784eae51a36be.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "353f0ae9af0ad69e7c84c98558eebd54",
+      "to": "8cf81350f2affae02b201e19dfcd05d2",
+      "id": "353f0ae9af0ad69e7c84c98558eebd54-->8cf81350f2affae02b201e19dfcd05d2",
+      "title": "<table class=\"table\">\n<tr><th>39</th><td>KeyEvent(state=353f0ae9af0ad69e7c84c98558eebd54, name=BACK)</td></tr>\n</table>",
+      "label": "39",
+      "events": [
+        {
+          "event_str": "KeyEvent(state=353f0ae9af0ad69e7c84c98558eebd54, name=BACK)",
+          "event_id": 39,
+          "event_type": "key",
+          "view_images": []
+        }
+      ]
+    },
+    {
+      "from": "353f0ae9af0ad69e7c84c98558eebd54",
+      "to": "2b1989e2199939e3eeb673a225827405",
+      "id": "353f0ae9af0ad69e7c84c98558eebd54-->2b1989e2199939e3eeb673a225827405",
+      "title": "<table class=\"table\">\n<tr><th>99</th><td>TouchEvent(state=353f0ae9af0ad69e7c84c98558eebd54, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 10], [147, 157]](ComposeActivityGmailExternal/ImageButton-))</td></tr>\n</table>",
+      "label": "99",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=353f0ae9af0ad69e7c84c98558eebd54, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 10], [147, 157]](ComposeActivityGmailExternal/ImageButton-))",
+          "event_id": 99,
+          "event_type": "click",
+          "view_images": [
+            "views/view_5c8facff88e522033d04dd3ea44f556f.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "7e2324545a2dbb4b205a106288e59687",
+      "to": "f0bcb01418fac2049184bedbd1530368",
+      "id": "7e2324545a2dbb4b205a106288e59687-->f0bcb01418fac2049184bedbd1530368",
+      "title": "<table class=\"table\">\n<tr><th>43</th><td>TouchEvent(state=7e2324545a2dbb4b205a106288e59687, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "43",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=7e2324545a2dbb4b205a106288e59687, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))",
+          "event_id": 43,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "to": "fe7b7a141e6d89d312e05f833696d235",
+      "id": "1ef3f4aa22ff9f3d63fa25baed745a75-->fe7b7a141e6d89d312e05f833696d235",
+      "title": "<table class=\"table\">\n<tr><th>45</th><td>TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[53, 0], [540, 51]](MainActivity/RelativeLayout-))</td></tr>\n</table>",
+      "label": "45",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[53, 0], [540, 51]](MainActivity/RelativeLayout-))",
+          "event_id": 45,
+          "event_type": "click",
+          "view_images": [
+            "views/view_1f4ef5dcfac29d4059f0c52cb108a27b.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "to": "01aa0cae53f82037fd7063c6ddd2494b",
+      "id": "1ef3f4aa22ff9f3d63fa25baed745a75-->01aa0cae53f82037fd7063c6ddd2494b",
+      "title": "<table class=\"table\">\n<tr><th>48</th><td>TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[540, 0], [1027, 51]](MainActivity/RelativeLayout-))</td></tr>\n</table>",
+      "label": "48",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[540, 0], [1027, 51]](MainActivity/RelativeLayout-))",
+          "event_id": 48,
+          "event_type": "click",
+          "view_images": [
+            "views/view_dad0773f898f5705ac6e2e25ea25406b.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "to": "4397f1ce339348920b1da44ec2876c4e",
+      "id": "1ef3f4aa22ff9f3d63fa25baed745a75-->4397f1ce339348920b1da44ec2876c4e",
+      "title": "<table class=\"table\">\n<tr><th>52</th><td>TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[53, 51], [540, 470]](MainActivity/RelativeLayout-))</td></tr>\n</table>",
+      "label": "52",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[53, 51], [540, 470]](MainActivity/RelativeLayout-))",
+          "event_id": 52,
+          "event_type": "click",
+          "view_images": [
+            "views/view_c7ceab1139ca90bd9c06883164725106.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "to": "65aa8ada4841c11a3bc3803ac52c476f",
+      "id": "1ef3f4aa22ff9f3d63fa25baed745a75-->65aa8ada4841c11a3bc3803ac52c476f",
+      "title": "<table class=\"table\">\n<tr><th>55</th><td>TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[540, 51], [1027, 470]](MainActivity/RelativeLayout-))</td></tr>\n</table>",
+      "label": "55",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[540, 51], [1027, 470]](MainActivity/RelativeLayout-))",
+          "event_id": 55,
+          "event_type": "click",
+          "view_images": [
+            "views/view_06311cfae9b5002e9fe4ba0b0862ca22.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "to": "4834de62ec7a170bb04b7159e91905d3",
+      "id": "1ef3f4aa22ff9f3d63fa25baed745a75-->4834de62ec7a170bb04b7159e91905d3",
+      "title": "<table class=\"table\">\n<tr><th>58</th><td>TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[53, 470], [540, 889]](MainActivity/RelativeLayout-))</td></tr>\n</table>",
+      "label": "58",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[53, 470], [540, 889]](MainActivity/RelativeLayout-))",
+          "event_id": 58,
+          "event_type": "click",
+          "view_images": [
+            "views/view_38a4420740d55a61ebe49021bd1df4c1.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "to": "485e4a63ea80e76b43b41859dbc9c4b9",
+      "id": "1ef3f4aa22ff9f3d63fa25baed745a75-->485e4a63ea80e76b43b41859dbc9c4b9",
+      "title": "<table class=\"table\">\n<tr><th>60</th><td>TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[540, 470], [1027, 889]](MainActivity/RelativeLayout-))</td></tr>\n</table>",
+      "label": "60",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[540, 470], [1027, 889]](MainActivity/RelativeLayout-))",
+          "event_id": 60,
+          "event_type": "click",
+          "view_images": [
+            "views/view_e243b14657db4b26ec7475287179c8d7.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "to": "e77b22329d74100238dd4908deb253e8",
+      "id": "1ef3f4aa22ff9f3d63fa25baed745a75-->e77b22329d74100238dd4908deb253e8",
+      "title": "<table class=\"table\">\n<tr><th>62</th><td>TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[53, 889], [540, 1308]](MainActivity/RelativeLayout-))</td></tr>\n</table>",
+      "label": "62",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[53, 889], [540, 1308]](MainActivity/RelativeLayout-))",
+          "event_id": 62,
+          "event_type": "click",
+          "view_images": [
+            "views/view_bc6abc37d7aebc80ef93880a82def218.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "to": "a040c7fc92cdf663a66f9f1b15f9c07e",
+      "id": "1ef3f4aa22ff9f3d63fa25baed745a75-->a040c7fc92cdf663a66f9f1b15f9c07e",
+      "title": "<table class=\"table\">\n<tr><th>64</th><td>TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[540, 889], [1027, 1308]](MainActivity/RelativeLayout-))</td></tr>\n</table>",
+      "label": "64",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[540, 889], [1027, 1308]](MainActivity/RelativeLayout-))",
+          "event_id": 64,
+          "event_type": "click",
+          "view_images": [
+            "views/view_b3adf3ca1126a26ee67ef35ea56eeae6.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "to": "c948acbe56abbebc484a43500a21a670",
+      "id": "1ef3f4aa22ff9f3d63fa25baed745a75-->c948acbe56abbebc484a43500a21a670",
+      "title": "<table class=\"table\">\n<tr><th>66</th><td>TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[53, 1308], [540, 1727]](MainActivity/RelativeLayout-))</td></tr>\n</table>",
+      "label": "66",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[53, 1308], [540, 1727]](MainActivity/RelativeLayout-))",
+          "event_id": 66,
+          "event_type": "click",
+          "view_images": [
+            "views/view_cf44d9091a894e7f1011c40c95c07cfd.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "to": "8a1ba370cb1f283b2c21a9e9cfec33f4",
+      "id": "1ef3f4aa22ff9f3d63fa25baed745a75-->8a1ba370cb1f283b2c21a9e9cfec33f4",
+      "title": "<table class=\"table\">\n<tr><th>68</th><td>TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[540, 1308], [1027, 1727]](MainActivity/RelativeLayout-))</td></tr>\n</table>",
+      "label": "68",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[540, 1308], [1027, 1727]](MainActivity/RelativeLayout-))",
+          "event_id": 68,
+          "event_type": "click",
+          "view_images": [
+            "views/view_5e0562a1cccd5e9ec48b46f44b0b1f9f.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "to": "4a620c644be9f82b5d41be7f2d23d7c9",
+      "id": "1ef3f4aa22ff9f3d63fa25baed745a75-->4a620c644be9f82b5d41be7f2d23d7c9",
+      "title": "<table class=\"table\">\n<tr><th>70</th><td>TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[53, 1727], [540, 2146]](MainActivity/RelativeLayout-))</td></tr>\n</table>",
+      "label": "70",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[53, 1727], [540, 2146]](MainActivity/RelativeLayout-))",
+          "event_id": 70,
+          "event_type": "click",
+          "view_images": [
+            "views/view_cedb6b9b2b8952b2d936f0dba868cc22.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "to": "b6b32acf167563a1c5b51aa3dd77495b",
+      "id": "1ef3f4aa22ff9f3d63fa25baed745a75-->b6b32acf167563a1c5b51aa3dd77495b",
+      "title": "<table class=\"table\">\n<tr><th>72</th><td>TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[540, 1727], [1027, 2146]](MainActivity/RelativeLayout-))</td></tr>\n</table>",
+      "label": "72",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[540, 1727], [1027, 2146]](MainActivity/RelativeLayout-))",
+          "event_id": 72,
+          "event_type": "click",
+          "view_images": [
+            "views/view_eb0b405676d00ea5a93a8881da0fb419.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "to": "e7939da5700f51f13c32c03d71140fc4",
+      "id": "1ef3f4aa22ff9f3d63fa25baed745a75-->e7939da5700f51f13c32c03d71140fc4",
+      "title": "<table class=\"table\">\n<tr><th>74</th><td>TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[53, 2146], [540, 2253]](MainActivity/RelativeLayout-))</td></tr>\n</table>",
+      "label": "74",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[53, 2146], [540, 2253]](MainActivity/RelativeLayout-))",
+          "event_id": 74,
+          "event_type": "click",
+          "view_images": [
+            "views/view_816bd16031d50484c624d9a9099aac2f.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "to": "09526cb8d3f1ffdd615db90567a912d2",
+      "id": "1ef3f4aa22ff9f3d63fa25baed745a75-->09526cb8d3f1ffdd615db90567a912d2",
+      "title": "<table class=\"table\">\n<tr><th>77</th><td>TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[540, 2146], [1027, 2253]](MainActivity/RelativeLayout-))</td></tr>\n</table>",
+      "label": "77",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.RelativeLayout;res=com.pavelkozemirov.guesstheartist:id/mainLayout;text=;desc=;bounds=[[540, 2146], [1027, 2253]](MainActivity/RelativeLayout-))",
+          "event_id": 77,
+          "event_type": "click",
+          "view_images": [
+            "views/view_38435412d0b58320b0bc3b192928d43f.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "to": "66afe5fe41699cde45bc3127f28b3ded",
+      "id": "1ef3f4aa22ff9f3d63fa25baed745a75-->66afe5fe41699cde45bc3127f28b3ded",
+      "title": "<table class=\"table\">\n<tr><th>79</th><td>TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.TextView;res=com.pavelkozemirov.guesstheartist:id/textView_lifes_count;text= 7;desc=;bounds=[[926, 32], [1048, 116]](MainActivity/TextView- 7))</td></tr>\n</table>",
+      "label": "79",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.TextView;res=com.pavelkozemirov.guesstheartist:id/textView_lifes_count;text= 7;desc=;bounds=[[926, 32], [1048, 116]](MainActivity/TextView- 7))",
+          "event_id": 79,
+          "event_type": "click",
+          "view_images": [
+            "views/view_b547d828babfc7798b0a71c4e305ff17.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "to": "3893014ee435e5b8e50b3f09b5c1a8c5",
+      "id": "1ef3f4aa22ff9f3d63fa25baed745a75-->3893014ee435e5b8e50b3f09b5c1a8c5",
+      "title": "<table class=\"table\">\n<tr><th>81</th><td>TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.Button;res=com.pavelkozemirov.guesstheartist:id/subscription_button_topics;text=PREMIUM;desc=;bounds=[[828, 137], [1059, 263]](MainActivity/Button-PREMIUM))</td></tr>\n</table>",
+      "label": "81",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.Button;res=com.pavelkozemirov.guesstheartist:id/subscription_button_topics;text=PREMIUM;desc=;bounds=[[828, 137], [1059, 263]](MainActivity/Button-PREMIUM))",
+          "event_id": 81,
+          "event_type": "click",
+          "view_images": [
+            "views/view_b0ca3309bd93ff561a6493d2a6da9757.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "to": "c7a45187c208082cba6fd9c9d0937366",
+      "id": "1ef3f4aa22ff9f3d63fa25baed745a75-->c7a45187c208082cba6fd9c9d0937366",
+      "title": "<table class=\"table\">\n<tr><th>84</th><td>TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.FrameLayout;res=com.pavelkozemirov.guesstheartist:id/navigation_daily;text=;desc=Today;bounds=[[360, 2253], [720, 2400]](MainActivity/FrameLayout-))</td></tr>\n</table>",
+      "label": "84",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.FrameLayout;res=com.pavelkozemirov.guesstheartist:id/navigation_daily;text=;desc=Today;bounds=[[360, 2253], [720, 2400]](MainActivity/FrameLayout-))",
+          "event_id": 84,
+          "event_type": "click",
+          "view_images": [
+            "views/view_4fc8efc4780561a4982acdf82dc1dd5a.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "to": "6a1bae3361580446e7e8efd0e4bab1de",
+      "id": "1ef3f4aa22ff9f3d63fa25baed745a75-->6a1bae3361580446e7e8efd0e4bab1de",
+      "title": "<table class=\"table\">\n<tr><th>89</th><td>TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.FrameLayout;res=com.pavelkozemirov.guesstheartist:id/navigation_profile;text=;desc=Profile;bounds=[[720, 2253], [1080, 2400]](MainActivity/FrameLayout-))</td></tr>\n</table>",
+      "label": "89",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=1ef3f4aa22ff9f3d63fa25baed745a75, view=class=android.widget.FrameLayout;res=com.pavelkozemirov.guesstheartist:id/navigation_profile;text=;desc=Profile;bounds=[[720, 2253], [1080, 2400]](MainActivity/FrameLayout-))",
+          "event_id": 89,
+          "event_type": "click",
+          "view_images": [
+            "views/view_7e604fef9500970a88d5a68811810586.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "4a8bb26db0d9554c3cdf71b537542686",
+      "to": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "id": "4a8bb26db0d9554c3cdf71b537542686-->1ef3f4aa22ff9f3d63fa25baed745a75",
+      "title": "<table class=\"table\">\n<tr><th>47</th><td>TouchEvent(state=4a8bb26db0d9554c3cdf71b537542686, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "47",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=4a8bb26db0d9554c3cdf71b537542686, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))",
+          "event_id": 47,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "a7a038bca138525f47628cf74ca690be",
+      "to": "c9423361cb7d9ad9b70530a013ca8249",
+      "id": "a7a038bca138525f47628cf74ca690be-->c9423361cb7d9ad9b70530a013ca8249",
+      "title": "<table class=\"table\">\n<tr><th>50</th><td>TouchEvent(state=a7a038bca138525f47628cf74ca690be, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "50",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=a7a038bca138525f47628cf74ca690be, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))",
+          "event_id": 50,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "c9423361cb7d9ad9b70530a013ca8249",
+      "to": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "id": "c9423361cb7d9ad9b70530a013ca8249-->1ef3f4aa22ff9f3d63fa25baed745a75",
+      "title": "<table class=\"table\">\n<tr><th>51</th><td>TouchEvent(state=c9423361cb7d9ad9b70530a013ca8249, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "51",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=c9423361cb7d9ad9b70530a013ca8249, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))",
+          "event_id": 51,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "b49977d5d3f3ad1ab83467d79abc5a53",
+      "to": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "id": "b49977d5d3f3ad1ab83467d79abc5a53-->1ef3f4aa22ff9f3d63fa25baed745a75",
+      "title": "<table class=\"table\">\n<tr><th>54</th><td>TouchEvent(state=b49977d5d3f3ad1ab83467d79abc5a53, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "54",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=b49977d5d3f3ad1ab83467d79abc5a53, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))",
+          "event_id": 54,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "84bfff916bba9105596bbec2b2d124de",
+      "to": "92beadbc92acd7929bcd2bd8c61938f0",
+      "id": "84bfff916bba9105596bbec2b2d124de-->92beadbc92acd7929bcd2bd8c61938f0",
+      "title": "<table class=\"table\">\n<tr><th>57</th><td>TouchEvent(state=84bfff916bba9105596bbec2b2d124de, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "57",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=84bfff916bba9105596bbec2b2d124de, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))",
+          "event_id": 57,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "4834de62ec7a170bb04b7159e91905d3",
+      "to": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "id": "4834de62ec7a170bb04b7159e91905d3-->1ef3f4aa22ff9f3d63fa25baed745a75",
+      "title": "<table class=\"table\">\n<tr><th>59</th><td>TouchEvent(state=4834de62ec7a170bb04b7159e91905d3, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "59",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=4834de62ec7a170bb04b7159e91905d3, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))",
+          "event_id": 59,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "485e4a63ea80e76b43b41859dbc9c4b9",
+      "to": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "id": "485e4a63ea80e76b43b41859dbc9c4b9-->1ef3f4aa22ff9f3d63fa25baed745a75",
+      "title": "<table class=\"table\">\n<tr><th>61</th><td>TouchEvent(state=485e4a63ea80e76b43b41859dbc9c4b9, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "61",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=485e4a63ea80e76b43b41859dbc9c4b9, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))",
+          "event_id": 61,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "e77b22329d74100238dd4908deb253e8",
+      "to": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "id": "e77b22329d74100238dd4908deb253e8-->1ef3f4aa22ff9f3d63fa25baed745a75",
+      "title": "<table class=\"table\">\n<tr><th>63</th><td>TouchEvent(state=e77b22329d74100238dd4908deb253e8, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "63",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=e77b22329d74100238dd4908deb253e8, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))",
+          "event_id": 63,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "a040c7fc92cdf663a66f9f1b15f9c07e",
+      "to": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "id": "a040c7fc92cdf663a66f9f1b15f9c07e-->1ef3f4aa22ff9f3d63fa25baed745a75",
+      "title": "<table class=\"table\">\n<tr><th>65</th><td>TouchEvent(state=a040c7fc92cdf663a66f9f1b15f9c07e, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "65",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=a040c7fc92cdf663a66f9f1b15f9c07e, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))",
+          "event_id": 65,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "c948acbe56abbebc484a43500a21a670",
+      "to": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "id": "c948acbe56abbebc484a43500a21a670-->1ef3f4aa22ff9f3d63fa25baed745a75",
+      "title": "<table class=\"table\">\n<tr><th>67</th><td>TouchEvent(state=c948acbe56abbebc484a43500a21a670, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "67",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=c948acbe56abbebc484a43500a21a670, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))",
+          "event_id": 67,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "8a1ba370cb1f283b2c21a9e9cfec33f4",
+      "to": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "id": "8a1ba370cb1f283b2c21a9e9cfec33f4-->1ef3f4aa22ff9f3d63fa25baed745a75",
+      "title": "<table class=\"table\">\n<tr><th>69</th><td>TouchEvent(state=8a1ba370cb1f283b2c21a9e9cfec33f4, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "69",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=8a1ba370cb1f283b2c21a9e9cfec33f4, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))",
+          "event_id": 69,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "4a620c644be9f82b5d41be7f2d23d7c9",
+      "to": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "id": "4a620c644be9f82b5d41be7f2d23d7c9-->1ef3f4aa22ff9f3d63fa25baed745a75",
+      "title": "<table class=\"table\">\n<tr><th>71</th><td>TouchEvent(state=4a620c644be9f82b5d41be7f2d23d7c9, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "71",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=4a620c644be9f82b5d41be7f2d23d7c9, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))",
+          "event_id": 71,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "b6b32acf167563a1c5b51aa3dd77495b",
+      "to": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "id": "b6b32acf167563a1c5b51aa3dd77495b-->1ef3f4aa22ff9f3d63fa25baed745a75",
+      "title": "<table class=\"table\">\n<tr><th>73</th><td>TouchEvent(state=b6b32acf167563a1c5b51aa3dd77495b, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "73",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=b6b32acf167563a1c5b51aa3dd77495b, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))",
+          "event_id": 73,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "e7939da5700f51f13c32c03d71140fc4",
+      "to": "30c887edf9df83dd11beab4ba1ed7cea",
+      "id": "e7939da5700f51f13c32c03d71140fc4-->30c887edf9df83dd11beab4ba1ed7cea",
+      "title": "<table class=\"table\">\n<tr><th>75</th><td>TouchEvent(state=e7939da5700f51f13c32c03d71140fc4, view=class=android.widget.Button;res=android:id/aerr_close;text=Close app;desc=;bounds=[[70, 1142], [1010, 1268]](TopicDetailActivity/Button-Close app))</td></tr>\n</table>",
+      "label": "75",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=e7939da5700f51f13c32c03d71140fc4, view=class=android.widget.Button;res=android:id/aerr_close;text=Close app;desc=;bounds=[[70, 1142], [1010, 1268]](TopicDetailActivity/Button-Close app))",
+          "event_id": 75,
+          "event_type": "click",
+          "view_images": [
+            "views/view_77cba30996e1975385c784eae51a36be.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "30c887edf9df83dd11beab4ba1ed7cea",
+      "to": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "id": "30c887edf9df83dd11beab4ba1ed7cea-->1ef3f4aa22ff9f3d63fa25baed745a75",
+      "title": "<table class=\"table\">\n<tr><th>76</th><td>TouchEvent(state=30c887edf9df83dd11beab4ba1ed7cea, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "76",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=30c887edf9df83dd11beab4ba1ed7cea, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))",
+          "event_id": 76,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "09526cb8d3f1ffdd615db90567a912d2",
+      "to": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "id": "09526cb8d3f1ffdd615db90567a912d2-->1ef3f4aa22ff9f3d63fa25baed745a75",
+      "title": "<table class=\"table\">\n<tr><th>78</th><td>TouchEvent(state=09526cb8d3f1ffdd615db90567a912d2, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "78",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=09526cb8d3f1ffdd615db90567a912d2, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](TopicDetailActivity/ImageButton-))",
+          "event_id": 78,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "96071e142045854e0e531150969df48c",
+      "to": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "id": "96071e142045854e0e531150969df48c-->1ef3f4aa22ff9f3d63fa25baed745a75",
+      "title": "<table class=\"table\">\n<tr><th>83</th><td>TouchEvent(state=96071e142045854e0e531150969df48c, view=class=android.widget.ImageButton;res=com.pavelkozemirov.guesstheartist:id/subscription_act_close_button;text=;desc=;bounds=[[32, 32], [106, 106]](PaywallActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "83",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=96071e142045854e0e531150969df48c, view=class=android.widget.ImageButton;res=com.pavelkozemirov.guesstheartist:id/subscription_act_close_button;text=;desc=;bounds=[[32, 32], [106, 106]](PaywallActivity/ImageButton-))",
+          "event_id": 83,
+          "event_type": "click",
+          "view_images": [
+            "views/view_440cedbd432c58ed6b8932e20d78e061.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "e8896f9e4e9d694879496d836f369dd8",
+      "to": "6a1bae3361580446e7e8efd0e4bab1de",
+      "id": "e8896f9e4e9d694879496d836f369dd8-->6a1bae3361580446e7e8efd0e4bab1de",
+      "title": "<table class=\"table\">\n<tr><th>87</th><td>TouchEvent(state=e8896f9e4e9d694879496d836f369dd8, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](ArtworkWithDetailsActivity/ImageButton-))</td></tr>\n</table>",
+      "label": "87",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=e8896f9e4e9d694879496d836f369dd8, view=class=android.widget.ImageButton;res=None;text=;desc=;bounds=[[0, 0], [147, 147]](ArtworkWithDetailsActivity/ImageButton-))",
+          "event_id": 87,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63fc4aa7a546f8f32cb273619f31b364.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "b5becb6a31d269fa4dfd7a5629afdc19",
+      "to": "8db58f32215e334345b129ffb2024a79",
+      "id": "b5becb6a31d269fa4dfd7a5629afdc19-->8db58f32215e334345b129ffb2024a79",
+      "title": "<table class=\"table\">\n<tr><th>94</th><td>IntentEvent(intent='am start com.pavelkozemirov.guesstheartist/com.pavelkozemirov.guesstheartist.Views.SplashActivity')</td></tr>\n</table>",
+      "label": "94",
+      "events": [
+        {
+          "event_str": "IntentEvent(intent='am start com.pavelkozemirov.guesstheartist/com.pavelkozemirov.guesstheartist.Views.SplashActivity')",
+          "event_id": 94,
+          "event_type": "intent",
+          "view_images": []
+        }
+      ]
+    },
+    {
+      "from": "8db58f32215e334345b129ffb2024a79",
+      "to": "92beadbc92acd7929bcd2bd8c61938f0",
+      "id": "8db58f32215e334345b129ffb2024a79-->92beadbc92acd7929bcd2bd8c61938f0",
+      "title": "<table class=\"table\">\n<tr><th>93</th><td>TouchEvent(state=8db58f32215e334345b129ffb2024a79, view=class=android.widget.Button;res=android:id/button3;text=LATER;desc=;bounds=[[102, 1325], [274, 1467]](MainActivity/Button-LATER))</td></tr>\n</table>",
+      "label": "93",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=8db58f32215e334345b129ffb2024a79, view=class=android.widget.Button;res=android:id/button3;text=LATER;desc=;bounds=[[102, 1325], [274, 1467]](MainActivity/Button-LATER))",
+          "event_id": 93,
+          "event_type": "click",
+          "view_images": [
+            "views/view_34f7e20b73757fb1e9f5e5fdd0d3c4cc.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "8db58f32215e334345b129ffb2024a79",
+      "to": "b9b6369d7ec5e31e77cc5c7c615c8d11",
+      "id": "8db58f32215e334345b129ffb2024a79-->b9b6369d7ec5e31e77cc5c7c615c8d11",
+      "title": "<table class=\"table\">\n<tr><th>95</th><td>TouchEvent(state=8db58f32215e334345b129ffb2024a79, view=class=android.widget.Button;res=android:id/button1;text=LEAVE A REVIEW;desc=;bounds=[[631, 1325], [978, 1467]](MainActivity/Button-LEAVE A RE))</td></tr>\n</table>",
+      "label": "95",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=8db58f32215e334345b129ffb2024a79, view=class=android.widget.Button;res=android:id/button1;text=LEAVE A REVIEW;desc=;bounds=[[631, 1325], [978, 1467]](MainActivity/Button-LEAVE A RE))",
+          "event_id": 95,
+          "event_type": "click",
+          "view_images": [
+            "views/view_ac68f4b870c4b1831a67e9cbaeb99492.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "b9b6369d7ec5e31e77cc5c7c615c8d11",
+      "to": "f0bcb01418fac2049184bedbd1530368",
+      "id": "b9b6369d7ec5e31e77cc5c7c615c8d11-->f0bcb01418fac2049184bedbd1530368",
+      "title": "<table class=\"table\">\n<tr><th>96</th><td>KeyEvent(state=b9b6369d7ec5e31e77cc5c7c615c8d11, name=BACK)</td></tr>\n</table>",
+      "label": "96",
+      "events": [
+        {
+          "event_str": "KeyEvent(state=b9b6369d7ec5e31e77cc5c7c615c8d11, name=BACK)",
+          "event_id": 96,
+          "event_type": "key",
+          "view_images": []
+        }
+      ]
+    },
+    {
+      "from": "46d602aabf7a9d992d5957c3383346bb",
+      "to": "8cf81350f2affae02b201e19dfcd05d2",
+      "id": "46d602aabf7a9d992d5957c3383346bb-->8cf81350f2affae02b201e19dfcd05d2",
+      "title": "<table class=\"table\">\n<tr><th>97</th><td>IntentEvent(intent='am start com.pavelkozemirov.guesstheartist/com.pavelkozemirov.guesstheartist.Views.SplashActivity')</td></tr>\n</table>",
+      "label": "97",
+      "events": [
+        {
+          "event_str": "IntentEvent(intent='am start com.pavelkozemirov.guesstheartist/com.pavelkozemirov.guesstheartist.Views.SplashActivity')",
+          "event_id": 97,
+          "event_type": "intent",
+          "view_images": []
+        }
+      ]
+    }
+  ],
+  "num_nodes": 47,
+  "num_edges": 100,
+  "num_effective_events": 99,
+  "num_reached_activities": 5,
+  "test_date": "2026-03-28 03:12:21",
+  "time_spent": 1734.822175,
+  "num_transitions": 150,
+  "device_serial": "emulator-5554",
+  "device_model_number": "sdk_gphone_x86",
+  "device_sdk_version": 30,
+  "app_sha256": "688079f8b748e559200784965237fc0306201b2dce17546a2057c8c0e1cf7eff",
+  "app_package": "com.pavelkozemirov.guesstheartist",
+  "app_main_activity": "com.pavelkozemirov.guesstheartist.Views.SplashActivity",
+  "app_num_total_activities": 40
+}

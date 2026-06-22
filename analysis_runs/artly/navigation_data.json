@@ -1,0 +1,660 @@
+{
+  "nodes": [
+    {
+      "id": "3dcf2f49bb5ff17b046dd99b647fb9a9",
+      "name": "MainActivity",
+      "image": "states/screen_2026-03-28_031242.png",
+      "activity": ".Views.Main.MainActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "structure_str": "3dcf2f49bb5ff17b046dd99b647fb9a9",
+      "state_str": "f0bcb01418fac2049184bedbd1530368",
+      "is_outside_app": false,
+      "label": "MainActivity (3dcf2f...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "ce298db8fa053723a8dcc1ab18dd56e6",
+      "name": "TopicDetailActivity",
+      "image": "states/screen_2026-03-28_031307.png",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "structure_str": "ce298db8fa053723a8dcc1ab18dd56e6",
+      "state_str": "f44436ce03043773d9429e66e3c7f061",
+      "is_outside_app": false,
+      "label": "TopicDetailActivity (ce298d...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "name": "TopicDetailActivity",
+      "image": "states/screen_2026-03-28_031331.png",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "structure_str": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "state_str": "59cee9b7b02e54211361dccad2659b29",
+      "is_outside_app": false,
+      "label": "TopicDetailActivity (51f0a3...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "a5300d1399c6a817fd0fb006b1f352b4",
+      "name": "MainActivity",
+      "image": "states/screen_2026-03-28_031406.png",
+      "activity": ".Views.Main.MainActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "structure_str": "a5300d1399c6a817fd0fb006b1f352b4",
+      "state_str": "92beadbc92acd7929bcd2bd8c61938f0",
+      "is_outside_app": false,
+      "label": "MainActivity (a5300d...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "967c69972fdfa1ec75ac435fde0c1e44",
+      "name": "MainActivity",
+      "image": "states/screen_2026-03-28_031651.png",
+      "activity": ".Views.Main.MainActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "structure_str": "967c69972fdfa1ec75ac435fde0c1e44",
+      "state_str": "66afe5fe41699cde45bc3127f28b3ded",
+      "is_outside_app": false,
+      "label": "MainActivity (967c69...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "c8257efb6e216d13dc25ee2e62fe3e97",
+      "name": "PaywallActivity",
+      "image": "states/screen_2026-03-28_031702.png",
+      "activity": ".Views.Paywall.PaywallActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "structure_str": "c8257efb6e216d13dc25ee2e62fe3e97",
+      "state_str": "3893014ee435e5b8e50b3f09b5c1a8c5",
+      "is_outside_app": false,
+      "label": "PaywallActivity (c8257e...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "c3e4d23453a3ae418f41a5393edaf6bc",
+      "name": "MainActivity",
+      "image": "states/screen_2026-03-28_031800.png",
+      "activity": ".Views.Main.MainActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "structure_str": "c3e4d23453a3ae418f41a5393edaf6bc",
+      "state_str": "c7a45187c208082cba6fd9c9d0937366",
+      "is_outside_app": false,
+      "label": "MainActivity (c3e4d2...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "55d08767d66dde71e495b766e0383dff",
+      "name": "MainActivity",
+      "image": "states/screen_2026-03-28_031923.png",
+      "activity": ".Views.Main.MainActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "structure_str": "55d08767d66dde71e495b766e0383dff",
+      "state_str": "6a1bae3361580446e7e8efd0e4bab1de",
+      "is_outside_app": false,
+      "label": "MainActivity (55d087...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "9ac63a32f875d09d7f03d5849b91cae5",
+      "name": "SettingsActivity",
+      "image": "states/screen_2026-03-28_031934.png",
+      "activity": ".Views.Main.SettingsActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "structure_str": "9ac63a32f875d09d7f03d5849b91cae5",
+      "state_str": "8cf81350f2affae02b201e19dfcd05d2",
+      "is_outside_app": false,
+      "label": "SettingsActivity (9ac63a...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "f30ed3296c5e216831c2ff94177d7be7",
+      "name": "SettingsActivity",
+      "image": "states/screen_2026-03-28_032027.png",
+      "activity": ".Views.Main.SettingsActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "structure_str": "f30ed3296c5e216831c2ff94177d7be7",
+      "state_str": "f5947793335c843ceceed68572182cf2",
+      "is_outside_app": false,
+      "label": "SettingsActivity (f30ed3...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "57fcee7cb49597c03c41fd4d3e70b39a",
+      "name": "SettingsActivity",
+      "image": "states/screen_2026-03-28_032109.png",
+      "activity": ".Views.Main.SettingsActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "structure_str": "57fcee7cb49597c03c41fd4d3e70b39a",
+      "state_str": "eb9a60cd6bb7b2f51ab19b5772c1b100",
+      "is_outside_app": false,
+      "label": "SettingsActivity (57fcee...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "372f5682bdd9c2213e514511368fc67b",
+      "name": "ComposeActivityGmailExternal",
+      "image": "states/screen_2026-03-28_032151.png",
+      "activity": ".ComposeActivityGmailExternal",
+      "package": "com.google.android.gm",
+      "structure_str": "372f5682bdd9c2213e514511368fc67b",
+      "state_str": "353f0ae9af0ad69e7c84c98558eebd54",
+      "is_outside_app": true,
+      "label": "ComposeActivityGmailExternal (372f56...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "d122beda25f3a9a478c916ebf4845c53",
+      "name": "MainActivity",
+      "image": "states/screen_2026-03-28_032323.png",
+      "activity": ".Views.Main.MainActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "structure_str": "d122beda25f3a9a478c916ebf4845c53",
+      "state_str": "1ef3f4aa22ff9f3d63fa25baed745a75",
+      "is_outside_app": false,
+      "label": "MainActivity (d122be...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "e48dfeae963ce2acd8e3522949aca11d",
+      "name": "TopicDetailActivity",
+      "image": "states/screen_2026-03-28_032520.png",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "structure_str": "e48dfeae963ce2acd8e3522949aca11d",
+      "state_str": "a7a038bca138525f47628cf74ca690be",
+      "is_outside_app": false,
+      "label": "TopicDetailActivity (e48dfe...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "4c2bae18b8ce72309b1246b6e78c6eaf",
+      "name": "TopicDetailActivity",
+      "image": "states/screen_2026-03-28_033143.png",
+      "activity": ".Views.TopicDetail.TopicDetailActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "structure_str": "4c2bae18b8ce72309b1246b6e78c6eaf",
+      "state_str": "e7939da5700f51f13c32c03d71140fc4",
+      "is_outside_app": false,
+      "label": "TopicDetailActivity (4c2bae...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "1bb03666d55c868f2240c4eaae407a76",
+      "name": "ArtworkWithDetailsActivity",
+      "image": "states/screen_2026-03-28_033400.png",
+      "activity": ".Views.Main.ArtworkWithDetailsActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "structure_str": "1bb03666d55c868f2240c4eaae407a76",
+      "state_str": "e8896f9e4e9d694879496d836f369dd8",
+      "is_outside_app": false,
+      "label": "ArtworkWithDetailsActivity (1bb036...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "15aedcfca8573e59581f306e0ef87197",
+      "name": "MainActivity",
+      "image": "states/screen_2026-03-28_033844.png",
+      "activity": ".Views.Main.MainActivity",
+      "package": "com.pavelkozemirov.guesstheartist",
+      "structure_str": "15aedcfca8573e59581f306e0ef87197",
+      "state_str": "8db58f32215e334345b129ffb2024a79",
+      "is_outside_app": false,
+      "label": "MainActivity (15aedc...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "d8825d30df7a2b0b83bf435ff07c223e",
+      "name": "InAppReviewActivity",
+      "image": "states/screen_2026-03-28_034001.png",
+      "activity": "com.google.android.finsky.inappreviewdialog.InAppReviewActivity",
+      "package": "com.android.vending",
+      "structure_str": "d8825d30df7a2b0b83bf435ff07c223e",
+      "state_str": "b9b6369d7ec5e31e77cc5c7c615c8d11",
+      "is_outside_app": true,
+      "label": "InAppReviewActivity (d8825d...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "c4935cae39b33e98a4bf84e7e2757ced",
+      "name": "ChromeTabbedActivity",
+      "image": "states/screen_2026-03-28_034044.png",
+      "activity": "org.chromium.chrome.browser.ChromeTabbedActivity",
+      "package": "com.android.chrome",
+      "structure_str": "c4935cae39b33e98a4bf84e7e2757ced",
+      "state_str": "46d602aabf7a9d992d5957c3383346bb",
+      "is_outside_app": true,
+      "label": "ChromeTabbedActivity (c4935c...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "source": "3dcf2f49bb5ff17b046dd99b647fb9a9",
+      "target": "ce298db8fa053723a8dcc1ab18dd56e6",
+      "action": "click: <RelativeLayout>",
+      "sequence": 2
+    },
+    {
+      "id": "e2",
+      "source": "3dcf2f49bb5ff17b046dd99b647fb9a9",
+      "target": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "action": "click: <RelativeLayout>",
+      "sequence": 4
+    },
+    {
+      "id": "e3",
+      "source": "3dcf2f49bb5ff17b046dd99b647fb9a9",
+      "target": "967c69972fdfa1ec75ac435fde0c1e44",
+      "action": "click: <TextView> 7</TextView>",
+      "sequence": 21
+    },
+    {
+      "id": "e4",
+      "source": "3dcf2f49bb5ff17b046dd99b647fb9a9",
+      "target": "c8257efb6e216d13dc25ee2e62fe3e97",
+      "action": "click: <Button>PREMIUM</Button>",
+      "sequence": 24
+    },
+    {
+      "id": "e5",
+      "source": "3dcf2f49bb5ff17b046dd99b647fb9a9",
+      "target": "c3e4d23453a3ae418f41a5393edaf6bc",
+      "action": "click: <FrameLayout>",
+      "sequence": 27
+    },
+    {
+      "id": "e6",
+      "source": "3dcf2f49bb5ff17b046dd99b647fb9a9",
+      "target": "55d08767d66dde71e495b766e0383dff",
+      "action": "click: <FrameLayout>",
+      "sequence": 96
+    },
+    {
+      "id": "e7",
+      "source": "3dcf2f49bb5ff17b046dd99b647fb9a9",
+      "target": "d122beda25f3a9a478c916ebf4845c53",
+      "action": "ScrollEvent(state=f0bcb01418fac2049184bedbd1530368, view=class=androidx.recyclerview.widget.RecyclerView;res=com.pavelkozemirov.guesstheartist:id/fragment_courses_recycler_view;text=;desc=;bounds=[[0, 0], [1080, 2253]](MainActivity/RecyclerView-), direction=DOWN)",
+      "sequence": 44
+    },
+    {
+      "id": "e8",
+      "source": "ce298db8fa053723a8dcc1ab18dd56e6",
+      "target": "3dcf2f49bb5ff17b046dd99b647fb9a9",
+      "action": "click: <ImageButton>",
+      "sequence": 3
+    },
+    {
+      "id": "e9",
+      "source": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "target": "3dcf2f49bb5ff17b046dd99b647fb9a9",
+      "action": "click: <ImageButton>",
+      "sequence": 5
+    },
+    {
+      "id": "e10",
+      "source": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "target": "a5300d1399c6a817fd0fb006b1f352b4",
+      "action": "click: <ImageButton>",
+      "sequence": 7
+    },
+    {
+      "id": "e11",
+      "source": "a5300d1399c6a817fd0fb006b1f352b4",
+      "target": "3dcf2f49bb5ff17b046dd99b647fb9a9",
+      "action": "click: <Button>Wait</Button>",
+      "sequence": 26
+    },
+    {
+      "id": "e12",
+      "source": "a5300d1399c6a817fd0fb006b1f352b4",
+      "target": "3dcf2f49bb5ff17b046dd99b647fb9a9",
+      "action": "click: <Button>Close app</Button>",
+      "sequence": 93
+    },
+    {
+      "id": "e13",
+      "source": "a5300d1399c6a817fd0fb006b1f352b4",
+      "target": "d122beda25f3a9a478c916ebf4845c53",
+      "action": "click: <Button>Close app</Button>",
+      "sequence": 57
+    },
+    {
+      "id": "e14",
+      "source": "a5300d1399c6a817fd0fb006b1f352b4",
+      "target": "c3e4d23453a3ae418f41a5393edaf6bc",
+      "action": "click: <Button>Close app</Button>",
+      "sequence": 91
+    },
+    {
+      "id": "e15",
+      "source": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "target": "e48dfeae963ce2acd8e3522949aca11d",
+      "action": "click: <ViewGroup>",
+      "sequence": 49
+    },
+    {
+      "id": "e16",
+      "source": "967c69972fdfa1ec75ac435fde0c1e44",
+      "target": "c8257efb6e216d13dc25ee2e62fe3e97",
+      "action": "click: <Button>UNLIMITED LESSONS</Button>",
+      "sequence": 22
+    },
+    {
+      "id": "e17",
+      "source": "967c69972fdfa1ec75ac435fde0c1e44",
+      "target": "d122beda25f3a9a478c916ebf4845c53",
+      "action": "click: <Button>WAIT FOR HEART RECOV</Button>",
+      "sequence": 80
+    },
+    {
+      "id": "e18",
+      "source": "c8257efb6e216d13dc25ee2e62fe3e97",
+      "target": "3dcf2f49bb5ff17b046dd99b647fb9a9",
+      "action": "click: <ImageButton>",
+      "sequence": 23
+    },
+    {
+      "id": "e19",
+      "source": "c8257efb6e216d13dc25ee2e62fe3e97",
+      "target": "a5300d1399c6a817fd0fb006b1f352b4",
+      "action": "click: <ImageButton>",
+      "sequence": 25
+    },
+    {
+      "id": "e20",
+      "source": "c3e4d23453a3ae418f41a5393edaf6bc",
+      "target": "3dcf2f49bb5ff17b046dd99b647fb9a9",
+      "action": "click: <FrameLayout>",
+      "sequence": 28
+    },
+    {
+      "id": "e21",
+      "source": "c3e4d23453a3ae418f41a5393edaf6bc",
+      "target": "55d08767d66dde71e495b766e0383dff",
+      "action": "click: <FrameLayout>",
+      "sequence": 91
+    },
+    {
+      "id": "e22",
+      "source": "c3e4d23453a3ae418f41a5393edaf6bc",
+      "target": "a5300d1399c6a817fd0fb006b1f352b4",
+      "action": "click: <TextView>St Mary Magdalene</TextView>",
+      "sequence": 91
+    },
+    {
+      "id": "e23",
+      "source": "55d08767d66dde71e495b766e0383dff",
+      "target": "9ac63a32f875d09d7f03d5849b91cae5",
+      "action": "click: <ImageView>",
+      "sequence": 96
+    },
+    {
+      "id": "e24",
+      "source": "55d08767d66dde71e495b766e0383dff",
+      "target": "ce298db8fa053723a8dcc1ab18dd56e6",
+      "action": "click: <Button>GET MORE FEATURES</Button>",
+      "sequence": 41
+    },
+    {
+      "id": "e25",
+      "source": "55d08767d66dde71e495b766e0383dff",
+      "target": "1bb03666d55c868f2240c4eaae407a76",
+      "action": "click: <ViewGroup>",
+      "sequence": 86
+    },
+    {
+      "id": "e26",
+      "source": "55d08767d66dde71e495b766e0383dff",
+      "target": "d122beda25f3a9a478c916ebf4845c53",
+      "action": "click: <FrameLayout>",
+      "sequence": 88
+    },
+    {
+      "id": "e27",
+      "source": "55d08767d66dde71e495b766e0383dff",
+      "target": "c3e4d23453a3ae418f41a5393edaf6bc",
+      "action": "click: <FrameLayout>",
+      "sequence": 90
+    },
+    {
+      "id": "e28",
+      "source": "9ac63a32f875d09d7f03d5849b91cae5",
+      "target": "f30ed3296c5e216831c2ff94177d7be7",
+      "action": "click: <ViewGroup>",
+      "sequence": 35
+    },
+    {
+      "id": "e29",
+      "source": "9ac63a32f875d09d7f03d5849b91cae5",
+      "target": "55d08767d66dde71e495b766e0383dff",
+      "action": "click: <Switch>",
+      "sequence": 40
+    },
+    {
+      "id": "e30",
+      "source": "9ac63a32f875d09d7f03d5849b91cae5",
+      "target": "c4935cae39b33e98a4bf84e7e2757ced",
+      "action": "click: <LinearLayout>",
+      "sequence": 97
+    },
+    {
+      "id": "e31",
+      "source": "9ac63a32f875d09d7f03d5849b91cae5",
+      "target": "372f5682bdd9c2213e514511368fc67b",
+      "action": "click: <LinearLayout>",
+      "sequence": 98
+    },
+    {
+      "id": "e32",
+      "source": "f30ed3296c5e216831c2ff94177d7be7",
+      "target": "57fcee7cb49597c03c41fd4d3e70b39a",
+      "action": "click: <Button>30</Button>",
+      "sequence": 36
+    },
+    {
+      "id": "e33",
+      "source": "f30ed3296c5e216831c2ff94177d7be7",
+      "target": "372f5682bdd9c2213e514511368fc67b",
+      "action": "click: <EditText>AM</EditText>",
+      "sequence": 38
+    },
+    {
+      "id": "e34",
+      "source": "57fcee7cb49597c03c41fd4d3e70b39a",
+      "target": "f30ed3296c5e216831c2ff94177d7be7",
+      "action": "click: <Button>Close app</Button>",
+      "sequence": 37
+    },
+    {
+      "id": "e35",
+      "source": "372f5682bdd9c2213e514511368fc67b",
+      "target": "9ac63a32f875d09d7f03d5849b91cae5",
+      "action": "KeyEvent(state=353f0ae9af0ad69e7c84c98558eebd54, name=BACK)",
+      "sequence": 39
+    },
+    {
+      "id": "e36",
+      "source": "d122beda25f3a9a478c916ebf4845c53",
+      "target": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "action": "click: <RelativeLayout>",
+      "sequence": 45
+    },
+    {
+      "id": "e37",
+      "source": "d122beda25f3a9a478c916ebf4845c53",
+      "target": "4c2bae18b8ce72309b1246b6e78c6eaf",
+      "action": "click: <RelativeLayout>",
+      "sequence": 74
+    },
+    {
+      "id": "e38",
+      "source": "d122beda25f3a9a478c916ebf4845c53",
+      "target": "967c69972fdfa1ec75ac435fde0c1e44",
+      "action": "click: <TextView> 7</TextView>",
+      "sequence": 79
+    },
+    {
+      "id": "e39",
+      "source": "d122beda25f3a9a478c916ebf4845c53",
+      "target": "c8257efb6e216d13dc25ee2e62fe3e97",
+      "action": "click: <Button>PREMIUM</Button>",
+      "sequence": 81
+    },
+    {
+      "id": "e40",
+      "source": "d122beda25f3a9a478c916ebf4845c53",
+      "target": "c3e4d23453a3ae418f41a5393edaf6bc",
+      "action": "click: <FrameLayout>",
+      "sequence": 84
+    },
+    {
+      "id": "e41",
+      "source": "d122beda25f3a9a478c916ebf4845c53",
+      "target": "55d08767d66dde71e495b766e0383dff",
+      "action": "click: <FrameLayout>",
+      "sequence": 89
+    },
+    {
+      "id": "e42",
+      "source": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "target": "d122beda25f3a9a478c916ebf4845c53",
+      "action": "click: <ImageButton>",
+      "sequence": 47
+    },
+    {
+      "id": "e43",
+      "source": "e48dfeae963ce2acd8e3522949aca11d",
+      "target": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "action": "click: <ImageButton>",
+      "sequence": 50
+    },
+    {
+      "id": "e44",
+      "source": "4c2bae18b8ce72309b1246b6e78c6eaf",
+      "target": "51f0a35e9a7310cf718bb40d685c2d7f",
+      "action": "click: <Button>Close app</Button>",
+      "sequence": 75
+    },
+    {
+      "id": "e45",
+      "source": "c8257efb6e216d13dc25ee2e62fe3e97",
+      "target": "d122beda25f3a9a478c916ebf4845c53",
+      "action": "click: <ImageButton>",
+      "sequence": 83
+    },
+    {
+      "id": "e46",
+      "source": "1bb03666d55c868f2240c4eaae407a76",
+      "target": "55d08767d66dde71e495b766e0383dff",
+      "action": "click: <ImageButton>",
+      "sequence": 87
+    },
+    {
+      "id": "e47",
+      "source": "15aedcfca8573e59581f306e0ef87197",
+      "target": "a5300d1399c6a817fd0fb006b1f352b4",
+      "action": "click: <Button>LATER</Button>",
+      "sequence": 93
+    },
+    {
+      "id": "e48",
+      "source": "15aedcfca8573e59581f306e0ef87197",
+      "target": "d8825d30df7a2b0b83bf435ff07c223e",
+      "action": "click: <Button>LEAVE A REVIEW</Button>",
+      "sequence": 95
+    },
+    {
+      "id": "e49",
+      "source": "d8825d30df7a2b0b83bf435ff07c223e",
+      "target": "3dcf2f49bb5ff17b046dd99b647fb9a9",
+      "action": "KeyEvent(state=b9b6369d7ec5e31e77cc5c7c615c8d11, name=BACK)",
+      "sequence": 96
+    },
+    {
+      "id": "e50",
+      "source": "c4935cae39b33e98a4bf84e7e2757ced",
+      "target": "9ac63a32f875d09d7f03d5849b91cae5",
+      "action": "app launch",
+      "sequence": 97
+    }
+  ]
+}

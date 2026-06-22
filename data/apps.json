@@ -1,0 +1,35 @@
+{
+    "description": "App Judge - App Registry for batch processing",
+    "version": "1.0.0",
+    "min_reviews": 100,
+    "apps": [
+        {
+            "package_name": "com.example.productivity1",
+            "app_name": "Example Productivity App",
+            "category": "productivity",
+            "play_store_rating": null,
+            "output_dir": "",
+            "apk_path": "",
+            "notes": "Template entry - replace with actual apps"
+        }
+    ],
+    "categories": [
+        "productivity",
+        "mental_health",
+        "fitness",
+        "cooking",
+        "education"
+    ],
+    "rating_bands": {
+        "high": {"min": 4.5, "max": 5.0, "target_count": 3},
+        "mid_high": {"min": 3.5, "max": 4.4, "target_count": 3},
+        "mid_low": {"min": 2.5, "max": 3.4, "target_count": 2},
+        "low": {"min": 1.0, "max": 2.4, "target_count": 2}
+    },
+    "sampling_config": {
+        "min_reviews": 100,
+        "apps_per_category": 10,
+        "total_target": 50,
+        "note": "BSPR Table 9 specifies N=100; N=50 documented as practical constraint"
+    }
+}

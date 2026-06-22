@@ -1,0 +1,30 @@
+# App Judge single-app pipeline dependencies
+
+# Core analysis
+numpy>=1.24.0
+scipy>=1.10.0
+scikit-learn>=1.2.0
+Pillow>=9.4.0
+networkx>=3.0
+matplotlib>=3.7.0
+pandas>=2.0.0
+textstat>=0.7.0
+
+# LLM APIs
+openai>=1.0.0
+google-generativeai>=0.3.0
+
+# Android / DroidBot exploration
+androguard>=3.4.0
+PyYAML>=6.0
+requests>=2.31.0
+treelib>=1.7.0
+opencv-python>=4.8.0
+setuptools>=68.0.0
+
+# Report and Play Store support
+jinja2>=3.1.0
+google-play-scraper>=1.2.0
+
+# Test runner for the included test suite
+pytest>=8.0.0

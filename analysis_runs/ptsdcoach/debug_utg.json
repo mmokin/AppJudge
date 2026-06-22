@@ -1,0 +1,2949 @@
+
+{
+  "nodes": [
+    {
+      "id": "f27c3f92bbfe0762cba000a9a40ccdfb",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_170645.png",
+      "label": "NexusLauncherActivity [OUTSIDE]\n<FIRST>",
+      "package": "com.google.android.apps.nexuslauncher",
+      "activity": ".NexusLauncherActivity",
+      "state_str": "f27c3f92bbfe0762cba000a9a40ccdfb",
+      "structure_str": "2b550d7c9f5f15c2d0aa719e631e6a26",
+      "is_outside_app": true,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.google.android.apps.nexuslauncher</td></tr>\n<tr><th>activity</th><td>.NexusLauncherActivity</td></tr>\n<tr><th>state_str</th><td>f27c3f92bbfe0762cba000a9a40ccdfb</td></tr>\n<tr><th>structure_str</th><td>2b550d7c9f5f15c2d0aa719e631e6a26</td></tr>\n</table>",
+      "content": "com.google.android.apps.nexuslauncher\n.NexusLauncherActivity\nf27c3f92bbfe0762cba000a9a40ccdfb\n",
+      "font": "14px Arial red"
+    },
+    {
+      "id": "f0c70139b8ea235af163eb5f48363871",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_170655.png",
+      "label": "Act_home",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_home",
+      "state_str": "f0c70139b8ea235af163eb5f48363871",
+      "structure_str": "93a19a8749c11850217510c5b918ff38",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_home</td></tr>\n<tr><th>state_str</th><td>f0c70139b8ea235af163eb5f48363871</td></tr>\n<tr><th>structure_str</th><td>93a19a8749c11850217510c5b918ff38</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_home\nf0c70139b8ea235af163eb5f48363871\n"
+    },
+    {
+      "id": "05472f23601360c986aa986cb5e240f2",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_170707.png",
+      "label": "Act_tabs",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_tabs",
+      "state_str": "05472f23601360c986aa986cb5e240f2",
+      "structure_str": "891ae37ff842a4de413bcfc6d9987f36",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_tabs</td></tr>\n<tr><th>state_str</th><td>05472f23601360c986aa986cb5e240f2</td></tr>\n<tr><th>structure_str</th><td>891ae37ff842a4de413bcfc6d9987f36</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_tabs\n05472f23601360c986aa986cb5e240f2\n"
+    },
+    {
+      "id": "d46abb54c0dc56e273070ecf145d73b0",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_170718.png",
+      "label": "Act_home",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_home",
+      "state_str": "d46abb54c0dc56e273070ecf145d73b0",
+      "structure_str": "c3e2734e0bd8706b225e3b6aa10277b4",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_home</td></tr>\n<tr><th>state_str</th><td>d46abb54c0dc56e273070ecf145d73b0</td></tr>\n<tr><th>structure_str</th><td>c3e2734e0bd8706b225e3b6aa10277b4</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_home\nd46abb54c0dc56e273070ecf145d73b0\n"
+    },
+    {
+      "id": "3dc7e398daa0645eb4809710957dfe0a",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_170729.png",
+      "label": "Act_home",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_home",
+      "state_str": "3dc7e398daa0645eb4809710957dfe0a",
+      "structure_str": "865a614ae78693be766902aedae6898d",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_home</td></tr>\n<tr><th>state_str</th><td>3dc7e398daa0645eb4809710957dfe0a</td></tr>\n<tr><th>structure_str</th><td>865a614ae78693be766902aedae6898d</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_home\n3dc7e398daa0645eb4809710957dfe0a\n"
+    },
+    {
+      "id": "db41fa641d0cab049f2f1c042f7e94f2",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_170802.png",
+      "label": "Act_new_reminders",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_new_reminders",
+      "state_str": "db41fa641d0cab049f2f1c042f7e94f2",
+      "structure_str": "3e1970a327544b888de4f5716cfe79e2",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_new_reminders</td></tr>\n<tr><th>state_str</th><td>db41fa641d0cab049f2f1c042f7e94f2</td></tr>\n<tr><th>structure_str</th><td>3e1970a327544b888de4f5716cfe79e2</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_new_reminders\ndb41fa641d0cab049f2f1c042f7e94f2\n"
+    },
+    {
+      "id": "ffc14f3682d79c4a771675bf96dd4ca3",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_170813.png",
+      "label": "Act_home",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_home",
+      "state_str": "ffc14f3682d79c4a771675bf96dd4ca3",
+      "structure_str": "c3e2734e0bd8706b225e3b6aa10277b4",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_home</td></tr>\n<tr><th>state_str</th><td>ffc14f3682d79c4a771675bf96dd4ca3</td></tr>\n<tr><th>structure_str</th><td>c3e2734e0bd8706b225e3b6aa10277b4</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_home\nffc14f3682d79c4a771675bf96dd4ca3\n"
+    },
+    {
+      "id": "8642d7c5bb287636fa2822f4e7b3402e",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_170824.png",
+      "label": "Act_home",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_home",
+      "state_str": "8642d7c5bb287636fa2822f4e7b3402e",
+      "structure_str": "865a614ae78693be766902aedae6898d",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_home</td></tr>\n<tr><th>state_str</th><td>8642d7c5bb287636fa2822f4e7b3402e</td></tr>\n<tr><th>structure_str</th><td>865a614ae78693be766902aedae6898d</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_home\n8642d7c5bb287636fa2822f4e7b3402e\n"
+    },
+    {
+      "id": "074a9687aaeeb054cf7ebf847191dd76",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_170906.png",
+      "label": "Act_new_reminders",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_new_reminders",
+      "state_str": "074a9687aaeeb054cf7ebf847191dd76",
+      "structure_str": "7d437d79dcb224eab5b5895101c717b8",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_new_reminders</td></tr>\n<tr><th>state_str</th><td>074a9687aaeeb054cf7ebf847191dd76</td></tr>\n<tr><th>structure_str</th><td>7d437d79dcb224eab5b5895101c717b8</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_new_reminders\n074a9687aaeeb054cf7ebf847191dd76\n"
+    },
+    {
+      "id": "fa75737fe02c4c958e2d3d8e9cbcc9e5",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_170917.png",
+      "label": "Act_home",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_home",
+      "state_str": "fa75737fe02c4c958e2d3d8e9cbcc9e5",
+      "structure_str": "c3e2734e0bd8706b225e3b6aa10277b4",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_home</td></tr>\n<tr><th>state_str</th><td>fa75737fe02c4c958e2d3d8e9cbcc9e5</td></tr>\n<tr><th>structure_str</th><td>c3e2734e0bd8706b225e3b6aa10277b4</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_home\nfa75737fe02c4c958e2d3d8e9cbcc9e5\n"
+    },
+    {
+      "id": "3cb3147f2f4a5063b5f3f93a94aa5e61",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_170928.png",
+      "label": "Act_home",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_home",
+      "state_str": "3cb3147f2f4a5063b5f3f93a94aa5e61",
+      "structure_str": "865a614ae78693be766902aedae6898d",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_home</td></tr>\n<tr><th>state_str</th><td>3cb3147f2f4a5063b5f3f93a94aa5e61</td></tr>\n<tr><th>structure_str</th><td>865a614ae78693be766902aedae6898d</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_home\n3cb3147f2f4a5063b5f3f93a94aa5e61\n"
+    },
+    {
+      "id": "cf7bb89b5d6166a2d042eeb41118e743",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_171053.png",
+      "label": "Act_new_reminders",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_new_reminders",
+      "state_str": "cf7bb89b5d6166a2d042eeb41118e743",
+      "structure_str": "29936c8448584c00a413cb5d0b57d189",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_new_reminders</td></tr>\n<tr><th>state_str</th><td>cf7bb89b5d6166a2d042eeb41118e743</td></tr>\n<tr><th>structure_str</th><td>29936c8448584c00a413cb5d0b57d189</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_new_reminders\ncf7bb89b5d6166a2d042eeb41118e743\n"
+    },
+    {
+      "id": "054f19f0a8b4d4bca20c89e2d1e281ca",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_171114.png",
+      "label": "Act_home",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_home",
+      "state_str": "054f19f0a8b4d4bca20c89e2d1e281ca",
+      "structure_str": "4e26eb5c519aa22219038d9535b9bc49",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_home</td></tr>\n<tr><th>state_str</th><td>054f19f0a8b4d4bca20c89e2d1e281ca</td></tr>\n<tr><th>structure_str</th><td>4e26eb5c519aa22219038d9535b9bc49</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_home\n054f19f0a8b4d4bca20c89e2d1e281ca\n"
+    },
+    {
+      "id": "ad1318d4004c906e2f8e48b208dc60f3",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_171125.png",
+      "label": "Act_home",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_home",
+      "state_str": "ad1318d4004c906e2f8e48b208dc60f3",
+      "structure_str": "c4251ae60034f6d41dd4b481ad279b8c",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_home</td></tr>\n<tr><th>state_str</th><td>ad1318d4004c906e2f8e48b208dc60f3</td></tr>\n<tr><th>structure_str</th><td>c4251ae60034f6d41dd4b481ad279b8c</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_home\nad1318d4004c906e2f8e48b208dc60f3\n"
+    },
+    {
+      "id": "83145e13fdb0298d68e3002b6e8d2395",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_171208.png",
+      "label": "Act_new_reminders",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_new_reminders",
+      "state_str": "83145e13fdb0298d68e3002b6e8d2395",
+      "structure_str": "68a5a29310b654f1c658fb3fbf127ee1",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_new_reminders</td></tr>\n<tr><th>state_str</th><td>83145e13fdb0298d68e3002b6e8d2395</td></tr>\n<tr><th>structure_str</th><td>68a5a29310b654f1c658fb3fbf127ee1</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_new_reminders\n83145e13fdb0298d68e3002b6e8d2395\n"
+    },
+    {
+      "id": "ac0900680a9f96eaba5687f0d8882c1a",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_171312.png",
+      "label": "Act_tabs",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_tabs",
+      "state_str": "ac0900680a9f96eaba5687f0d8882c1a",
+      "structure_str": "b2f44573fc89e4135bcadc279a2ecb28",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_tabs</td></tr>\n<tr><th>state_str</th><td>ac0900680a9f96eaba5687f0d8882c1a</td></tr>\n<tr><th>structure_str</th><td>b2f44573fc89e4135bcadc279a2ecb28</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_tabs\nac0900680a9f96eaba5687f0d8882c1a\n"
+    },
+    {
+      "id": "3f41d6694c0c2a21efb83123796e2794",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_171346.png",
+      "label": "Act_manage_help",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_manage_help",
+      "state_str": "3f41d6694c0c2a21efb83123796e2794",
+      "structure_str": "4303cf43583666981af2117212d9a319",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_manage_help</td></tr>\n<tr><th>state_str</th><td>3f41d6694c0c2a21efb83123796e2794</td></tr>\n<tr><th>structure_str</th><td>4303cf43583666981af2117212d9a319</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_manage_help\n3f41d6694c0c2a21efb83123796e2794\n"
+    },
+    {
+      "id": "df4ddd2668591f5a8638dc1bde009422",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_171407.png",
+      "label": "Act_tabs",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_tabs",
+      "state_str": "df4ddd2668591f5a8638dc1bde009422",
+      "structure_str": "a7e725bf2b54809a7009a859d95f44e2",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_tabs</td></tr>\n<tr><th>state_str</th><td>df4ddd2668591f5a8638dc1bde009422</td></tr>\n<tr><th>structure_str</th><td>a7e725bf2b54809a7009a859d95f44e2</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_tabs\ndf4ddd2668591f5a8638dc1bde009422\n"
+    },
+    {
+      "id": "39ef5177a46dd7ca0c4384d2d0bbc5bb",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_171439.png",
+      "label": "Act_track_help",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_track_help",
+      "state_str": "39ef5177a46dd7ca0c4384d2d0bbc5bb",
+      "structure_str": "8ebf9ef84e41ad7865f829f3771e38be",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_track_help</td></tr>\n<tr><th>state_str</th><td>39ef5177a46dd7ca0c4384d2d0bbc5bb</td></tr>\n<tr><th>structure_str</th><td>8ebf9ef84e41ad7865f829f3771e38be</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_track_help\n39ef5177a46dd7ca0c4384d2d0bbc5bb\n"
+    },
+    {
+      "id": "edf05de6d14670b5674e152ac4e36d58",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_171501.png",
+      "label": "Act_assessment_start",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities_assessments.Act_assessment_start",
+      "state_str": "edf05de6d14670b5674e152ac4e36d58",
+      "structure_str": "06ae689f25d3fc475241f6eb75e2609c",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities_assessments.Act_assessment_start</td></tr>\n<tr><th>state_str</th><td>edf05de6d14670b5674e152ac4e36d58</td></tr>\n<tr><th>structure_str</th><td>06ae689f25d3fc475241f6eb75e2609c</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities_assessments.Act_assessment_start\nedf05de6d14670b5674e152ac4e36d58\n"
+    },
+    {
+      "id": "1c4cb3ddd350b15f10fc7fc207c416a9",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_171523.png",
+      "label": "Act_assessment_start",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities_assessments.Act_assessment_start",
+      "state_str": "1c4cb3ddd350b15f10fc7fc207c416a9",
+      "structure_str": "31659e21be46225a3c774dd59bfda687",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities_assessments.Act_assessment_start</td></tr>\n<tr><th>state_str</th><td>1c4cb3ddd350b15f10fc7fc207c416a9</td></tr>\n<tr><th>structure_str</th><td>31659e21be46225a3c774dd59bfda687</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities_assessments.Act_assessment_start\n1c4cb3ddd350b15f10fc7fc207c416a9\n"
+    },
+    {
+      "id": "b1f354c612e947a053b75a950cfeceb3",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_171545.png",
+      "label": "Act_manage",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_manage",
+      "state_str": "b1f354c612e947a053b75a950cfeceb3",
+      "structure_str": "0b86e78e2807f63fc3a618b9eaf721ca",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_manage</td></tr>\n<tr><th>state_str</th><td>b1f354c612e947a053b75a950cfeceb3</td></tr>\n<tr><th>structure_str</th><td>0b86e78e2807f63fc3a618b9eaf721ca</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_manage\nb1f354c612e947a053b75a950cfeceb3\n"
+    },
+    {
+      "id": "d96ef38976a590c855fe2c718aefb9f2",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_171556.png",
+      "label": "Act_manage",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_manage",
+      "state_str": "d96ef38976a590c855fe2c718aefb9f2",
+      "structure_str": "04d2f4805328d8d7aa1bfe84e0040e09",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_manage</td></tr>\n<tr><th>state_str</th><td>d96ef38976a590c855fe2c718aefb9f2</td></tr>\n<tr><th>structure_str</th><td>04d2f4805328d8d7aa1bfe84e0040e09</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_manage\nd96ef38976a590c855fe2c718aefb9f2\n"
+    },
+    {
+      "id": "a612c13196c5ea15bcf944941b81f780",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_171628.png",
+      "label": "Act_tabs",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_tabs",
+      "state_str": "a612c13196c5ea15bcf944941b81f780",
+      "structure_str": "a7e725bf2b54809a7009a859d95f44e2",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_tabs</td></tr>\n<tr><th>state_str</th><td>a612c13196c5ea15bcf944941b81f780</td></tr>\n<tr><th>structure_str</th><td>a7e725bf2b54809a7009a859d95f44e2</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_tabs\na612c13196c5ea15bcf944941b81f780\n"
+    },
+    {
+      "id": "0254ed1457040708532a81d1cacc7151",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_171649.png",
+      "label": "Act_tabs",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_tabs",
+      "state_str": "0254ed1457040708532a81d1cacc7151",
+      "structure_str": "2590252ad32bcc7bdf3cf184a555745a",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_tabs</td></tr>\n<tr><th>state_str</th><td>0254ed1457040708532a81d1cacc7151</td></tr>\n<tr><th>structure_str</th><td>2590252ad32bcc7bdf3cf184a555745a</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_tabs\n0254ed1457040708532a81d1cacc7151\n"
+    },
+    {
+      "id": "4cb51b63c5c86e202be6c4b1661b0389",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_171743.png",
+      "label": "ContinuousSessionDisplayActivity [OUTSIDE]",
+      "package": "com.google.android.apps.accessibility.auditor",
+      "activity": ".ui.ContinuousSessionDisplayActivity",
+      "state_str": "4cb51b63c5c86e202be6c4b1661b0389",
+      "structure_str": "bc91e4413bb8677ef086d823314b33a7",
+      "is_outside_app": true,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.google.android.apps.accessibility.auditor</td></tr>\n<tr><th>activity</th><td>.ui.ContinuousSessionDisplayActivity</td></tr>\n<tr><th>state_str</th><td>4cb51b63c5c86e202be6c4b1661b0389</td></tr>\n<tr><th>structure_str</th><td>bc91e4413bb8677ef086d823314b33a7</td></tr>\n</table>",
+      "content": "com.google.android.apps.accessibility.auditor\n.ui.ContinuousSessionDisplayActivity\n4cb51b63c5c86e202be6c4b1661b0389\n"
+    },
+    {
+      "id": "60cd19f1e2a44dbac609a15acd3afe51",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_171803.png",
+      "label": "Act_tabs",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_tabs",
+      "state_str": "60cd19f1e2a44dbac609a15acd3afe51",
+      "structure_str": "7244b075e20bdfb9a8c4f754aaa2d70b",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_tabs</td></tr>\n<tr><th>state_str</th><td>60cd19f1e2a44dbac609a15acd3afe51</td></tr>\n<tr><th>structure_str</th><td>7244b075e20bdfb9a8c4f754aaa2d70b</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_tabs\n60cd19f1e2a44dbac609a15acd3afe51\n"
+    },
+    {
+      "id": "71afba0da72c50fb958f2d970295281e",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_171825.png",
+      "label": "Act_tabs",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_tabs",
+      "state_str": "71afba0da72c50fb958f2d970295281e",
+      "structure_str": "7244b075e20bdfb9a8c4f754aaa2d70b",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_tabs</td></tr>\n<tr><th>state_str</th><td>71afba0da72c50fb958f2d970295281e</td></tr>\n<tr><th>structure_str</th><td>7244b075e20bdfb9a8c4f754aaa2d70b</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_tabs\n71afba0da72c50fb958f2d970295281e\n"
+    },
+    {
+      "id": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_171930.png",
+      "label": "Act_manage_help",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_manage_help",
+      "state_str": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "structure_str": "17550e11093fec02b44673d963d09514",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_manage_help</td></tr>\n<tr><th>state_str</th><td>c7ba099f1ddc383ecf80e209e6683ab5</td></tr>\n<tr><th>structure_str</th><td>17550e11093fec02b44673d963d09514</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_manage_help\nc7ba099f1ddc383ecf80e209e6683ab5\n"
+    },
+    {
+      "id": "247f51f592e998984b3835800235bd3b",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_172002.png",
+      "label": "Act_tabs",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_tabs",
+      "state_str": "247f51f592e998984b3835800235bd3b",
+      "structure_str": "31bf4f67ed6feb17dc1f9f4b5f6f2c23",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_tabs</td></tr>\n<tr><th>state_str</th><td>247f51f592e998984b3835800235bd3b</td></tr>\n<tr><th>structure_str</th><td>31bf4f67ed6feb17dc1f9f4b5f6f2c23</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_tabs\n247f51f592e998984b3835800235bd3b\n"
+    },
+    {
+      "id": "17993dce06f89f5491e28b4ee8ba969e",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_172023.png",
+      "label": "Act_tabs\n<LAST>",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_tabs",
+      "state_str": "17993dce06f89f5491e28b4ee8ba969e",
+      "structure_str": "4be52b66757c4deedc89f54c54124317",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_tabs</td></tr>\n<tr><th>state_str</th><td>17993dce06f89f5491e28b4ee8ba969e</td></tr>\n<tr><th>structure_str</th><td>4be52b66757c4deedc89f54c54124317</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_tabs\n17993dce06f89f5491e28b4ee8ba969e\n",
+      "font": "14px Arial red"
+    },
+    {
+      "id": "b5e488eca60bdd258b353c2808e58f83",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_172118.png",
+      "label": "Act_tabs",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_tabs",
+      "state_str": "b5e488eca60bdd258b353c2808e58f83",
+      "structure_str": "f758011e5eff3897e12f813e7629250e",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_tabs</td></tr>\n<tr><th>state_str</th><td>b5e488eca60bdd258b353c2808e58f83</td></tr>\n<tr><th>structure_str</th><td>f758011e5eff3897e12f813e7629250e</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_tabs\nb5e488eca60bdd258b353c2808e58f83\n"
+    },
+    {
+      "id": "8b42e12f3ad68b260453c3bb78ecf2ed",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_172141.png",
+      "label": "Act_crisis_resources",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_crisis_resources",
+      "state_str": "8b42e12f3ad68b260453c3bb78ecf2ed",
+      "structure_str": "c73e10f6714d4e5759a34ce7f7cc5312",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_crisis_resources</td></tr>\n<tr><th>state_str</th><td>8b42e12f3ad68b260453c3bb78ecf2ed</td></tr>\n<tr><th>structure_str</th><td>c73e10f6714d4e5759a34ce7f7cc5312</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_crisis_resources\n8b42e12f3ad68b260453c3bb78ecf2ed\n"
+    },
+    {
+      "id": "b70826577c9cfc5aac1f86a52b42a2c2",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_172202.png",
+      "label": "Act_find_professional_care",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_find_professional_care",
+      "state_str": "b70826577c9cfc5aac1f86a52b42a2c2",
+      "structure_str": "2743d23893fa0e26d02b40b9e0d9e478",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_find_professional_care</td></tr>\n<tr><th>state_str</th><td>b70826577c9cfc5aac1f86a52b42a2c2</td></tr>\n<tr><th>structure_str</th><td>2743d23893fa0e26d02b40b9e0d9e478</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_find_professional_care\nb70826577c9cfc5aac1f86a52b42a2c2\n"
+    },
+    {
+      "id": "3498ca23664e251285f7893f4b75d7ac",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_172213.png",
+      "label": "Act_find_professional_care",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_find_professional_care",
+      "state_str": "3498ca23664e251285f7893f4b75d7ac",
+      "structure_str": "90fff6741bf69dbda2fc1b6828bec660",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_find_professional_care</td></tr>\n<tr><th>state_str</th><td>3498ca23664e251285f7893f4b75d7ac</td></tr>\n<tr><th>structure_str</th><td>90fff6741bf69dbda2fc1b6828bec660</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_find_professional_care\n3498ca23664e251285f7893f4b75d7ac\n"
+    },
+    {
+      "id": "a29905f8eaa240f1141083e7b29af07a",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_172245.png",
+      "label": "Act_grow_support",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_grow_support",
+      "state_str": "a29905f8eaa240f1141083e7b29af07a",
+      "structure_str": "dc5e66c623e79c784e3a8d1add7a416a",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_grow_support</td></tr>\n<tr><th>state_str</th><td>a29905f8eaa240f1141083e7b29af07a</td></tr>\n<tr><th>structure_str</th><td>dc5e66c623e79c784e3a8d1add7a416a</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_grow_support\na29905f8eaa240f1141083e7b29af07a\n"
+    },
+    {
+      "id": "2a16795b7ebce5d5c34227ce2e62cf46",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_172319.png",
+      "label": "ContactSelectionActivity [OUTSIDE]",
+      "package": "com.android.contacts",
+      "activity": ".activities.ContactSelectionActivity",
+      "state_str": "2a16795b7ebce5d5c34227ce2e62cf46",
+      "structure_str": "63182ec3553da7372ca5d60622b060a9",
+      "is_outside_app": true,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.android.contacts</td></tr>\n<tr><th>activity</th><td>.activities.ContactSelectionActivity</td></tr>\n<tr><th>state_str</th><td>2a16795b7ebce5d5c34227ce2e62cf46</td></tr>\n<tr><th>structure_str</th><td>63182ec3553da7372ca5d60622b060a9</td></tr>\n</table>",
+      "content": "com.android.contacts\n.activities.ContactSelectionActivity\n2a16795b7ebce5d5c34227ce2e62cf46\n"
+    },
+    {
+      "id": "a6126ca263d6b63ae8cbbd348ef6a86a",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_172403.png",
+      "label": "Act_manage_help",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_manage_help",
+      "state_str": "a6126ca263d6b63ae8cbbd348ef6a86a",
+      "structure_str": "788645d172e2726822944e90caa8a620",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_manage_help</td></tr>\n<tr><th>state_str</th><td>a6126ca263d6b63ae8cbbd348ef6a86a</td></tr>\n<tr><th>structure_str</th><td>788645d172e2726822944e90caa8a620</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_manage_help\na6126ca263d6b63ae8cbbd348ef6a86a\n"
+    },
+    {
+      "id": "3053cb9d4772043c987c5e479449caf2",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_172445.png",
+      "label": "Act_manage_help",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_manage_help",
+      "state_str": "3053cb9d4772043c987c5e479449caf2",
+      "structure_str": "788645d172e2726822944e90caa8a620",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_manage_help</td></tr>\n<tr><th>state_str</th><td>3053cb9d4772043c987c5e479449caf2</td></tr>\n<tr><th>structure_str</th><td>788645d172e2726822944e90caa8a620</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_manage_help\n3053cb9d4772043c987c5e479449caf2\n"
+    },
+    {
+      "id": "65ade631de57e891aa1e48e0fafd756d",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_172541.png",
+      "label": "Act_manage_help",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_manage_help",
+      "state_str": "65ade631de57e891aa1e48e0fafd756d",
+      "structure_str": "788645d172e2726822944e90caa8a620",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_manage_help</td></tr>\n<tr><th>state_str</th><td>65ade631de57e891aa1e48e0fafd756d</td></tr>\n<tr><th>structure_str</th><td>788645d172e2726822944e90caa8a620</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_manage_help\n65ade631de57e891aa1e48e0fafd756d\n"
+    },
+    {
+      "id": "9be72b646efb7c9e5926cf516e1b7840",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_172633.png",
+      "label": "InitiateFlowInstructionDialogActivity [OUTSIDE]",
+      "package": "com.google.android.apps.accessibility.auditor",
+      "activity": ".ui.InitiateFlowInstructionDialogActivity",
+      "state_str": "9be72b646efb7c9e5926cf516e1b7840",
+      "structure_str": "2221123671f7781e1e1df4a83f747983",
+      "is_outside_app": true,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.google.android.apps.accessibility.auditor</td></tr>\n<tr><th>activity</th><td>.ui.InitiateFlowInstructionDialogActivity</td></tr>\n<tr><th>state_str</th><td>9be72b646efb7c9e5926cf516e1b7840</td></tr>\n<tr><th>structure_str</th><td>2221123671f7781e1e1df4a83f747983</td></tr>\n</table>",
+      "content": "com.google.android.apps.accessibility.auditor\n.ui.InitiateFlowInstructionDialogActivity\n9be72b646efb7c9e5926cf516e1b7840\n"
+    },
+    {
+      "id": "0a9fb41a323970827e93744528a9c78e",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_172653.png",
+      "label": "ExecutionDisplayActivity [OUTSIDE]",
+      "package": "com.google.android.apps.accessibility.auditor",
+      "activity": ".ui.ExecutionDisplayActivity",
+      "state_str": "0a9fb41a323970827e93744528a9c78e",
+      "structure_str": "2076f4db0fab82bc510d3be3859f1b84",
+      "is_outside_app": true,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>com.google.android.apps.accessibility.auditor</td></tr>\n<tr><th>activity</th><td>.ui.ExecutionDisplayActivity</td></tr>\n<tr><th>state_str</th><td>0a9fb41a323970827e93744528a9c78e</td></tr>\n<tr><th>structure_str</th><td>2076f4db0fab82bc510d3be3859f1b84</td></tr>\n</table>",
+      "content": "com.google.android.apps.accessibility.auditor\n.ui.ExecutionDisplayActivity\n0a9fb41a323970827e93744528a9c78e\n"
+    },
+    {
+      "id": "22a07d5fc6d5de6e2d3c5e3185e356a4",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_172713.png",
+      "label": "Act_manage_help",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_manage_help",
+      "state_str": "22a07d5fc6d5de6e2d3c5e3185e356a4",
+      "structure_str": "788645d172e2726822944e90caa8a620",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_manage_help</td></tr>\n<tr><th>state_str</th><td>22a07d5fc6d5de6e2d3c5e3185e356a4</td></tr>\n<tr><th>structure_str</th><td>788645d172e2726822944e90caa8a620</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_manage_help\n22a07d5fc6d5de6e2d3c5e3185e356a4\n"
+    },
+    {
+      "id": "32b32e23a334dc37b09b92e75ca061ae",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_172734.png",
+      "label": "Act_manage_help",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_manage_help",
+      "state_str": "32b32e23a334dc37b09b92e75ca061ae",
+      "structure_str": "788645d172e2726822944e90caa8a620",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_manage_help</td></tr>\n<tr><th>state_str</th><td>32b32e23a334dc37b09b92e75ca061ae</td></tr>\n<tr><th>structure_str</th><td>788645d172e2726822944e90caa8a620</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_manage_help\n32b32e23a334dc37b09b92e75ca061ae\n"
+    },
+    {
+      "id": "67c7a81d321af3fcc0f8a06db5545345",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_172815.png",
+      "label": "Act_manage_help",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_manage_help",
+      "state_str": "67c7a81d321af3fcc0f8a06db5545345",
+      "structure_str": "788645d172e2726822944e90caa8a620",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_manage_help</td></tr>\n<tr><th>state_str</th><td>67c7a81d321af3fcc0f8a06db5545345</td></tr>\n<tr><th>structure_str</th><td>788645d172e2726822944e90caa8a620</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_manage_help\n67c7a81d321af3fcc0f8a06db5545345\n"
+    },
+    {
+      "id": "29068c7ce840ce03c92fcc85623e610c",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_172908.png",
+      "label": "Act_manage_help",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_manage_help",
+      "state_str": "29068c7ce840ce03c92fcc85623e610c",
+      "structure_str": "788645d172e2726822944e90caa8a620",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_manage_help</td></tr>\n<tr><th>state_str</th><td>29068c7ce840ce03c92fcc85623e610c</td></tr>\n<tr><th>structure_str</th><td>788645d172e2726822944e90caa8a620</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_manage_help\n29068c7ce840ce03c92fcc85623e610c\n"
+    },
+    {
+      "id": "062e77ba858b8c00f8afd611851bd299",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_172951.png",
+      "label": "Act_manage_help",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_manage_help",
+      "state_str": "062e77ba858b8c00f8afd611851bd299",
+      "structure_str": "788645d172e2726822944e90caa8a620",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_manage_help</td></tr>\n<tr><th>state_str</th><td>062e77ba858b8c00f8afd611851bd299</td></tr>\n<tr><th>structure_str</th><td>788645d172e2726822944e90caa8a620</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_manage_help\n062e77ba858b8c00f8afd611851bd299\n"
+    },
+    {
+      "id": "0dfd8dfdc7fec70f8ed381d15e781185",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_173034.png",
+      "label": "Act_manage_help",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_manage_help",
+      "state_str": "0dfd8dfdc7fec70f8ed381d15e781185",
+      "structure_str": "788645d172e2726822944e90caa8a620",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_manage_help</td></tr>\n<tr><th>state_str</th><td>0dfd8dfdc7fec70f8ed381d15e781185</td></tr>\n<tr><th>structure_str</th><td>788645d172e2726822944e90caa8a620</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_manage_help\n0dfd8dfdc7fec70f8ed381d15e781185\n"
+    },
+    {
+      "id": "180d06e50974b66c41e1e565447bd21e",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_173116.png",
+      "label": "Act_manage_help",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_manage_help",
+      "state_str": "180d06e50974b66c41e1e565447bd21e",
+      "structure_str": "788645d172e2726822944e90caa8a620",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_manage_help</td></tr>\n<tr><th>state_str</th><td>180d06e50974b66c41e1e565447bd21e</td></tr>\n<tr><th>structure_str</th><td>788645d172e2726822944e90caa8a620</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_manage_help\n180d06e50974b66c41e1e565447bd21e\n"
+    },
+    {
+      "id": "f7a3b08bc0dd2b93ce1f0342484111e9",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_173209.png",
+      "label": "Act_manage_help",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_manage_help",
+      "state_str": "f7a3b08bc0dd2b93ce1f0342484111e9",
+      "structure_str": "788645d172e2726822944e90caa8a620",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_manage_help</td></tr>\n<tr><th>state_str</th><td>f7a3b08bc0dd2b93ce1f0342484111e9</td></tr>\n<tr><th>structure_str</th><td>788645d172e2726822944e90caa8a620</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_manage_help\nf7a3b08bc0dd2b93ce1f0342484111e9\n"
+    },
+    {
+      "id": "d666379ad10efbfd8ec423532add9bb1",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_173404.png",
+      "label": "Act_show_text",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_show_text",
+      "state_str": "d666379ad10efbfd8ec423532add9bb1",
+      "structure_str": "464230e7c6fd9141261b6d6d0112bf21",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_show_text</td></tr>\n<tr><th>state_str</th><td>d666379ad10efbfd8ec423532add9bb1</td></tr>\n<tr><th>structure_str</th><td>464230e7c6fd9141261b6d6d0112bf21</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_show_text\nd666379ad10efbfd8ec423532add9bb1\n"
+    },
+    {
+      "id": "077d6b35931f9104687bf4f1c38e921f",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_173426.png",
+      "label": "Act_manage",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_manage",
+      "state_str": "077d6b35931f9104687bf4f1c38e921f",
+      "structure_str": "04d2f4805328d8d7aa1bfe84e0040e09",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_manage</td></tr>\n<tr><th>state_str</th><td>077d6b35931f9104687bf4f1c38e921f</td></tr>\n<tr><th>structure_str</th><td>04d2f4805328d8d7aa1bfe84e0040e09</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_manage\n077d6b35931f9104687bf4f1c38e921f\n"
+    },
+    {
+      "id": "cb1b31117bfe5bd86f0276ba400b1d24",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_173458.png",
+      "label": "Act_manage",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_manage",
+      "state_str": "cb1b31117bfe5bd86f0276ba400b1d24",
+      "structure_str": "04d2f4805328d8d7aa1bfe84e0040e09",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_manage</td></tr>\n<tr><th>state_str</th><td>cb1b31117bfe5bd86f0276ba400b1d24</td></tr>\n<tr><th>structure_str</th><td>04d2f4805328d8d7aa1bfe84e0040e09</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_manage\ncb1b31117bfe5bd86f0276ba400b1d24\n"
+    },
+    {
+      "id": "08baa5e906b8e2fd4f256a9d67f89e2e",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_173530.png",
+      "label": "Act_manage",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_manage",
+      "state_str": "08baa5e906b8e2fd4f256a9d67f89e2e",
+      "structure_str": "87bc1f284d9084b66934d34937fe23da",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_manage</td></tr>\n<tr><th>state_str</th><td>08baa5e906b8e2fd4f256a9d67f89e2e</td></tr>\n<tr><th>structure_str</th><td>87bc1f284d9084b66934d34937fe23da</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_manage\n08baa5e906b8e2fd4f256a9d67f89e2e\n"
+    },
+    {
+      "id": "547462570358277a172e022be3b0f6cb",
+      "shape": "image",
+      "image": "states\\screen_2026-03-24_173614.png",
+      "label": "Act_tabs",
+      "package": "is.vertical.ptsdcoach",
+      "activity": ".Activities.Act_tabs",
+      "state_str": "547462570358277a172e022be3b0f6cb",
+      "structure_str": "b2f44573fc89e4135bcadc279a2ecb28",
+      "is_outside_app": false,
+      "title": "<table class=\"table\">\n<tr><th>package</th><td>is.vertical.ptsdcoach</td></tr>\n<tr><th>activity</th><td>.Activities.Act_tabs</td></tr>\n<tr><th>state_str</th><td>547462570358277a172e022be3b0f6cb</td></tr>\n<tr><th>structure_str</th><td>b2f44573fc89e4135bcadc279a2ecb28</td></tr>\n</table>",
+      "content": "is.vertical.ptsdcoach\n.Activities.Act_tabs\n547462570358277a172e022be3b0f6cb\n"
+    }
+  ],
+  "edges": [
+    {
+      "from": "f27c3f92bbfe0762cba000a9a40ccdfb",
+      "to": "f0c70139b8ea235af163eb5f48363871",
+      "id": "f27c3f92bbfe0762cba000a9a40ccdfb-->f0c70139b8ea235af163eb5f48363871",
+      "title": "<table class=\"table\">\n<tr><th>1</th><td>IntentEvent(intent='am start is.vertical.ptsdcoach/is.vertical.ptsdcoach.Activities.Act_splash')</td></tr>\n</table>",
+      "label": "1",
+      "events": [
+        {
+          "event_str": "IntentEvent(intent='am start is.vertical.ptsdcoach/is.vertical.ptsdcoach.Activities.Act_splash')",
+          "event_id": 1,
+          "event_type": "intent",
+          "view_images": []
+        }
+      ]
+    },
+    {
+      "from": "f0c70139b8ea235af163eb5f48363871",
+      "to": "05472f23601360c986aa986cb5e240f2",
+      "id": "f0c70139b8ea235af163eb5f48363871-->05472f23601360c986aa986cb5e240f2",
+      "title": "<table class=\"table\">\n<tr><th>2</th><td>TouchEvent(state=f0c70139b8ea235af163eb5f48363871, view=class=android.widget.Button;res=android:id/button1;text=TAKE QUICK SURVEY;desc=;bounds=[[565, 1032], [978, 1174]](Act_home/Button-TAKE QUICK))</td></tr>\n</table>",
+      "label": "2",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=f0c70139b8ea235af163eb5f48363871, view=class=android.widget.Button;res=android:id/button1;text=TAKE QUICK SURVEY;desc=;bounds=[[565, 1032], [978, 1174]](Act_home/Button-TAKE QUICK))",
+          "event_id": 2,
+          "event_type": "click",
+          "view_images": [
+            "views/view_d50a4d3ab4bdeb39b543e3718e3d21d5.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "05472f23601360c986aa986cb5e240f2",
+      "to": "d46abb54c0dc56e273070ecf145d73b0",
+      "id": "05472f23601360c986aa986cb5e240f2-->d46abb54c0dc56e273070ecf145d73b0",
+      "title": "<table class=\"table\">\n<tr><th>3</th><td>TouchEvent(state=05472f23601360c986aa986cb5e240f2, view=class=android.widget.ImageButton;res=None;text=;desc=Home;bounds=[[0, 63], [147, 210]](Act_tabs/ImageButton-))</td></tr>\n</table>",
+      "label": "3",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=05472f23601360c986aa986cb5e240f2, view=class=android.widget.ImageButton;res=None;text=;desc=Home;bounds=[[0, 63], [147, 210]](Act_tabs/ImageButton-))",
+          "event_id": 3,
+          "event_type": "click",
+          "view_images": [
+            "views/view_464bb5d2578e95f4002db55b1b829a8f.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "05472f23601360c986aa986cb5e240f2",
+      "to": "39ef5177a46dd7ca0c4384d2d0bbc5bb",
+      "id": "05472f23601360c986aa986cb5e240f2-->39ef5177a46dd7ca0c4384d2d0bbc5bb",
+      "title": "<table class=\"table\">\n<tr><th>38</th><td>TouchEvent(state=05472f23601360c986aa986cb5e240f2, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/tabs_img_help_manage;text=;desc=Track Progress Help;bounds=[[949, 71], [1080, 202]](Act_tabs/Button-))</td></tr>\n</table>",
+      "label": "38",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=05472f23601360c986aa986cb5e240f2, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/tabs_img_help_manage;text=;desc=Track Progress Help;bounds=[[949, 71], [1080, 202]](Act_tabs/Button-))",
+          "event_id": 38,
+          "event_type": "click",
+          "view_images": [
+            "views/view_41b5e072b71268505dd4e228b5a715d9.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "05472f23601360c986aa986cb5e240f2",
+      "to": "edf05de6d14670b5674e152ac4e36d58",
+      "id": "05472f23601360c986aa986cb5e240f2-->edf05de6d14670b5674e152ac4e36d58",
+      "title": "<table class=\"table\">\n<tr><th>40</th><td>TouchEvent(state=05472f23601360c986aa986cb5e240f2, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/assess_layout_ptsd_symptoms;text=;desc=Track PTSD Symptoms;bounds=[[39, 291], [1041, 511]](Act_tabs/Button-))</td></tr>\n</table>",
+      "label": "40",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=05472f23601360c986aa986cb5e240f2, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/assess_layout_ptsd_symptoms;text=;desc=Track PTSD Symptoms;bounds=[[39, 291], [1041, 511]](Act_tabs/Button-))",
+          "event_id": 40,
+          "event_type": "click",
+          "view_images": [
+            "views/view_1335f44d24e43480361f7a7bfa723ee4.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "05472f23601360c986aa986cb5e240f2",
+      "to": "1c4cb3ddd350b15f10fc7fc207c416a9",
+      "id": "05472f23601360c986aa986cb5e240f2-->1c4cb3ddd350b15f10fc7fc207c416a9",
+      "title": "<table class=\"table\">\n<tr><th>42</th><td>TouchEvent(state=05472f23601360c986aa986cb5e240f2, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/assess_layout_pc_ptsd_interactive;text=;desc=Take Assessment;bounds=[[39, 561], [1041, 781]](Act_tabs/Button-))</td></tr>\n</table>",
+      "label": "42",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=05472f23601360c986aa986cb5e240f2, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/assess_layout_pc_ptsd_interactive;text=;desc=Take Assessment;bounds=[[39, 561], [1041, 781]](Act_tabs/Button-))",
+          "event_id": 42,
+          "event_type": "click",
+          "view_images": [
+            "views/view_592bfea07416228249f4a4b4847b9b0f.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "05472f23601360c986aa986cb5e240f2",
+      "to": "b1f354c612e947a053b75a950cfeceb3",
+      "id": "05472f23601360c986aa986cb5e240f2-->b1f354c612e947a053b75a950cfeceb3",
+      "title": "<table class=\"table\">\n<tr><th>44</th><td>TouchEvent(state=05472f23601360c986aa986cb5e240f2, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/assess_layout_my_journal;text=;desc=My Journal;bounds=[[39, 831], [1041, 1051]](Act_tabs/Button-))</td></tr>\n</table>",
+      "label": "44",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=05472f23601360c986aa986cb5e240f2, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/assess_layout_my_journal;text=;desc=My Journal;bounds=[[39, 831], [1041, 1051]](Act_tabs/Button-))",
+          "event_id": 44,
+          "event_type": "click",
+          "view_images": [
+            "views/view_2e08f69e8925803c0469ba0f05556bf4.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "05472f23601360c986aa986cb5e240f2",
+      "to": "df4ddd2668591f5a8638dc1bde009422",
+      "id": "05472f23601360c986aa986cb5e240f2-->df4ddd2668591f5a8638dc1bde009422",
+      "title": "<table class=\"table\">\n<tr><th>47</th><td>TouchEvent(state=05472f23601360c986aa986cb5e240f2, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/tabbar_tab_manage;text=;desc=Manage tab;bounds=[[0, 2127], [250, 2274]](Act_tabs/Button-))</td></tr>\n</table>",
+      "label": "47",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=05472f23601360c986aa986cb5e240f2, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/tabbar_tab_manage;text=;desc=Manage tab;bounds=[[0, 2127], [250, 2274]](Act_tabs/Button-))",
+          "event_id": 47,
+          "event_type": "click",
+          "view_images": [
+            "views/view_fe59994eb95ef1d3b4f1af8fae881fe6.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "05472f23601360c986aa986cb5e240f2",
+      "to": "0254ed1457040708532a81d1cacc7151",
+      "id": "05472f23601360c986aa986cb5e240f2-->0254ed1457040708532a81d1cacc7151",
+      "title": "<table class=\"table\">\n<tr><th>53</th><td>TouchEvent(state=05472f23601360c986aa986cb5e240f2, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/tabbar_tab_learn;text=;desc=Learn tab;bounds=[[552, 2127], [803, 2274]](Act_tabs/Button-))</td></tr>\n</table>",
+      "label": "53",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=05472f23601360c986aa986cb5e240f2, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/tabbar_tab_learn;text=;desc=Learn tab;bounds=[[552, 2127], [803, 2274]](Act_tabs/Button-))",
+          "event_id": 53,
+          "event_type": "click",
+          "view_images": [
+            "views/view_cb7b51fd1821a99b3ef927d03b7762d6.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "05472f23601360c986aa986cb5e240f2",
+      "to": "17993dce06f89f5491e28b4ee8ba969e",
+      "id": "05472f23601360c986aa986cb5e240f2-->17993dce06f89f5491e28b4ee8ba969e",
+      "title": "<table class=\"table\">\n<tr><th>70</th><td>TouchEvent(state=05472f23601360c986aa986cb5e240f2, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/tabbar_tab_support;text=;desc=Support tab;bounds=[[829, 2127], [1080, 2274]](Act_tabs/Button-))</td></tr>\n</table>",
+      "label": "70",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=05472f23601360c986aa986cb5e240f2, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/tabbar_tab_support;text=;desc=Support tab;bounds=[[829, 2127], [1080, 2274]](Act_tabs/Button-))",
+          "event_id": 70,
+          "event_type": "click",
+          "view_images": [
+            "views/view_2f726d246caa5aac373b0ba95bf7e51c.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "d46abb54c0dc56e273070ecf145d73b0",
+      "to": "3dc7e398daa0645eb4809710957dfe0a",
+      "id": "d46abb54c0dc56e273070ecf145d73b0-->3dc7e398daa0645eb4809710957dfe0a",
+      "title": "<table class=\"table\">\n<tr><th>4</th><td>TouchEvent(state=d46abb54c0dc56e273070ecf145d73b0, view=class=android.widget.ImageView;res=is.vertical.ptsdcoach:id/home_icon_drawer;text=;desc=menu;bounds=[[0, 63], [147, 210]](Act_home/ImageView-))</td></tr>\n</table>",
+      "label": "4",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=d46abb54c0dc56e273070ecf145d73b0, view=class=android.widget.ImageView;res=is.vertical.ptsdcoach:id/home_icon_drawer;text=;desc=menu;bounds=[[0, 63], [147, 210]](Act_home/ImageView-))",
+          "event_id": 4,
+          "event_type": "click",
+          "view_images": [
+            "views/view_cb6942a8240dc5621f28fa762aab65ed.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "d46abb54c0dc56e273070ecf145d73b0",
+      "to": "db41fa641d0cab049f2f1c042f7e94f2",
+      "id": "d46abb54c0dc56e273070ecf145d73b0-->db41fa641d0cab049f2f1c042f7e94f2",
+      "title": "<table class=\"table\">\n<tr><th>6</th><td>TouchEvent(state=d46abb54c0dc56e273070ecf145d73b0, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/home_icon_reminders;text=;desc=Reminders;bounds=[[933, 63], [1080, 210]](Act_home/Button-))</td></tr>\n</table>",
+      "label": "6",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=d46abb54c0dc56e273070ecf145d73b0, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/home_icon_reminders;text=;desc=Reminders;bounds=[[933, 63], [1080, 210]](Act_home/Button-))",
+          "event_id": 6,
+          "event_type": "click",
+          "view_images": [
+            "views/view_4ebef85293b1a64921961a2605f05d60.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "d46abb54c0dc56e273070ecf145d73b0",
+      "to": "054f19f0a8b4d4bca20c89e2d1e281ca",
+      "id": "d46abb54c0dc56e273070ecf145d73b0-->054f19f0a8b4d4bca20c89e2d1e281ca",
+      "title": "<table class=\"table\">\n<tr><th>21</th><td>TouchEvent(state=d46abb54c0dc56e273070ecf145d73b0, view=class=android.widget.ImageView;res=is.vertical.ptsdcoach:id/frag_home_quote_arc_arrow;text=;desc=Expand quote;bounds=[[489, 385], [591, 487]](Act_home/ImageView-))</td></tr>\n<tr><th>28</th><td>TouchEvent(state=d46abb54c0dc56e273070ecf145d73b0, view=class=android.widget.ImageView;res=is.vertical.ptsdcoach:id/frag_home_quote_arc_arrow;text=;desc=Expand quote;bounds=[[489, 333], [591, 435]](Act_home/ImageView-))</td></tr>\n</table>",
+      "label": "21, 28",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=d46abb54c0dc56e273070ecf145d73b0, view=class=android.widget.ImageView;res=is.vertical.ptsdcoach:id/frag_home_quote_arc_arrow;text=;desc=Expand quote;bounds=[[489, 385], [591, 487]](Act_home/ImageView-))",
+          "event_id": 21,
+          "event_type": "click",
+          "view_images": [
+            "views/view_2abc254147db1a7cf4706393857df1b4.png"
+          ]
+        },
+        {
+          "event_str": "TouchEvent(state=d46abb54c0dc56e273070ecf145d73b0, view=class=android.widget.ImageView;res=is.vertical.ptsdcoach:id/frag_home_quote_arc_arrow;text=;desc=Expand quote;bounds=[[489, 333], [591, 435]](Act_home/ImageView-))",
+          "event_id": 28,
+          "event_type": "click",
+          "view_images": [
+            "views/view_27434370fa23cb7e08c8a2809370f784.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "d46abb54c0dc56e273070ecf145d73b0",
+      "to": "ac0900680a9f96eaba5687f0d8882c1a",
+      "id": "d46abb54c0dc56e273070ecf145d73b0-->ac0900680a9f96eaba5687f0d8882c1a",
+      "title": "<table class=\"table\">\n<tr><th>30</th><td>TouchEvent(state=d46abb54c0dc56e273070ecf145d73b0, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/frag_home_layout_manage_symptoms;text=;desc=Manage Symptoms;bounds=[[0, 435], [540, 1026]](Act_home/Button-))</td></tr>\n<tr><th>32</th><td>TouchEvent(state=d46abb54c0dc56e273070ecf145d73b0, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/frag_home_layout_manage_symptoms;text=;desc=Manage Symptoms;bounds=[[0, 487], [540, 1061]](Act_home/Button-))</td></tr>\n</table>",
+      "label": "30, 32",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=d46abb54c0dc56e273070ecf145d73b0, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/frag_home_layout_manage_symptoms;text=;desc=Manage Symptoms;bounds=[[0, 435], [540, 1026]](Act_home/Button-))",
+          "event_id": 30,
+          "event_type": "click",
+          "view_images": [
+            "views/view_23475229ec270e965acea72ca3854eb1.png"
+          ]
+        },
+        {
+          "event_str": "TouchEvent(state=d46abb54c0dc56e273070ecf145d73b0, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/frag_home_layout_manage_symptoms;text=;desc=Manage Symptoms;bounds=[[0, 487], [540, 1061]](Act_home/Button-))",
+          "event_id": 32,
+          "event_type": "click",
+          "view_images": [
+            "views/view_75a84e68e26e721b38c4b24b07614a57.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "d46abb54c0dc56e273070ecf145d73b0",
+      "to": "05472f23601360c986aa986cb5e240f2",
+      "id": "d46abb54c0dc56e273070ecf145d73b0-->05472f23601360c986aa986cb5e240f2",
+      "title": "<table class=\"table\">\n<tr><th>37</th><td>TouchEvent(state=d46abb54c0dc56e273070ecf145d73b0, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/frag_home_layout_track_symptoms;text=;desc=Track Progress;bounds=[[540, 435], [1080, 1026]](Act_home/Button-))</td></tr>\n<tr><th>52</th><td>TouchEvent(state=d46abb54c0dc56e273070ecf145d73b0, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/frag_home_layout_track_symptoms;text=;desc=Track Progress;bounds=[[540, 487], [1080, 1061]](Act_home/Button-))</td></tr>\n</table>",
+      "label": "37, 52",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=d46abb54c0dc56e273070ecf145d73b0, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/frag_home_layout_track_symptoms;text=;desc=Track Progress;bounds=[[540, 435], [1080, 1026]](Act_home/Button-))",
+          "event_id": 37,
+          "event_type": "click",
+          "view_images": [
+            "views/view_f5f709db4d45d870021988c12a8fbe37.png"
+          ]
+        },
+        {
+          "event_str": "TouchEvent(state=d46abb54c0dc56e273070ecf145d73b0, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/frag_home_layout_track_symptoms;text=;desc=Track Progress;bounds=[[540, 487], [1080, 1061]](Act_home/Button-))",
+          "event_id": 52,
+          "event_type": "click",
+          "view_images": [
+            "views/view_13d0648ec46b925e5e92e9a5ef4cd2f8.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "d46abb54c0dc56e273070ecf145d73b0",
+      "to": "0254ed1457040708532a81d1cacc7151",
+      "id": "d46abb54c0dc56e273070ecf145d73b0-->0254ed1457040708532a81d1cacc7151",
+      "title": "<table class=\"table\">\n<tr><th>50</th><td>TouchEvent(state=d46abb54c0dc56e273070ecf145d73b0, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/frag_home_layout_learn;text=;desc=Learn;bounds=[[0, 1026], [540, 1617]](Act_home/Button-))</td></tr>\n<tr><th>68</th><td>TouchEvent(state=d46abb54c0dc56e273070ecf145d73b0, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/frag_home_layout_learn;text=;desc=Learn;bounds=[[0, 1061], [540, 1635]](Act_home/Button-))</td></tr>\n</table>",
+      "label": "50, 68",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=d46abb54c0dc56e273070ecf145d73b0, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/frag_home_layout_learn;text=;desc=Learn;bounds=[[0, 1026], [540, 1617]](Act_home/Button-))",
+          "event_id": 50,
+          "event_type": "click",
+          "view_images": [
+            "views/view_24d54704ba1262a8679d1ddbb4c033c0.png"
+          ]
+        },
+        {
+          "event_str": "TouchEvent(state=d46abb54c0dc56e273070ecf145d73b0, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/frag_home_layout_learn;text=;desc=Learn;bounds=[[0, 1061], [540, 1635]](Act_home/Button-))",
+          "event_id": 68,
+          "event_type": "click",
+          "view_images": [
+            "views/view_b48e4c959afc47b6f0338443ddf87e02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "d46abb54c0dc56e273070ecf145d73b0",
+      "to": "17993dce06f89f5491e28b4ee8ba969e",
+      "id": "d46abb54c0dc56e273070ecf145d73b0-->17993dce06f89f5491e28b4ee8ba969e",
+      "title": "<table class=\"table\">\n<tr><th>66</th><td>TouchEvent(state=d46abb54c0dc56e273070ecf145d73b0, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/frag_home_layout_support;text=;desc=Get Support;bounds=[[540, 1026], [1080, 1617]](Act_home/Button-))</td></tr>\n<tr><th>146</th><td>TouchEvent(state=d46abb54c0dc56e273070ecf145d73b0, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/frag_home_layout_support;text=;desc=Get Support;bounds=[[540, 1061], [1080, 1635]](Act_home/Button-))</td></tr>\n</table>",
+      "label": "66, 146",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=d46abb54c0dc56e273070ecf145d73b0, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/frag_home_layout_support;text=;desc=Get Support;bounds=[[540, 1026], [1080, 1617]](Act_home/Button-))",
+          "event_id": 66,
+          "event_type": "click",
+          "view_images": [
+            "views/view_ccb0effe4ad86f2a7cd18520477f2415.png"
+          ]
+        },
+        {
+          "event_str": "TouchEvent(state=d46abb54c0dc56e273070ecf145d73b0, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/frag_home_layout_support;text=;desc=Get Support;bounds=[[540, 1061], [1080, 1635]](Act_home/Button-))",
+          "event_id": 146,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9c5b8fd77f71861a96825d0a2b4ab2e7.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "3dc7e398daa0645eb4809710957dfe0a",
+      "to": "d46abb54c0dc56e273070ecf145d73b0",
+      "id": "3dc7e398daa0645eb4809710957dfe0a-->d46abb54c0dc56e273070ecf145d73b0",
+      "title": "<table class=\"table\">\n<tr><th>5</th><td>TouchEvent(state=3dc7e398daa0645eb4809710957dfe0a, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/home_icon_reminders;text=;desc=Reminders;bounds=[[933, 63], [1080, 210]](Act_home/Button-))</td></tr>\n</table>",
+      "label": "5",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=3dc7e398daa0645eb4809710957dfe0a, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/home_icon_reminders;text=;desc=Reminders;bounds=[[933, 63], [1080, 210]](Act_home/Button-))",
+          "event_id": 5,
+          "event_type": "click",
+          "view_images": [
+            "views/view_4ebef85293b1a64921961a2605f05d60.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "db41fa641d0cab049f2f1c042f7e94f2",
+      "to": "ffc14f3682d79c4a771675bf96dd4ca3",
+      "id": "db41fa641d0cab049f2f1c042f7e94f2-->ffc14f3682d79c4a771675bf96dd4ca3",
+      "title": "<table class=\"table\">\n<tr><th>7</th><td>TouchEvent(state=db41fa641d0cab049f2f1c042f7e94f2, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_new_reminders/ImageButton-))</td></tr>\n</table>",
+      "label": "7",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=db41fa641d0cab049f2f1c042f7e94f2, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_new_reminders/ImageButton-))",
+          "event_id": 7,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "db41fa641d0cab049f2f1c042f7e94f2",
+      "to": "074a9687aaeeb054cf7ebf847191dd76",
+      "id": "db41fa641d0cab049f2f1c042f7e94f2-->074a9687aaeeb054cf7ebf847191dd76",
+      "title": "<table class=\"table\">\n<tr><th>11</th><td>TouchEvent(state=db41fa641d0cab049f2f1c042f7e94f2, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/assessment_layout_reminder;text=;desc=Assessment Reminder ;bounds=[[0, 210], [1080, 359]](Act_new_reminders/LinearLayout-))</td></tr>\n<tr><th>17</th><td>TouchEvent(state=db41fa641d0cab049f2f1c042f7e94f2, view=class=android.widget.Switch;res=is.vertical.ptsdcoach:id/assessment_switch_reminder;text=;desc=;bounds=[[919, 249], [1041, 320]](Act_new_reminders/Switch-))</td></tr>\n</table>",
+      "label": "11, 17",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=db41fa641d0cab049f2f1c042f7e94f2, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/assessment_layout_reminder;text=;desc=Assessment Reminder ;bounds=[[0, 210], [1080, 359]](Act_new_reminders/LinearLayout-))",
+          "event_id": 11,
+          "event_type": "click",
+          "view_images": [
+            "views/view_bffd68944b8319f7f880a5c91b09650f.png"
+          ]
+        },
+        {
+          "event_str": "TouchEvent(state=db41fa641d0cab049f2f1c042f7e94f2, view=class=android.widget.Switch;res=is.vertical.ptsdcoach:id/assessment_switch_reminder;text=;desc=;bounds=[[919, 249], [1041, 320]](Act_new_reminders/Switch-))",
+          "event_id": 17,
+          "event_type": "click",
+          "view_images": [
+            "views/view_ff6f3c2a3c56f9f42f7e48398984c1c0.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "db41fa641d0cab049f2f1c042f7e94f2",
+      "to": "cf7bb89b5d6166a2d042eeb41118e743",
+      "id": "db41fa641d0cab049f2f1c042f7e94f2-->cf7bb89b5d6166a2d042eeb41118e743",
+      "title": "<table class=\"table\">\n<tr><th>19</th><td>TouchEvent(state=db41fa641d0cab049f2f1c042f7e94f2, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/daily_quote_layout_reminder;text=;desc=Daily Inspiring Quot;bounds=[[0, 359], [1080, 508]](Act_new_reminders/LinearLayout-))</td></tr>\n</table>",
+      "label": "19",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=db41fa641d0cab049f2f1c042f7e94f2, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/daily_quote_layout_reminder;text=;desc=Daily Inspiring Quot;bounds=[[0, 359], [1080, 508]](Act_new_reminders/LinearLayout-))",
+          "event_id": 19,
+          "event_type": "click",
+          "view_images": [
+            "views/view_ea3c8609f500bd374e0ff614ded6b08f.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "ffc14f3682d79c4a771675bf96dd4ca3",
+      "to": "8642d7c5bb287636fa2822f4e7b3402e",
+      "id": "ffc14f3682d79c4a771675bf96dd4ca3-->8642d7c5bb287636fa2822f4e7b3402e",
+      "title": "<table class=\"table\">\n<tr><th>8</th><td>TouchEvent(state=ffc14f3682d79c4a771675bf96dd4ca3, view=class=android.widget.ImageView;res=is.vertical.ptsdcoach:id/home_icon_drawer;text=;desc=menu;bounds=[[0, 63], [147, 210]](Act_home/ImageView-))</td></tr>\n</table>",
+      "label": "8",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=ffc14f3682d79c4a771675bf96dd4ca3, view=class=android.widget.ImageView;res=is.vertical.ptsdcoach:id/home_icon_drawer;text=;desc=menu;bounds=[[0, 63], [147, 210]](Act_home/ImageView-))",
+          "event_id": 8,
+          "event_type": "click",
+          "view_images": [
+            "views/view_cb6942a8240dc5621f28fa762aab65ed.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "ffc14f3682d79c4a771675bf96dd4ca3",
+      "to": "db41fa641d0cab049f2f1c042f7e94f2",
+      "id": "ffc14f3682d79c4a771675bf96dd4ca3-->db41fa641d0cab049f2f1c042f7e94f2",
+      "title": "<table class=\"table\">\n<tr><th>10</th><td>TouchEvent(state=ffc14f3682d79c4a771675bf96dd4ca3, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/home_icon_reminders;text=;desc=Reminders;bounds=[[933, 63], [1080, 210]](Act_home/Button-))</td></tr>\n</table>",
+      "label": "10",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=ffc14f3682d79c4a771675bf96dd4ca3, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/home_icon_reminders;text=;desc=Reminders;bounds=[[933, 63], [1080, 210]](Act_home/Button-))",
+          "event_id": 10,
+          "event_type": "click",
+          "view_images": [
+            "views/view_4ebef85293b1a64921961a2605f05d60.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "8642d7c5bb287636fa2822f4e7b3402e",
+      "to": "ffc14f3682d79c4a771675bf96dd4ca3",
+      "id": "8642d7c5bb287636fa2822f4e7b3402e-->ffc14f3682d79c4a771675bf96dd4ca3",
+      "title": "<table class=\"table\">\n<tr><th>9</th><td>TouchEvent(state=8642d7c5bb287636fa2822f4e7b3402e, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/home_icon_reminders;text=;desc=Reminders;bounds=[[933, 63], [1080, 210]](Act_home/Button-))</td></tr>\n</table>",
+      "label": "9",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=8642d7c5bb287636fa2822f4e7b3402e, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/home_icon_reminders;text=;desc=Reminders;bounds=[[933, 63], [1080, 210]](Act_home/Button-))",
+          "event_id": 9,
+          "event_type": "click",
+          "view_images": [
+            "views/view_4ebef85293b1a64921961a2605f05d60.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "074a9687aaeeb054cf7ebf847191dd76",
+      "to": "fa75737fe02c4c958e2d3d8e9cbcc9e5",
+      "id": "074a9687aaeeb054cf7ebf847191dd76-->fa75737fe02c4c958e2d3d8e9cbcc9e5",
+      "title": "<table class=\"table\">\n<tr><th>12</th><td>TouchEvent(state=074a9687aaeeb054cf7ebf847191dd76, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_new_reminders/ImageButton-))</td></tr>\n</table>",
+      "label": "12",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=074a9687aaeeb054cf7ebf847191dd76, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_new_reminders/ImageButton-))",
+          "event_id": 12,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "074a9687aaeeb054cf7ebf847191dd76",
+      "to": "db41fa641d0cab049f2f1c042f7e94f2",
+      "id": "074a9687aaeeb054cf7ebf847191dd76-->db41fa641d0cab049f2f1c042f7e94f2",
+      "title": "<table class=\"table\">\n<tr><th>16</th><td>TouchEvent(state=074a9687aaeeb054cf7ebf847191dd76, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/assessment_layout_reminder;text=;desc=Assessment Reminder ;bounds=[[0, 210], [1080, 359]](Act_new_reminders/LinearLayout-))</td></tr>\n<tr><th>18</th><td>TouchEvent(state=074a9687aaeeb054cf7ebf847191dd76, view=class=android.widget.Switch;res=is.vertical.ptsdcoach:id/assessment_switch_reminder;text=;desc=;bounds=[[919, 249], [1041, 320]](Act_new_reminders/Switch-))</td></tr>\n</table>",
+      "label": "16, 18",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=074a9687aaeeb054cf7ebf847191dd76, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/assessment_layout_reminder;text=;desc=Assessment Reminder ;bounds=[[0, 210], [1080, 359]](Act_new_reminders/LinearLayout-))",
+          "event_id": 16,
+          "event_type": "click",
+          "view_images": [
+            "views/view_bffd68944b8319f7f880a5c91b09650f.png"
+          ]
+        },
+        {
+          "event_str": "TouchEvent(state=074a9687aaeeb054cf7ebf847191dd76, view=class=android.widget.Switch;res=is.vertical.ptsdcoach:id/assessment_switch_reminder;text=;desc=;bounds=[[919, 249], [1041, 320]](Act_new_reminders/Switch-))",
+          "event_id": 18,
+          "event_type": "click",
+          "view_images": [
+            "views/view_ff6f3c2a3c56f9f42f7e48398984c1c0.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "fa75737fe02c4c958e2d3d8e9cbcc9e5",
+      "to": "3cb3147f2f4a5063b5f3f93a94aa5e61",
+      "id": "fa75737fe02c4c958e2d3d8e9cbcc9e5-->3cb3147f2f4a5063b5f3f93a94aa5e61",
+      "title": "<table class=\"table\">\n<tr><th>13</th><td>TouchEvent(state=fa75737fe02c4c958e2d3d8e9cbcc9e5, view=class=android.widget.ImageView;res=is.vertical.ptsdcoach:id/home_icon_drawer;text=;desc=menu;bounds=[[0, 63], [147, 210]](Act_home/ImageView-))</td></tr>\n</table>",
+      "label": "13",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=fa75737fe02c4c958e2d3d8e9cbcc9e5, view=class=android.widget.ImageView;res=is.vertical.ptsdcoach:id/home_icon_drawer;text=;desc=menu;bounds=[[0, 63], [147, 210]](Act_home/ImageView-))",
+          "event_id": 13,
+          "event_type": "click",
+          "view_images": [
+            "views/view_cb6942a8240dc5621f28fa762aab65ed.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "fa75737fe02c4c958e2d3d8e9cbcc9e5",
+      "to": "074a9687aaeeb054cf7ebf847191dd76",
+      "id": "fa75737fe02c4c958e2d3d8e9cbcc9e5-->074a9687aaeeb054cf7ebf847191dd76",
+      "title": "<table class=\"table\">\n<tr><th>15</th><td>TouchEvent(state=fa75737fe02c4c958e2d3d8e9cbcc9e5, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/home_icon_reminders;text=;desc=Reminders;bounds=[[933, 63], [1080, 210]](Act_home/Button-))</td></tr>\n</table>",
+      "label": "15",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=fa75737fe02c4c958e2d3d8e9cbcc9e5, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/home_icon_reminders;text=;desc=Reminders;bounds=[[933, 63], [1080, 210]](Act_home/Button-))",
+          "event_id": 15,
+          "event_type": "click",
+          "view_images": [
+            "views/view_4ebef85293b1a64921961a2605f05d60.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "3cb3147f2f4a5063b5f3f93a94aa5e61",
+      "to": "fa75737fe02c4c958e2d3d8e9cbcc9e5",
+      "id": "3cb3147f2f4a5063b5f3f93a94aa5e61-->fa75737fe02c4c958e2d3d8e9cbcc9e5",
+      "title": "<table class=\"table\">\n<tr><th>14</th><td>TouchEvent(state=3cb3147f2f4a5063b5f3f93a94aa5e61, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/home_icon_reminders;text=;desc=Reminders;bounds=[[933, 63], [1080, 210]](Act_home/Button-))</td></tr>\n</table>",
+      "label": "14",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=3cb3147f2f4a5063b5f3f93a94aa5e61, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/home_icon_reminders;text=;desc=Reminders;bounds=[[933, 63], [1080, 210]](Act_home/Button-))",
+          "event_id": 14,
+          "event_type": "click",
+          "view_images": [
+            "views/view_4ebef85293b1a64921961a2605f05d60.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "cf7bb89b5d6166a2d042eeb41118e743",
+      "to": "d46abb54c0dc56e273070ecf145d73b0",
+      "id": "cf7bb89b5d6166a2d042eeb41118e743-->d46abb54c0dc56e273070ecf145d73b0",
+      "title": "<table class=\"table\">\n<tr><th>20</th><td>TouchEvent(state=cf7bb89b5d6166a2d042eeb41118e743, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_new_reminders/ImageButton-))</td></tr>\n</table>",
+      "label": "20",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=cf7bb89b5d6166a2d042eeb41118e743, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_new_reminders/ImageButton-))",
+          "event_id": 20,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "cf7bb89b5d6166a2d042eeb41118e743",
+      "to": "83145e13fdb0298d68e3002b6e8d2395",
+      "id": "cf7bb89b5d6166a2d042eeb41118e743-->83145e13fdb0298d68e3002b6e8d2395",
+      "title": "<table class=\"table\">\n<tr><th>25</th><td>TouchEvent(state=cf7bb89b5d6166a2d042eeb41118e743, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/assessment_layout_reminder;text=;desc=Assessment Reminder ;bounds=[[0, 210], [1080, 359]](Act_new_reminders/LinearLayout-))</td></tr>\n</table>",
+      "label": "25",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=cf7bb89b5d6166a2d042eeb41118e743, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/assessment_layout_reminder;text=;desc=Assessment Reminder ;bounds=[[0, 210], [1080, 359]](Act_new_reminders/LinearLayout-))",
+          "event_id": 25,
+          "event_type": "click",
+          "view_images": [
+            "views/view_bffd68944b8319f7f880a5c91b09650f.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "054f19f0a8b4d4bca20c89e2d1e281ca",
+      "to": "ad1318d4004c906e2f8e48b208dc60f3",
+      "id": "054f19f0a8b4d4bca20c89e2d1e281ca-->ad1318d4004c906e2f8e48b208dc60f3",
+      "title": "<table class=\"table\">\n<tr><th>22</th><td>TouchEvent(state=054f19f0a8b4d4bca20c89e2d1e281ca, view=class=android.widget.ImageView;res=is.vertical.ptsdcoach:id/home_icon_drawer;text=;desc=menu;bounds=[[0, 63], [147, 210]](Act_home/ImageView-))</td></tr>\n</table>",
+      "label": "22",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=054f19f0a8b4d4bca20c89e2d1e281ca, view=class=android.widget.ImageView;res=is.vertical.ptsdcoach:id/home_icon_drawer;text=;desc=menu;bounds=[[0, 63], [147, 210]](Act_home/ImageView-))",
+          "event_id": 22,
+          "event_type": "click",
+          "view_images": [
+            "views/view_cb6942a8240dc5621f28fa762aab65ed.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "054f19f0a8b4d4bca20c89e2d1e281ca",
+      "to": "cf7bb89b5d6166a2d042eeb41118e743",
+      "id": "054f19f0a8b4d4bca20c89e2d1e281ca-->cf7bb89b5d6166a2d042eeb41118e743",
+      "title": "<table class=\"table\">\n<tr><th>24</th><td>TouchEvent(state=054f19f0a8b4d4bca20c89e2d1e281ca, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/home_icon_reminders;text=;desc=Reminders;bounds=[[933, 63], [1080, 210]](Act_home/Button-))</td></tr>\n</table>",
+      "label": "24",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=054f19f0a8b4d4bca20c89e2d1e281ca, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/home_icon_reminders;text=;desc=Reminders;bounds=[[933, 63], [1080, 210]](Act_home/Button-))",
+          "event_id": 24,
+          "event_type": "click",
+          "view_images": [
+            "views/view_4ebef85293b1a64921961a2605f05d60.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "054f19f0a8b4d4bca20c89e2d1e281ca",
+      "to": "d46abb54c0dc56e273070ecf145d73b0",
+      "id": "054f19f0a8b4d4bca20c89e2d1e281ca-->d46abb54c0dc56e273070ecf145d73b0",
+      "title": "<table class=\"table\">\n<tr><th>27</th><td>TouchEvent(state=054f19f0a8b4d4bca20c89e2d1e281ca, view=class=android.widget.RelativeLayout;res=is.vertical.ptsdcoach:id/frag_home_layout_expanded_quote;text=;desc=;bounds=[[0, 210], [1080, 2274]](Act_home/RelativeLayout-))</td></tr>\n<tr><th>29</th><td>TouchEvent(state=054f19f0a8b4d4bca20c89e2d1e281ca, view=class=android.widget.ImageView;res=is.vertical.ptsdcoach:id/quote_expanded_img_arrow;text=;desc=Collapse quote;bounds=[[474, 2143], [605, 2274]](Act_home/ImageView-))</td></tr>\n</table>",
+      "label": "27, 29",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=054f19f0a8b4d4bca20c89e2d1e281ca, view=class=android.widget.RelativeLayout;res=is.vertical.ptsdcoach:id/frag_home_layout_expanded_quote;text=;desc=;bounds=[[0, 210], [1080, 2274]](Act_home/RelativeLayout-))",
+          "event_id": 27,
+          "event_type": "click",
+          "view_images": [
+            "views/view_772abe9576b25f07d1b976a738485241.png"
+          ]
+        },
+        {
+          "event_str": "TouchEvent(state=054f19f0a8b4d4bca20c89e2d1e281ca, view=class=android.widget.ImageView;res=is.vertical.ptsdcoach:id/quote_expanded_img_arrow;text=;desc=Collapse quote;bounds=[[474, 2143], [605, 2274]](Act_home/ImageView-))",
+          "event_id": 29,
+          "event_type": "click",
+          "view_images": [
+            "views/view_1abee611781d2f28864fc4fc14abc214.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "ad1318d4004c906e2f8e48b208dc60f3",
+      "to": "054f19f0a8b4d4bca20c89e2d1e281ca",
+      "id": "ad1318d4004c906e2f8e48b208dc60f3-->054f19f0a8b4d4bca20c89e2d1e281ca",
+      "title": "<table class=\"table\">\n<tr><th>23</th><td>TouchEvent(state=ad1318d4004c906e2f8e48b208dc60f3, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/home_icon_reminders;text=;desc=Reminders;bounds=[[933, 63], [1080, 210]](Act_home/Button-))</td></tr>\n</table>",
+      "label": "23",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=ad1318d4004c906e2f8e48b208dc60f3, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/home_icon_reminders;text=;desc=Reminders;bounds=[[933, 63], [1080, 210]](Act_home/Button-))",
+          "event_id": 23,
+          "event_type": "click",
+          "view_images": [
+            "views/view_4ebef85293b1a64921961a2605f05d60.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "83145e13fdb0298d68e3002b6e8d2395",
+      "to": "054f19f0a8b4d4bca20c89e2d1e281ca",
+      "id": "83145e13fdb0298d68e3002b6e8d2395-->054f19f0a8b4d4bca20c89e2d1e281ca",
+      "title": "<table class=\"table\">\n<tr><th>26</th><td>TouchEvent(state=83145e13fdb0298d68e3002b6e8d2395, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_new_reminders/ImageButton-))</td></tr>\n</table>",
+      "label": "26",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=83145e13fdb0298d68e3002b6e8d2395, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_new_reminders/ImageButton-))",
+          "event_id": 26,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "ac0900680a9f96eaba5687f0d8882c1a",
+      "to": "d46abb54c0dc56e273070ecf145d73b0",
+      "id": "ac0900680a9f96eaba5687f0d8882c1a-->d46abb54c0dc56e273070ecf145d73b0",
+      "title": "<table class=\"table\">\n<tr><th>31</th><td>TouchEvent(state=ac0900680a9f96eaba5687f0d8882c1a, view=class=android.widget.ImageButton;res=None;text=;desc=Home;bounds=[[0, 63], [147, 210]](Act_tabs/ImageButton-))</td></tr>\n</table>",
+      "label": "31",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=ac0900680a9f96eaba5687f0d8882c1a, view=class=android.widget.ImageButton;res=None;text=;desc=Home;bounds=[[0, 63], [147, 210]](Act_tabs/ImageButton-))",
+          "event_id": 31,
+          "event_type": "click",
+          "view_images": [
+            "views/view_464bb5d2578e95f4002db55b1b829a8f.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "ac0900680a9f96eaba5687f0d8882c1a",
+      "to": "3f41d6694c0c2a21efb83123796e2794",
+      "id": "ac0900680a9f96eaba5687f0d8882c1a-->3f41d6694c0c2a21efb83123796e2794",
+      "title": "<table class=\"table\">\n<tr><th>33</th><td>TouchEvent(state=ac0900680a9f96eaba5687f0d8882c1a, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/tabs_img_help_manage;text=;desc=Manage Symptoms Help;bounds=[[949, 71], [1080, 202]](Act_tabs/Button-))</td></tr>\n</table>",
+      "label": "33",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=ac0900680a9f96eaba5687f0d8882c1a, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/tabs_img_help_manage;text=;desc=Manage Symptoms Help;bounds=[[949, 71], [1080, 202]](Act_tabs/Button-))",
+          "event_id": 33,
+          "event_type": "click",
+          "view_images": [
+            "views/view_869b9b1776f75fbf1685a38c107b2e54.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "ac0900680a9f96eaba5687f0d8882c1a",
+      "to": "df4ddd2668591f5a8638dc1bde009422",
+      "id": "ac0900680a9f96eaba5687f0d8882c1a-->df4ddd2668591f5a8638dc1bde009422",
+      "title": "<table class=\"table\">\n<tr><th>35</th><td>TouchEvent(state=ac0900680a9f96eaba5687f0d8882c1a, view=class=android.widget.LinearLayout;res=None;text=;desc=Tools sub tab;bounds=[[360, 210], [720, 336]](Act_tabs/LinearLayout-))</td></tr>\n</table>",
+      "label": "35",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=ac0900680a9f96eaba5687f0d8882c1a, view=class=android.widget.LinearLayout;res=None;text=;desc=Tools sub tab;bounds=[[360, 210], [720, 336]](Act_tabs/LinearLayout-))",
+          "event_id": 35,
+          "event_type": "click",
+          "view_images": [
+            "views/view_dbcae79495078aa91ec75fc6c9d203b5.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "ac0900680a9f96eaba5687f0d8882c1a",
+      "to": "247f51f592e998984b3835800235bd3b",
+      "id": "ac0900680a9f96eaba5687f0d8882c1a-->247f51f592e998984b3835800235bd3b",
+      "title": "<table class=\"table\">\n<tr><th>64</th><td>TouchEvent(state=ac0900680a9f96eaba5687f0d8882c1a, view=class=android.widget.LinearLayout;res=None;text=;desc=Favorites sub tab;bounds=[[720, 210], [1080, 336]](Act_tabs/LinearLayout-))</td></tr>\n</table>",
+      "label": "64",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=ac0900680a9f96eaba5687f0d8882c1a, view=class=android.widget.LinearLayout;res=None;text=;desc=Favorites sub tab;bounds=[[720, 210], [1080, 336]](Act_tabs/LinearLayout-))",
+          "event_id": 64,
+          "event_type": "click",
+          "view_images": [
+            "views/view_04c1b5d154f8bceefa2fb03a60b0ddcb.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "ac0900680a9f96eaba5687f0d8882c1a",
+      "to": "d96ef38976a590c855fe2c718aefb9f2",
+      "id": "ac0900680a9f96eaba5687f0d8882c1a-->d96ef38976a590c855fe2c718aefb9f2",
+      "title": "<table class=\"table\">\n<tr><th>131</th><td>TouchEvent(state=ac0900680a9f96eaba5687f0d8882c1a, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_symptom_layout_horizontal;text=;desc=;bounds=[[50, 647], [1030, 879]](Act_tabs/LinearLayout-))</td></tr>\n<tr><th>136</th><td>TouchEvent(state=ac0900680a9f96eaba5687f0d8882c1a, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_symptom_layout_horizontal;text=;desc=;bounds=[[50, 919], [1030, 1151]](Act_tabs/LinearLayout-))</td></tr>\n<tr><th>139</th><td>TouchEvent(state=ac0900680a9f96eaba5687f0d8882c1a, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_symptom_layout_horizontal;text=;desc=;bounds=[[50, 1191], [1030, 1423]](Act_tabs/LinearLayout-))</td></tr>\n<tr><th>142</th><td>TouchEvent(state=ac0900680a9f96eaba5687f0d8882c1a, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_symptom_layout_horizontal;text=;desc=;bounds=[[50, 1463], [1030, 1695]](Act_tabs/LinearLayout-))</td></tr>\n</table>",
+      "label": "131, 136, 139, 142",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=ac0900680a9f96eaba5687f0d8882c1a, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_symptom_layout_horizontal;text=;desc=;bounds=[[50, 647], [1030, 879]](Act_tabs/LinearLayout-))",
+          "event_id": 131,
+          "event_type": "click",
+          "view_images": [
+            "views/view_68112aee3d359ddd27498509d78bad9e.png"
+          ]
+        },
+        {
+          "event_str": "TouchEvent(state=ac0900680a9f96eaba5687f0d8882c1a, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_symptom_layout_horizontal;text=;desc=;bounds=[[50, 919], [1030, 1151]](Act_tabs/LinearLayout-))",
+          "event_id": 136,
+          "event_type": "click",
+          "view_images": [
+            "views/view_d12d0b592c75392aab8965d9fc2e590c.png"
+          ]
+        },
+        {
+          "event_str": "TouchEvent(state=ac0900680a9f96eaba5687f0d8882c1a, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_symptom_layout_horizontal;text=;desc=;bounds=[[50, 1191], [1030, 1423]](Act_tabs/LinearLayout-))",
+          "event_id": 139,
+          "event_type": "click",
+          "view_images": [
+            "views/view_99be2e757f7d88ac3acfd0ee61fb95fe.png"
+          ]
+        },
+        {
+          "event_str": "TouchEvent(state=ac0900680a9f96eaba5687f0d8882c1a, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_symptom_layout_horizontal;text=;desc=;bounds=[[50, 1463], [1030, 1695]](Act_tabs/LinearLayout-))",
+          "event_id": 142,
+          "event_type": "click",
+          "view_images": [
+            "views/view_346856d18344cf261c513677378e781e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "ac0900680a9f96eaba5687f0d8882c1a",
+      "to": "547462570358277a172e022be3b0f6cb",
+      "id": "ac0900680a9f96eaba5687f0d8882c1a-->547462570358277a172e022be3b0f6cb",
+      "title": "<table class=\"table\">\n<tr><th>144</th><td>ScrollEvent(state=ac0900680a9f96eaba5687f0d8882c1a, view=class=androidx.recyclerview.widget.RecyclerView;res=is.vertical.ptsdcoach:id/manage_rview_symptoms;text=;desc=;bounds=[[0, 336], [1080, 2126]](Act_tabs/RecyclerView-), direction=DOWN)</td></tr>\n</table>",
+      "label": "144",
+      "events": [
+        {
+          "event_str": "ScrollEvent(state=ac0900680a9f96eaba5687f0d8882c1a, view=class=androidx.recyclerview.widget.RecyclerView;res=is.vertical.ptsdcoach:id/manage_rview_symptoms;text=;desc=;bounds=[[0, 336], [1080, 2126]](Act_tabs/RecyclerView-), direction=DOWN)",
+          "event_id": 144,
+          "event_type": "scroll",
+          "view_images": [
+            "views/view_fc5faa97f24e655b53e84003cf41368d.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "3f41d6694c0c2a21efb83123796e2794",
+      "to": "ac0900680a9f96eaba5687f0d8882c1a",
+      "id": "3f41d6694c0c2a21efb83123796e2794-->ac0900680a9f96eaba5687f0d8882c1a",
+      "title": "<table class=\"table\">\n<tr><th>34</th><td>TouchEvent(state=3f41d6694c0c2a21efb83123796e2794, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))</td></tr>\n</table>",
+      "label": "34",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=3f41d6694c0c2a21efb83123796e2794, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))",
+          "event_id": 34,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "3f41d6694c0c2a21efb83123796e2794",
+      "to": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "id": "3f41d6694c0c2a21efb83123796e2794-->c7ba099f1ddc383ecf80e209e6683ab5",
+      "title": "<table class=\"table\">\n<tr><th>92</th><td>ScrollEvent(state=3f41d6694c0c2a21efb83123796e2794, view=class=androidx.recyclerview.widget.RecyclerView;res=is.vertical.ptsdcoach:id/learn_rview;text=;desc=;bounds=[[0, 210], [1080, 2274]](Act_manage_help/RecyclerView-), direction=DOWN)</td></tr>\n</table>",
+      "label": "92",
+      "events": [
+        {
+          "event_str": "ScrollEvent(state=3f41d6694c0c2a21efb83123796e2794, view=class=androidx.recyclerview.widget.RecyclerView;res=is.vertical.ptsdcoach:id/learn_rview;text=;desc=;bounds=[[0, 210], [1080, 2274]](Act_manage_help/RecyclerView-), direction=DOWN)",
+          "event_id": 92,
+          "event_type": "scroll",
+          "view_images": [
+            "views/view_8bffc64209bf5367a8fa438d152d765a.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "3f41d6694c0c2a21efb83123796e2794",
+      "to": "a6126ca263d6b63ae8cbbd348ef6a86a",
+      "id": "3f41d6694c0c2a21efb83123796e2794-->a6126ca263d6b63ae8cbbd348ef6a86a",
+      "title": "<table class=\"table\">\n<tr><th>85</th><td>TouchEvent(state=3f41d6694c0c2a21efb83123796e2794, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_learn_layout_horizontal;text=;desc=;bounds=[[39, 608], [1041, 774]](Act_manage_help/LinearLayout-))</td></tr>\n<tr><th>87</th><td>TouchEvent(state=3f41d6694c0c2a21efb83123796e2794, view=class=android.widget.TextView;res=is.vertical.ptsdcoach:id/item_learn_txt;text=CHANGE YOUR PERSPECT;desc=Change Your Perspect;bounds=[[65, 634], [989, 748]](Act_manage_help/TextView-CHANGE YOU))</td></tr>\n</table>",
+      "label": "85, 87",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=3f41d6694c0c2a21efb83123796e2794, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_learn_layout_horizontal;text=;desc=;bounds=[[39, 608], [1041, 774]](Act_manage_help/LinearLayout-))",
+          "event_id": 85,
+          "event_type": "click",
+          "view_images": [
+            "views/view_93013f84c08d5ea7971d0de2f4fa34d8.png"
+          ]
+        },
+        {
+          "event_str": "TouchEvent(state=3f41d6694c0c2a21efb83123796e2794, view=class=android.widget.TextView;res=is.vertical.ptsdcoach:id/item_learn_txt;text=CHANGE YOUR PERSPECT;desc=Change Your Perspect;bounds=[[65, 634], [989, 748]](Act_manage_help/TextView-CHANGE YOU))",
+          "event_id": 87,
+          "event_type": "click",
+          "view_images": [
+            "views/view_db1643d664ef2564ff0bc581e9d4c81e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "3f41d6694c0c2a21efb83123796e2794",
+      "to": "3053cb9d4772043c987c5e479449caf2",
+      "id": "3f41d6694c0c2a21efb83123796e2794-->3053cb9d4772043c987c5e479449caf2",
+      "title": "<table class=\"table\">\n<tr><th>89</th><td>TouchEvent(state=3f41d6694c0c2a21efb83123796e2794, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_learn_layout_horizontal;text=;desc=;bounds=[[39, 814], [1041, 980]](Act_manage_help/LinearLayout-))</td></tr>\n<tr><th>91</th><td>TouchEvent(state=3f41d6694c0c2a21efb83123796e2794, view=class=android.widget.TextView;res=is.vertical.ptsdcoach:id/item_learn_txt;text=CONNECT WITH OTHERS;desc=Connect with Others ;bounds=[[65, 840], [989, 954]](Act_manage_help/TextView-CONNECT WI))</td></tr>\n</table>",
+      "label": "89, 91",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=3f41d6694c0c2a21efb83123796e2794, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_learn_layout_horizontal;text=;desc=;bounds=[[39, 814], [1041, 980]](Act_manage_help/LinearLayout-))",
+          "event_id": 89,
+          "event_type": "click",
+          "view_images": [
+            "views/view_624b58ef01f955998736321a00372059.png"
+          ]
+        },
+        {
+          "event_str": "TouchEvent(state=3f41d6694c0c2a21efb83123796e2794, view=class=android.widget.TextView;res=is.vertical.ptsdcoach:id/item_learn_txt;text=CONNECT WITH OTHERS;desc=Connect with Others ;bounds=[[65, 840], [989, 954]](Act_manage_help/TextView-CONNECT WI))",
+          "event_id": 91,
+          "event_type": "click",
+          "view_images": [
+            "views/view_2f8bf1ea2a104be39a27e059dfffa78e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "df4ddd2668591f5a8638dc1bde009422",
+      "to": "d46abb54c0dc56e273070ecf145d73b0",
+      "id": "df4ddd2668591f5a8638dc1bde009422-->d46abb54c0dc56e273070ecf145d73b0",
+      "title": "<table class=\"table\">\n<tr><th>36</th><td>TouchEvent(state=df4ddd2668591f5a8638dc1bde009422, view=class=android.widget.ImageButton;res=None;text=;desc=Home;bounds=[[0, 63], [147, 210]](Act_tabs/ImageButton-))</td></tr>\n</table>",
+      "label": "36",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=df4ddd2668591f5a8638dc1bde009422, view=class=android.widget.ImageButton;res=None;text=;desc=Home;bounds=[[0, 63], [147, 210]](Act_tabs/ImageButton-))",
+          "event_id": 36,
+          "event_type": "click",
+          "view_images": [
+            "views/view_464bb5d2578e95f4002db55b1b829a8f.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "df4ddd2668591f5a8638dc1bde009422",
+      "to": "a612c13196c5ea15bcf944941b81f780",
+      "id": "df4ddd2668591f5a8638dc1bde009422-->a612c13196c5ea15bcf944941b81f780",
+      "title": "<table class=\"table\">\n<tr><th>48</th><td>ScrollEvent(state=df4ddd2668591f5a8638dc1bde009422, view=class=androidx.recyclerview.widget.RecyclerView;res=is.vertical.ptsdcoach:id/manage_rview_tools;text=;desc=;bounds=[[0, 336], [1080, 2126]](Act_tabs/RecyclerView-), direction=DOWN)</td></tr>\n</table>",
+      "label": "48",
+      "events": [
+        {
+          "event_str": "ScrollEvent(state=df4ddd2668591f5a8638dc1bde009422, view=class=androidx.recyclerview.widget.RecyclerView;res=is.vertical.ptsdcoach:id/manage_rview_tools;text=;desc=;bounds=[[0, 336], [1080, 2126]](Act_tabs/RecyclerView-), direction=DOWN)",
+          "event_id": 48,
+          "event_type": "scroll",
+          "view_images": [
+            "views/view_99f6bd9383b1b71db1a3888f1b6c9875.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "df4ddd2668591f5a8638dc1bde009422",
+      "to": "3f41d6694c0c2a21efb83123796e2794",
+      "id": "df4ddd2668591f5a8638dc1bde009422-->3f41d6694c0c2a21efb83123796e2794",
+      "title": "<table class=\"table\">\n<tr><th>60</th><td>TouchEvent(state=df4ddd2668591f5a8638dc1bde009422, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/tabs_img_help_manage;text=;desc=Manage Symptoms Help;bounds=[[949, 71], [1080, 202]](Act_tabs/Button-))</td></tr>\n</table>",
+      "label": "60",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=df4ddd2668591f5a8638dc1bde009422, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/tabs_img_help_manage;text=;desc=Manage Symptoms Help;bounds=[[949, 71], [1080, 202]](Act_tabs/Button-))",
+          "event_id": 60,
+          "event_type": "click",
+          "view_images": [
+            "views/view_869b9b1776f75fbf1685a38c107b2e54.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "df4ddd2668591f5a8638dc1bde009422",
+      "to": "ac0900680a9f96eaba5687f0d8882c1a",
+      "id": "df4ddd2668591f5a8638dc1bde009422-->ac0900680a9f96eaba5687f0d8882c1a",
+      "title": "<table class=\"table\">\n<tr><th>63</th><td>TouchEvent(state=df4ddd2668591f5a8638dc1bde009422, view=class=android.widget.LinearLayout;res=None;text=;desc=Symptoms sub tab;bounds=[[0, 210], [360, 336]](Act_tabs/LinearLayout-))</td></tr>\n</table>",
+      "label": "63",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=df4ddd2668591f5a8638dc1bde009422, view=class=android.widget.LinearLayout;res=None;text=;desc=Symptoms sub tab;bounds=[[0, 210], [360, 336]](Act_tabs/LinearLayout-))",
+          "event_id": 63,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63968e58634ac5d2fb1c0c49ecbaad49.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "39ef5177a46dd7ca0c4384d2d0bbc5bb",
+      "to": "05472f23601360c986aa986cb5e240f2",
+      "id": "39ef5177a46dd7ca0c4384d2d0bbc5bb-->05472f23601360c986aa986cb5e240f2",
+      "title": "<table class=\"table\">\n<tr><th>39</th><td>TouchEvent(state=39ef5177a46dd7ca0c4384d2d0bbc5bb, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_track_help/ImageButton-))</td></tr>\n</table>",
+      "label": "39",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=39ef5177a46dd7ca0c4384d2d0bbc5bb, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_track_help/ImageButton-))",
+          "event_id": 39,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "edf05de6d14670b5674e152ac4e36d58",
+      "to": "05472f23601360c986aa986cb5e240f2",
+      "id": "edf05de6d14670b5674e152ac4e36d58-->05472f23601360c986aa986cb5e240f2",
+      "title": "<table class=\"table\">\n<tr><th>41</th><td>TouchEvent(state=edf05de6d14670b5674e152ac4e36d58, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_assessment_start/ImageButton-))</td></tr>\n</table>",
+      "label": "41",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=edf05de6d14670b5674e152ac4e36d58, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_assessment_start/ImageButton-))",
+          "event_id": 41,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1c4cb3ddd350b15f10fc7fc207c416a9",
+      "to": "05472f23601360c986aa986cb5e240f2",
+      "id": "1c4cb3ddd350b15f10fc7fc207c416a9-->05472f23601360c986aa986cb5e240f2",
+      "title": "<table class=\"table\">\n<tr><th>43</th><td>TouchEvent(state=1c4cb3ddd350b15f10fc7fc207c416a9, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_assessment_start/ImageButton-))</td></tr>\n</table>",
+      "label": "43",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=1c4cb3ddd350b15f10fc7fc207c416a9, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_assessment_start/ImageButton-))",
+          "event_id": 43,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "b1f354c612e947a053b75a950cfeceb3",
+      "to": "d96ef38976a590c855fe2c718aefb9f2",
+      "id": "b1f354c612e947a053b75a950cfeceb3-->d96ef38976a590c855fe2c718aefb9f2",
+      "title": "<table class=\"table\">\n<tr><th>45</th><td>TouchEvent(state=b1f354c612e947a053b75a950cfeceb3, view=class=android.widget.Button;res=android:id/button1;text=CONTINUE;desc=;bounds=[[737, 1416], [978, 1558]](Act_manage/Button-CONTINUE))</td></tr>\n</table>",
+      "label": "45",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=b1f354c612e947a053b75a950cfeceb3, view=class=android.widget.Button;res=android:id/button1;text=CONTINUE;desc=;bounds=[[737, 1416], [978, 1558]](Act_manage/Button-CONTINUE))",
+          "event_id": 45,
+          "event_type": "click",
+          "view_images": [
+            "views/view_c71e53b9a7f344028b4a303e8af1ca98.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "d96ef38976a590c855fe2c718aefb9f2",
+      "to": "05472f23601360c986aa986cb5e240f2",
+      "id": "d96ef38976a590c855fe2c718aefb9f2-->05472f23601360c986aa986cb5e240f2",
+      "title": "<table class=\"table\">\n<tr><th>46</th><td>TouchEvent(state=d96ef38976a590c855fe2c718aefb9f2, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage/ImageButton-))</td></tr>\n</table>",
+      "label": "46",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=d96ef38976a590c855fe2c718aefb9f2, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage/ImageButton-))",
+          "event_id": 46,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "d96ef38976a590c855fe2c718aefb9f2",
+      "to": "d666379ad10efbfd8ec423532add9bb1",
+      "id": "d96ef38976a590c855fe2c718aefb9f2-->d666379ad10efbfd8ec423532add9bb1",
+      "title": "<table class=\"table\">\n<tr><th>132</th><td>TouchEvent(state=d96ef38976a590c855fe2c718aefb9f2, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/manage_toolbar_img_help;text=;desc=help;bounds=[[939, 66], [1080, 207]](Act_manage/Button-))</td></tr>\n</table>",
+      "label": "132",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=d96ef38976a590c855fe2c718aefb9f2, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/manage_toolbar_img_help;text=;desc=help;bounds=[[939, 66], [1080, 207]](Act_manage/Button-))",
+          "event_id": 132,
+          "event_type": "click",
+          "view_images": [
+            "views/view_2a8480cec7962a1d9b2db3ed6fe61962.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "d96ef38976a590c855fe2c718aefb9f2",
+      "to": "077d6b35931f9104687bf4f1c38e921f",
+      "id": "d96ef38976a590c855fe2c718aefb9f2-->077d6b35931f9104687bf4f1c38e921f",
+      "title": "<table class=\"table\">\n<tr><th>134</th><td>TouchEvent(state=d96ef38976a590c855fe2c718aefb9f2, view=class=android.widget.ImageButton;res=is.vertical.ptsdcoach:id/distress_meter_btn_distress_up;text=;desc=Distress meter up;bounds=[[187, 914], [334, 1061]](Act_manage/ImageButton-))</td></tr>\n</table>",
+      "label": "134",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=d96ef38976a590c855fe2c718aefb9f2, view=class=android.widget.ImageButton;res=is.vertical.ptsdcoach:id/distress_meter_btn_distress_up;text=;desc=Distress meter up;bounds=[[187, 914], [334, 1061]](Act_manage/ImageButton-))",
+          "event_id": 134,
+          "event_type": "click",
+          "view_images": [
+            "views/view_55d4e62e9add76144d27e04eb02fcc85.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "d96ef38976a590c855fe2c718aefb9f2",
+      "to": "cb1b31117bfe5bd86f0276ba400b1d24",
+      "id": "d96ef38976a590c855fe2c718aefb9f2-->cb1b31117bfe5bd86f0276ba400b1d24",
+      "title": "<table class=\"table\">\n<tr><th>137</th><td>TouchEvent(state=d96ef38976a590c855fe2c718aefb9f2, view=class=android.widget.ImageButton;res=is.vertical.ptsdcoach:id/distress_meter_btn_distress_down;text=;desc=Distress meter down;bounds=[[187, 1280], [334, 1427]](Act_manage/ImageButton-))</td></tr>\n</table>",
+      "label": "137",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=d96ef38976a590c855fe2c718aefb9f2, view=class=android.widget.ImageButton;res=is.vertical.ptsdcoach:id/distress_meter_btn_distress_down;text=;desc=Distress meter down;bounds=[[187, 1280], [334, 1427]](Act_manage/ImageButton-))",
+          "event_id": 137,
+          "event_type": "click",
+          "view_images": [
+            "views/view_6edb109fc3354c20d923c22251513bb7.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "d96ef38976a590c855fe2c718aefb9f2",
+      "to": "08baa5e906b8e2fd4f256a9d67f89e2e",
+      "id": "d96ef38976a590c855fe2c718aefb9f2-->08baa5e906b8e2fd4f256a9d67f89e2e",
+      "title": "<table class=\"table\">\n<tr><th>140</th><td>TouchEvent(state=d96ef38976a590c855fe2c718aefb9f2, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/distress_meter_btn_skip;text=SKIP;desc=;bounds=[[52, 2072], [1028, 2230]](Act_manage/Button-SKIP))</td></tr>\n</table>",
+      "label": "140",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=d96ef38976a590c855fe2c718aefb9f2, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/distress_meter_btn_skip;text=SKIP;desc=;bounds=[[52, 2072], [1028, 2230]](Act_manage/Button-SKIP))",
+          "event_id": 140,
+          "event_type": "click",
+          "view_images": [
+            "views/view_5809089385b0971f60c147f3c36c773c.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "d96ef38976a590c855fe2c718aefb9f2",
+      "to": "ac0900680a9f96eaba5687f0d8882c1a",
+      "id": "d96ef38976a590c855fe2c718aefb9f2-->ac0900680a9f96eaba5687f0d8882c1a",
+      "title": "<table class=\"table\">\n<tr><th>143</th><td>KeyEvent(state=d96ef38976a590c855fe2c718aefb9f2, name=BACK)</td></tr>\n</table>",
+      "label": "143",
+      "events": [
+        {
+          "event_str": "KeyEvent(state=d96ef38976a590c855fe2c718aefb9f2, name=BACK)",
+          "event_id": 143,
+          "event_type": "key",
+          "view_images": []
+        }
+      ]
+    },
+    {
+      "from": "a612c13196c5ea15bcf944941b81f780",
+      "to": "d46abb54c0dc56e273070ecf145d73b0",
+      "id": "a612c13196c5ea15bcf944941b81f780-->d46abb54c0dc56e273070ecf145d73b0",
+      "title": "<table class=\"table\">\n<tr><th>49</th><td>TouchEvent(state=a612c13196c5ea15bcf944941b81f780, view=class=android.widget.ImageButton;res=None;text=;desc=Home;bounds=[[0, 63], [147, 210]](Act_tabs/ImageButton-))</td></tr>\n</table>",
+      "label": "49",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=a612c13196c5ea15bcf944941b81f780, view=class=android.widget.ImageButton;res=None;text=;desc=Home;bounds=[[0, 63], [147, 210]](Act_tabs/ImageButton-))",
+          "event_id": 49,
+          "event_type": "click",
+          "view_images": [
+            "views/view_464bb5d2578e95f4002db55b1b829a8f.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "0254ed1457040708532a81d1cacc7151",
+      "to": "d46abb54c0dc56e273070ecf145d73b0",
+      "id": "0254ed1457040708532a81d1cacc7151-->d46abb54c0dc56e273070ecf145d73b0",
+      "title": "<table class=\"table\">\n<tr><th>51</th><td>TouchEvent(state=0254ed1457040708532a81d1cacc7151, view=class=android.widget.ImageButton;res=None;text=;desc=Home;bounds=[[0, 63], [147, 210]](Act_tabs/ImageButton-))</td></tr>\n</table>",
+      "label": "51",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=0254ed1457040708532a81d1cacc7151, view=class=android.widget.ImageButton;res=None;text=;desc=Home;bounds=[[0, 63], [147, 210]](Act_tabs/ImageButton-))",
+          "event_id": 51,
+          "event_type": "click",
+          "view_images": [
+            "views/view_464bb5d2578e95f4002db55b1b829a8f.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "0254ed1457040708532a81d1cacc7151",
+      "to": "4cb51b63c5c86e202be6c4b1661b0389",
+      "id": "0254ed1457040708532a81d1cacc7151-->4cb51b63c5c86e202be6c4b1661b0389",
+      "title": "<table class=\"table\">\n<tr><th>54</th><td>TouchEvent(state=0254ed1457040708532a81d1cacc7151, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/learn_layout_learn_about_ptsd;text=;desc=Learn About PTSD;bounds=[[39, 291], [1041, 822]](Act_tabs/Button-))</td></tr>\n</table>",
+      "label": "54",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=0254ed1457040708532a81d1cacc7151, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/learn_layout_learn_about_ptsd;text=;desc=Learn About PTSD;bounds=[[39, 291], [1041, 822]](Act_tabs/Button-))",
+          "event_id": 54,
+          "event_type": "click",
+          "view_images": [
+            "views/view_2f45daf582740a19421f3e01944364b1.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "0254ed1457040708532a81d1cacc7151",
+      "to": "60cd19f1e2a44dbac609a15acd3afe51",
+      "id": "0254ed1457040708532a81d1cacc7151-->60cd19f1e2a44dbac609a15acd3afe51",
+      "title": "<table class=\"table\">\n<tr><th>55</th><td>TouchEvent(state=0254ed1457040708532a81d1cacc7151, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/learn_layout_professional_help;text=;desc=Getting Professional;bounds=[[39, 903], [1041, 1434]](Act_tabs/Button-))</td></tr>\n</table>",
+      "label": "55",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=0254ed1457040708532a81d1cacc7151, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/learn_layout_professional_help;text=;desc=Getting Professional;bounds=[[39, 903], [1041, 1434]](Act_tabs/Button-))",
+          "event_id": 55,
+          "event_type": "click",
+          "view_images": [
+            "views/view_e21730d052ef36dafd6d6964e1e229ab.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "0254ed1457040708532a81d1cacc7151",
+      "to": "71afba0da72c50fb958f2d970295281e",
+      "id": "0254ed1457040708532a81d1cacc7151-->71afba0da72c50fb958f2d970295281e",
+      "title": "<table class=\"table\">\n<tr><th>57</th><td>TouchEvent(state=0254ed1457040708532a81d1cacc7151, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/learn_layout_ptsd_and_family;text=;desc=PTSD And The Family;bounds=[[39, 1515], [1041, 2045]](Act_tabs/Button-))</td></tr>\n</table>",
+      "label": "57",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=0254ed1457040708532a81d1cacc7151, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/learn_layout_ptsd_and_family;text=;desc=PTSD And The Family;bounds=[[39, 1515], [1041, 2045]](Act_tabs/Button-))",
+          "event_id": 57,
+          "event_type": "click",
+          "view_images": [
+            "views/view_e8269fce159f57ef29ce73143196a603.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "0254ed1457040708532a81d1cacc7151",
+      "to": "df4ddd2668591f5a8638dc1bde009422",
+      "id": "0254ed1457040708532a81d1cacc7151-->df4ddd2668591f5a8638dc1bde009422",
+      "title": "<table class=\"table\">\n<tr><th>59</th><td>TouchEvent(state=0254ed1457040708532a81d1cacc7151, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/tabbar_tab_manage;text=;desc=Manage tab;bounds=[[0, 2127], [250, 2274]](Act_tabs/Button-))</td></tr>\n</table>",
+      "label": "59",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=0254ed1457040708532a81d1cacc7151, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/tabbar_tab_manage;text=;desc=Manage tab;bounds=[[0, 2127], [250, 2274]](Act_tabs/Button-))",
+          "event_id": 59,
+          "event_type": "click",
+          "view_images": [
+            "views/view_fe59994eb95ef1d3b4f1af8fae881fe6.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "0254ed1457040708532a81d1cacc7151",
+      "to": "05472f23601360c986aa986cb5e240f2",
+      "id": "0254ed1457040708532a81d1cacc7151-->05472f23601360c986aa986cb5e240f2",
+      "title": "<table class=\"table\">\n<tr><th>69</th><td>TouchEvent(state=0254ed1457040708532a81d1cacc7151, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/tabbar_tab_track;text=;desc=Track tab;bounds=[[276, 2127], [526, 2274]](Act_tabs/Button-))</td></tr>\n</table>",
+      "label": "69",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=0254ed1457040708532a81d1cacc7151, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/tabbar_tab_track;text=;desc=Track tab;bounds=[[276, 2127], [526, 2274]](Act_tabs/Button-))",
+          "event_id": 69,
+          "event_type": "click",
+          "view_images": [
+            "views/view_80418699772a7ffa8d77a608112339cd.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "4cb51b63c5c86e202be6c4b1661b0389",
+      "to": "0254ed1457040708532a81d1cacc7151",
+      "id": "4cb51b63c5c86e202be6c4b1661b0389-->0254ed1457040708532a81d1cacc7151",
+      "title": "<table class=\"table\">\n<tr><th>54</th><td>IntentEvent(intent='am start is.vertical.ptsdcoach/is.vertical.ptsdcoach.Activities.Act_splash')</td></tr>\n</table>",
+      "label": "54",
+      "events": [
+        {
+          "event_str": "IntentEvent(intent='am start is.vertical.ptsdcoach/is.vertical.ptsdcoach.Activities.Act_splash')",
+          "event_id": 54,
+          "event_type": "intent",
+          "view_images": []
+        }
+      ]
+    },
+    {
+      "from": "60cd19f1e2a44dbac609a15acd3afe51",
+      "to": "0254ed1457040708532a81d1cacc7151",
+      "id": "60cd19f1e2a44dbac609a15acd3afe51-->0254ed1457040708532a81d1cacc7151",
+      "title": "<table class=\"table\">\n<tr><th>56</th><td>TouchEvent(state=60cd19f1e2a44dbac609a15acd3afe51, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate Up;bounds=[[0, 63], [147, 210]](Act_tabs/ImageButton-))</td></tr>\n</table>",
+      "label": "56",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=60cd19f1e2a44dbac609a15acd3afe51, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate Up;bounds=[[0, 63], [147, 210]](Act_tabs/ImageButton-))",
+          "event_id": 56,
+          "event_type": "click",
+          "view_images": [
+            "views/view_18bf5f8780c32dd4d185ef4ac173b8d3.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "71afba0da72c50fb958f2d970295281e",
+      "to": "0254ed1457040708532a81d1cacc7151",
+      "id": "71afba0da72c50fb958f2d970295281e-->0254ed1457040708532a81d1cacc7151",
+      "title": "<table class=\"table\">\n<tr><th>58</th><td>TouchEvent(state=71afba0da72c50fb958f2d970295281e, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate Up;bounds=[[0, 63], [147, 210]](Act_tabs/ImageButton-))</td></tr>\n</table>",
+      "label": "58",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=71afba0da72c50fb958f2d970295281e, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate Up;bounds=[[0, 63], [147, 210]](Act_tabs/ImageButton-))",
+          "event_id": 58,
+          "event_type": "click",
+          "view_images": [
+            "views/view_18bf5f8780c32dd4d185ef4ac173b8d3.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "to": "df4ddd2668591f5a8638dc1bde009422",
+      "id": "c7ba099f1ddc383ecf80e209e6683ab5-->df4ddd2668591f5a8638dc1bde009422",
+      "title": "<table class=\"table\">\n<tr><th>62</th><td>TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))</td></tr>\n</table>",
+      "label": "62",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))",
+          "event_id": 62,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "to": "65ade631de57e891aa1e48e0fafd756d",
+      "id": "c7ba099f1ddc383ecf80e209e6683ab5-->65ade631de57e891aa1e48e0fafd756d",
+      "title": "<table class=\"table\">\n<tr><th>93</th><td>TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_learn_layout_horizontal;text=;desc=;bounds=[[39, 214], [1041, 380]](Act_manage_help/LinearLayout-))</td></tr>\n<tr><th>95</th><td>TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.TextView;res=is.vertical.ptsdcoach:id/item_learn_txt;text=DEEP BREATHING;desc=Deep Breathing butto;bounds=[[65, 240], [989, 354]](Act_manage_help/TextView-DEEP BREAT))</td></tr>\n</table>",
+      "label": "93, 95",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_learn_layout_horizontal;text=;desc=;bounds=[[39, 214], [1041, 380]](Act_manage_help/LinearLayout-))",
+          "event_id": 93,
+          "event_type": "click",
+          "view_images": [
+            "views/view_3c36d2904f9712652d9a522b0a8bce60.png"
+          ]
+        },
+        {
+          "event_str": "TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.TextView;res=is.vertical.ptsdcoach:id/item_learn_txt;text=DEEP BREATHING;desc=Deep Breathing butto;bounds=[[65, 240], [989, 354]](Act_manage_help/TextView-DEEP BREAT))",
+          "event_id": 95,
+          "event_type": "click",
+          "view_images": [
+            "views/view_f040780723f96c001568057a94fe6c8f.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "to": "9be72b646efb7c9e5926cf516e1b7840",
+      "id": "c7ba099f1ddc383ecf80e209e6683ab5-->9be72b646efb7c9e5926cf516e1b7840",
+      "title": "<table class=\"table\">\n<tr><th>97</th><td>TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.TextView;res=is.vertical.ptsdcoach:id/item_learn_txt;text=GROUNDING;desc=Grounding button;bounds=[[65, 446], [989, 560]](Act_manage_help/TextView-GROUNDING))</td></tr>\n</table>",
+      "label": "97",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.TextView;res=is.vertical.ptsdcoach:id/item_learn_txt;text=GROUNDING;desc=Grounding button;bounds=[[65, 446], [989, 560]](Act_manage_help/TextView-GROUNDING))",
+          "event_id": 97,
+          "event_type": "click",
+          "view_images": [
+            "views/view_c723c91c51a2195739162825b49c5c4f.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "to": "0a9fb41a323970827e93744528a9c78e",
+      "id": "c7ba099f1ddc383ecf80e209e6683ab5-->0a9fb41a323970827e93744528a9c78e",
+      "title": "<table class=\"table\">\n<tr><th>98</th><td>TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_learn_layout_horizontal;text=;desc=;bounds=[[39, 626], [1041, 792]](Act_manage_help/LinearLayout-))</td></tr>\n</table>",
+      "label": "98",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_learn_layout_horizontal;text=;desc=;bounds=[[39, 626], [1041, 792]](Act_manage_help/LinearLayout-))",
+          "event_id": 98,
+          "event_type": "click",
+          "view_images": [
+            "views/view_75ff7a3c09d212099fbdf2d7167db1fe.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "to": "22a07d5fc6d5de6e2d3c5e3185e356a4",
+      "id": "c7ba099f1ddc383ecf80e209e6683ab5-->22a07d5fc6d5de6e2d3c5e3185e356a4",
+      "title": "<table class=\"table\">\n<tr><th>99</th><td>TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.TextView;res=is.vertical.ptsdcoach:id/item_learn_txt;text=HELP FALLING ASLEEP;desc=Help Falling Asleep ;bounds=[[65, 652], [989, 766]](Act_manage_help/TextView-HELP FALLI))</td></tr>\n</table>",
+      "label": "99",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.TextView;res=is.vertical.ptsdcoach:id/item_learn_txt;text=HELP FALLING ASLEEP;desc=Help Falling Asleep ;bounds=[[65, 652], [989, 766]](Act_manage_help/TextView-HELP FALLI))",
+          "event_id": 99,
+          "event_type": "click",
+          "view_images": [
+            "views/view_29482abee70ed0a728320d5fb037f44e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "to": "32b32e23a334dc37b09b92e75ca061ae",
+      "id": "c7ba099f1ddc383ecf80e209e6683ab5-->32b32e23a334dc37b09b92e75ca061ae",
+      "title": "<table class=\"table\">\n<tr><th>101</th><td>TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_learn_layout_horizontal;text=;desc=;bounds=[[39, 832], [1041, 998]](Act_manage_help/LinearLayout-))</td></tr>\n<tr><th>103</th><td>TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.TextView;res=is.vertical.ptsdcoach:id/item_learn_txt;text=INSPIRING QUOTES;desc=Inspiring Quotes but;bounds=[[65, 858], [989, 972]](Act_manage_help/TextView-INSPIRING ))</td></tr>\n</table>",
+      "label": "101, 103",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_learn_layout_horizontal;text=;desc=;bounds=[[39, 832], [1041, 998]](Act_manage_help/LinearLayout-))",
+          "event_id": 101,
+          "event_type": "click",
+          "view_images": [
+            "views/view_0c2b0e96430799c150b44190d19e60af.png"
+          ]
+        },
+        {
+          "event_str": "TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.TextView;res=is.vertical.ptsdcoach:id/item_learn_txt;text=INSPIRING QUOTES;desc=Inspiring Quotes but;bounds=[[65, 858], [989, 972]](Act_manage_help/TextView-INSPIRING ))",
+          "event_id": 103,
+          "event_type": "click",
+          "view_images": [
+            "views/view_3c321c81197ff0c7c7a53be207006d89.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "to": "67c7a81d321af3fcc0f8a06db5545345",
+      "id": "c7ba099f1ddc383ecf80e209e6683ab5-->67c7a81d321af3fcc0f8a06db5545345",
+      "title": "<table class=\"table\">\n<tr><th>105</th><td>TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_learn_layout_horizontal;text=;desc=;bounds=[[39, 1038], [1041, 1204]](Act_manage_help/LinearLayout-))</td></tr>\n<tr><th>107</th><td>TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.TextView;res=is.vertical.ptsdcoach:id/item_learn_txt;text=LEISURE ACTIVITIES;desc=Leisure Activities b;bounds=[[65, 1064], [989, 1178]](Act_manage_help/TextView-LEISURE AC))</td></tr>\n</table>",
+      "label": "105, 107",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_learn_layout_horizontal;text=;desc=;bounds=[[39, 1038], [1041, 1204]](Act_manage_help/LinearLayout-))",
+          "event_id": 105,
+          "event_type": "click",
+          "view_images": [
+            "views/view_bff80779ccf1062d7634ad2ecc0f722e.png"
+          ]
+        },
+        {
+          "event_str": "TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.TextView;res=is.vertical.ptsdcoach:id/item_learn_txt;text=LEISURE ACTIVITIES;desc=Leisure Activities b;bounds=[[65, 1064], [989, 1178]](Act_manage_help/TextView-LEISURE AC))",
+          "event_id": 107,
+          "event_type": "click",
+          "view_images": [
+            "views/view_57c0e022525d91a43a2dad051bdb9f35.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "to": "29068c7ce840ce03c92fcc85623e610c",
+      "id": "c7ba099f1ddc383ecf80e209e6683ab5-->29068c7ce840ce03c92fcc85623e610c",
+      "title": "<table class=\"table\">\n<tr><th>109</th><td>TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_learn_layout_horizontal;text=;desc=;bounds=[[39, 1244], [1041, 1410]](Act_manage_help/LinearLayout-))</td></tr>\n<tr><th>111</th><td>TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.TextView;res=is.vertical.ptsdcoach:id/item_learn_txt;text=MUSCLE RELAXATION;desc=Muscle Relaxation bu;bounds=[[65, 1270], [989, 1384]](Act_manage_help/TextView-MUSCLE REL))</td></tr>\n</table>",
+      "label": "109, 111",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_learn_layout_horizontal;text=;desc=;bounds=[[39, 1244], [1041, 1410]](Act_manage_help/LinearLayout-))",
+          "event_id": 109,
+          "event_type": "click",
+          "view_images": [
+            "views/view_11ab91eb959257a3f675bfa3c7e84c92.png"
+          ]
+        },
+        {
+          "event_str": "TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.TextView;res=is.vertical.ptsdcoach:id/item_learn_txt;text=MUSCLE RELAXATION;desc=Muscle Relaxation bu;bounds=[[65, 1270], [989, 1384]](Act_manage_help/TextView-MUSCLE REL))",
+          "event_id": 111,
+          "event_type": "click",
+          "view_images": [
+            "views/view_0f79846737dc35d9b5db8f27ec805fe0.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "to": "062e77ba858b8c00f8afd611851bd299",
+      "id": "c7ba099f1ddc383ecf80e209e6683ab5-->062e77ba858b8c00f8afd611851bd299",
+      "title": "<table class=\"table\">\n<tr><th>113</th><td>TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_learn_layout_horizontal;text=;desc=;bounds=[[39, 1450], [1041, 1616]](Act_manage_help/LinearLayout-))</td></tr>\n<tr><th>115</th><td>TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.TextView;res=is.vertical.ptsdcoach:id/item_learn_txt;text=POSITIVE IMAGERY;desc=Positive Imagery but;bounds=[[65, 1476], [989, 1590]](Act_manage_help/TextView-POSITIVE I))</td></tr>\n</table>",
+      "label": "113, 115",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_learn_layout_horizontal;text=;desc=;bounds=[[39, 1450], [1041, 1616]](Act_manage_help/LinearLayout-))",
+          "event_id": 113,
+          "event_type": "click",
+          "view_images": [
+            "views/view_d501753984c44fd2beb8b18c894b6e77.png"
+          ]
+        },
+        {
+          "event_str": "TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.TextView;res=is.vertical.ptsdcoach:id/item_learn_txt;text=POSITIVE IMAGERY;desc=Positive Imagery but;bounds=[[65, 1476], [989, 1590]](Act_manage_help/TextView-POSITIVE I))",
+          "event_id": 115,
+          "event_type": "click",
+          "view_images": [
+            "views/view_26211d2675d1522020c85a85098334d0.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "to": "0dfd8dfdc7fec70f8ed381d15e781185",
+      "id": "c7ba099f1ddc383ecf80e209e6683ab5-->0dfd8dfdc7fec70f8ed381d15e781185",
+      "title": "<table class=\"table\">\n<tr><th>117</th><td>TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_learn_layout_horizontal;text=;desc=;bounds=[[39, 1656], [1041, 1822]](Act_manage_help/LinearLayout-))</td></tr>\n<tr><th>119</th><td>TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.TextView;res=is.vertical.ptsdcoach:id/item_learn_txt;text=RID;desc=RID button;bounds=[[65, 1682], [989, 1796]](Act_manage_help/TextView-RID))</td></tr>\n</table>",
+      "label": "117, 119",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_learn_layout_horizontal;text=;desc=;bounds=[[39, 1656], [1041, 1822]](Act_manage_help/LinearLayout-))",
+          "event_id": 117,
+          "event_type": "click",
+          "view_images": [
+            "views/view_072d2b21a52d4207c6e196d75fc30835.png"
+          ]
+        },
+        {
+          "event_str": "TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.TextView;res=is.vertical.ptsdcoach:id/item_learn_txt;text=RID;desc=RID button;bounds=[[65, 1682], [989, 1796]](Act_manage_help/TextView-RID))",
+          "event_id": 119,
+          "event_type": "click",
+          "view_images": [
+            "views/view_99f464a253c4599299de770648e7ae4f.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "to": "180d06e50974b66c41e1e565447bd21e",
+      "id": "c7ba099f1ddc383ecf80e209e6683ab5-->180d06e50974b66c41e1e565447bd21e",
+      "title": "<table class=\"table\">\n<tr><th>121</th><td>TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_learn_layout_horizontal;text=;desc=;bounds=[[39, 1862], [1041, 2028]](Act_manage_help/LinearLayout-))</td></tr>\n<tr><th>123</th><td>TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.TextView;res=is.vertical.ptsdcoach:id/item_learn_txt;text=TIME OUT;desc=Time Out button;bounds=[[65, 1888], [989, 2002]](Act_manage_help/TextView-TIME OUT))</td></tr>\n</table>",
+      "label": "121, 123",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_learn_layout_horizontal;text=;desc=;bounds=[[39, 1862], [1041, 2028]](Act_manage_help/LinearLayout-))",
+          "event_id": 121,
+          "event_type": "click",
+          "view_images": [
+            "views/view_c224cd819eab7130bd19130efa3d1c24.png"
+          ]
+        },
+        {
+          "event_str": "TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.TextView;res=is.vertical.ptsdcoach:id/item_learn_txt;text=TIME OUT;desc=Time Out button;bounds=[[65, 1888], [989, 2002]](Act_manage_help/TextView-TIME OUT))",
+          "event_id": 123,
+          "event_type": "click",
+          "view_images": [
+            "views/view_41951deda932cd1cefc20d29cdd63a58.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "to": "f7a3b08bc0dd2b93ce1f0342484111e9",
+      "id": "c7ba099f1ddc383ecf80e209e6683ab5-->f7a3b08bc0dd2b93ce1f0342484111e9",
+      "title": "<table class=\"table\">\n<tr><th>125</th><td>TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_learn_layout_horizontal;text=;desc=;bounds=[[39, 2068], [1041, 2234]](Act_manage_help/LinearLayout-))</td></tr>\n<tr><th>127</th><td>TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.TextView;res=is.vertical.ptsdcoach:id/item_learn_txt;text=THOUGHT SHIFTING;desc=Thought Shifting but;bounds=[[65, 2094], [989, 2208]](Act_manage_help/TextView-THOUGHT SH))</td></tr>\n</table>",
+      "label": "125, 127",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.LinearLayout;res=is.vertical.ptsdcoach:id/item_learn_layout_horizontal;text=;desc=;bounds=[[39, 2068], [1041, 2234]](Act_manage_help/LinearLayout-))",
+          "event_id": 125,
+          "event_type": "click",
+          "view_images": [
+            "views/view_f277778eca0bcbd8a54b76cecc5fde90.png"
+          ]
+        },
+        {
+          "event_str": "TouchEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, view=class=android.widget.TextView;res=is.vertical.ptsdcoach:id/item_learn_txt;text=THOUGHT SHIFTING;desc=Thought Shifting but;bounds=[[65, 2094], [989, 2208]](Act_manage_help/TextView-THOUGHT SH))",
+          "event_id": 127,
+          "event_type": "click",
+          "view_images": [
+            "views/view_ab3f506b794d37449cf4f69b7fbd76c9.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "to": "247f51f592e998984b3835800235bd3b",
+      "id": "c7ba099f1ddc383ecf80e209e6683ab5-->247f51f592e998984b3835800235bd3b",
+      "title": "<table class=\"table\">\n<tr><th>129</th><td>KeyEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, name=BACK)</td></tr>\n</table>",
+      "label": "129",
+      "events": [
+        {
+          "event_str": "KeyEvent(state=c7ba099f1ddc383ecf80e209e6683ab5, name=BACK)",
+          "event_id": 129,
+          "event_type": "key",
+          "view_images": []
+        }
+      ]
+    },
+    {
+      "from": "247f51f592e998984b3835800235bd3b",
+      "to": "d46abb54c0dc56e273070ecf145d73b0",
+      "id": "247f51f592e998984b3835800235bd3b-->d46abb54c0dc56e273070ecf145d73b0",
+      "title": "<table class=\"table\">\n<tr><th>65</th><td>TouchEvent(state=247f51f592e998984b3835800235bd3b, view=class=android.widget.ImageButton;res=None;text=;desc=Home;bounds=[[0, 63], [147, 210]](Act_tabs/ImageButton-))</td></tr>\n</table>",
+      "label": "65",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=247f51f592e998984b3835800235bd3b, view=class=android.widget.ImageButton;res=None;text=;desc=Home;bounds=[[0, 63], [147, 210]](Act_tabs/ImageButton-))",
+          "event_id": 65,
+          "event_type": "click",
+          "view_images": [
+            "views/view_464bb5d2578e95f4002db55b1b829a8f.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "247f51f592e998984b3835800235bd3b",
+      "to": "3f41d6694c0c2a21efb83123796e2794",
+      "id": "247f51f592e998984b3835800235bd3b-->3f41d6694c0c2a21efb83123796e2794",
+      "title": "<table class=\"table\">\n<tr><th>84</th><td>TouchEvent(state=247f51f592e998984b3835800235bd3b, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/tabs_img_help_manage;text=;desc=Manage Symptoms Help;bounds=[[949, 71], [1080, 202]](Act_tabs/Button-))</td></tr>\n</table>",
+      "label": "84",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=247f51f592e998984b3835800235bd3b, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/tabs_img_help_manage;text=;desc=Manage Symptoms Help;bounds=[[949, 71], [1080, 202]](Act_tabs/Button-))",
+          "event_id": 84,
+          "event_type": "click",
+          "view_images": [
+            "views/view_869b9b1776f75fbf1685a38c107b2e54.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "247f51f592e998984b3835800235bd3b",
+      "to": "ac0900680a9f96eaba5687f0d8882c1a",
+      "id": "247f51f592e998984b3835800235bd3b-->ac0900680a9f96eaba5687f0d8882c1a",
+      "title": "<table class=\"table\">\n<tr><th>130</th><td>TouchEvent(state=247f51f592e998984b3835800235bd3b, view=class=android.widget.LinearLayout;res=None;text=;desc=Symptoms sub tab;bounds=[[0, 210], [360, 336]](Act_tabs/LinearLayout-))</td></tr>\n</table>",
+      "label": "130",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=247f51f592e998984b3835800235bd3b, view=class=android.widget.LinearLayout;res=None;text=;desc=Symptoms sub tab;bounds=[[0, 210], [360, 336]](Act_tabs/LinearLayout-))",
+          "event_id": 130,
+          "event_type": "click",
+          "view_images": [
+            "views/view_63968e58634ac5d2fb1c0c49ecbaad49.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "17993dce06f89f5491e28b4ee8ba969e",
+      "to": "d46abb54c0dc56e273070ecf145d73b0",
+      "id": "17993dce06f89f5491e28b4ee8ba969e-->d46abb54c0dc56e273070ecf145d73b0",
+      "title": "<table class=\"table\">\n<tr><th>67</th><td>TouchEvent(state=17993dce06f89f5491e28b4ee8ba969e, view=class=android.widget.ImageButton;res=None;text=;desc=Home;bounds=[[0, 63], [147, 210]](Act_tabs/ImageButton-))</td></tr>\n</table>",
+      "label": "67",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=17993dce06f89f5491e28b4ee8ba969e, view=class=android.widget.ImageButton;res=None;text=;desc=Home;bounds=[[0, 63], [147, 210]](Act_tabs/ImageButton-))",
+          "event_id": 67,
+          "event_type": "click",
+          "view_images": [
+            "views/view_464bb5d2578e95f4002db55b1b829a8f.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "17993dce06f89f5491e28b4ee8ba969e",
+      "to": "b5e488eca60bdd258b353c2808e58f83",
+      "id": "17993dce06f89f5491e28b4ee8ba969e-->b5e488eca60bdd258b353c2808e58f83",
+      "title": "<table class=\"table\">\n<tr><th>71</th><td>TouchEvent(state=17993dce06f89f5491e28b4ee8ba969e, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/tabs_img_add_contact;text=;desc=;bounds=[[939, 66], [1080, 207]](Act_tabs/Button-))</td></tr>\n<tr><th>80</th><td>TouchEvent(state=17993dce06f89f5491e28b4ee8ba969e, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/support_btn_add_contact;text=ADD NEW CONTACT;desc=Save Music;bounds=[[78, 1722], [1002, 1880]](Act_tabs/Button-ADD NEW CO))</td></tr>\n</table>",
+      "label": "71, 80",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=17993dce06f89f5491e28b4ee8ba969e, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/tabs_img_add_contact;text=;desc=;bounds=[[939, 66], [1080, 207]](Act_tabs/Button-))",
+          "event_id": 71,
+          "event_type": "click",
+          "view_images": [
+            "views/view_cbcec2d0c366609d9d58b0f16348264e.png"
+          ]
+        },
+        {
+          "event_str": "TouchEvent(state=17993dce06f89f5491e28b4ee8ba969e, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/support_btn_add_contact;text=ADD NEW CONTACT;desc=Save Music;bounds=[[78, 1722], [1002, 1880]](Act_tabs/Button-ADD NEW CO))",
+          "event_id": 80,
+          "event_type": "click",
+          "view_images": [
+            "views/view_0d6739b6cfbad89d3437fdb667aed785.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "17993dce06f89f5491e28b4ee8ba969e",
+      "to": "8b42e12f3ad68b260453c3bb78ecf2ed",
+      "id": "17993dce06f89f5491e28b4ee8ba969e-->8b42e12f3ad68b260453c3bb78ecf2ed",
+      "title": "<table class=\"table\">\n<tr><th>73</th><td>TouchEvent(state=17993dce06f89f5491e28b4ee8ba969e, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/support_layout_crisis;text=;desc=Crisis Resources;bounds=[[39, 249], [1041, 599]](Act_tabs/Button-))</td></tr>\n</table>",
+      "label": "73",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=17993dce06f89f5491e28b4ee8ba969e, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/support_layout_crisis;text=;desc=Crisis Resources;bounds=[[39, 249], [1041, 599]](Act_tabs/Button-))",
+          "event_id": 73,
+          "event_type": "click",
+          "view_images": [
+            "views/view_00feb283184ba0bc7874dd2bb2b76732.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "17993dce06f89f5491e28b4ee8ba969e",
+      "to": "b70826577c9cfc5aac1f86a52b42a2c2",
+      "id": "17993dce06f89f5491e28b4ee8ba969e-->b70826577c9cfc5aac1f86a52b42a2c2",
+      "title": "<table class=\"table\">\n<tr><th>75</th><td>TouchEvent(state=17993dce06f89f5491e28b4ee8ba969e, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/support_layout_find_care;text=;desc=Find Professional Ca;bounds=[[39, 649], [1041, 999]](Act_tabs/Button-))</td></tr>\n</table>",
+      "label": "75",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=17993dce06f89f5491e28b4ee8ba969e, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/support_layout_find_care;text=;desc=Find Professional Ca;bounds=[[39, 649], [1041, 999]](Act_tabs/Button-))",
+          "event_id": 75,
+          "event_type": "click",
+          "view_images": [
+            "views/view_2eb6166cde3f2be490ee17f448300d30.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "17993dce06f89f5491e28b4ee8ba969e",
+      "to": "a29905f8eaa240f1141083e7b29af07a",
+      "id": "17993dce06f89f5491e28b4ee8ba969e-->a29905f8eaa240f1141083e7b29af07a",
+      "title": "<table class=\"table\">\n<tr><th>78</th><td>TouchEvent(state=17993dce06f89f5491e28b4ee8ba969e, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/support_layout_grow_support;text=;desc=Grow Your Support;bounds=[[39, 1049], [1041, 1449]](Act_tabs/Button-))</td></tr>\n</table>",
+      "label": "78",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=17993dce06f89f5491e28b4ee8ba969e, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/support_layout_grow_support;text=;desc=Grow Your Support;bounds=[[39, 1049], [1041, 1449]](Act_tabs/Button-))",
+          "event_id": 78,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9fd3ff0cb23c96e57f62ec4f19bc5ddb.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "17993dce06f89f5491e28b4ee8ba969e",
+      "to": "247f51f592e998984b3835800235bd3b",
+      "id": "17993dce06f89f5491e28b4ee8ba969e-->247f51f592e998984b3835800235bd3b",
+      "title": "<table class=\"table\">\n<tr><th>83</th><td>TouchEvent(state=17993dce06f89f5491e28b4ee8ba969e, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/tabbar_tab_manage;text=;desc=Manage tab;bounds=[[0, 2127], [250, 2274]](Act_tabs/Button-))</td></tr>\n</table>",
+      "label": "83",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=17993dce06f89f5491e28b4ee8ba969e, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/tabbar_tab_manage;text=;desc=Manage tab;bounds=[[0, 2127], [250, 2274]](Act_tabs/Button-))",
+          "event_id": 83,
+          "event_type": "click",
+          "view_images": [
+            "views/view_fe59994eb95ef1d3b4f1af8fae881fe6.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "b5e488eca60bdd258b353c2808e58f83",
+      "to": "17993dce06f89f5491e28b4ee8ba969e",
+      "id": "b5e488eca60bdd258b353c2808e58f83-->17993dce06f89f5491e28b4ee8ba969e",
+      "title": "<table class=\"table\">\n<tr><th>72</th><td>TouchEvent(state=b5e488eca60bdd258b353c2808e58f83, view=class=android.view.View;res=is.vertical.ptsdcoach:id/touch_outside;text=;desc=;bounds=[[0, 63], [1080, 2274]](Act_tabs/View-))</td></tr>\n</table>",
+      "label": "72",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=b5e488eca60bdd258b353c2808e58f83, view=class=android.view.View;res=is.vertical.ptsdcoach:id/touch_outside;text=;desc=;bounds=[[0, 63], [1080, 2274]](Act_tabs/View-))",
+          "event_id": 72,
+          "event_type": "click",
+          "view_images": [
+            "views/view_0acace92e851f1d8b918d45ae76b29a8.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "b5e488eca60bdd258b353c2808e58f83",
+      "to": "2a16795b7ebce5d5c34227ce2e62cf46",
+      "id": "b5e488eca60bdd258b353c2808e58f83-->2a16795b7ebce5d5c34227ce2e62cf46",
+      "title": "<table class=\"table\">\n<tr><th>81</th><td>TouchEvent(state=b5e488eca60bdd258b353c2808e58f83, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/bs_contacts_txt_pick;text=Pick from contact li;desc=Pick from contact li;bounds=[[0, 1822], [1080, 1959]](Act_tabs/Button-Pick from ))</td></tr>\n</table>",
+      "label": "81",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=b5e488eca60bdd258b353c2808e58f83, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/bs_contacts_txt_pick;text=Pick from contact li;desc=Pick from contact li;bounds=[[0, 1822], [1080, 1959]](Act_tabs/Button-Pick from ))",
+          "event_id": 81,
+          "event_type": "click",
+          "view_images": [
+            "views/view_3f98448092203ca899adf77eb2081352.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "8b42e12f3ad68b260453c3bb78ecf2ed",
+      "to": "17993dce06f89f5491e28b4ee8ba969e",
+      "id": "8b42e12f3ad68b260453c3bb78ecf2ed-->17993dce06f89f5491e28b4ee8ba969e",
+      "title": "<table class=\"table\">\n<tr><th>74</th><td>TouchEvent(state=8b42e12f3ad68b260453c3bb78ecf2ed, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_crisis_resources/ImageButton-))</td></tr>\n</table>",
+      "label": "74",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=8b42e12f3ad68b260453c3bb78ecf2ed, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_crisis_resources/ImageButton-))",
+          "event_id": 74,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "b70826577c9cfc5aac1f86a52b42a2c2",
+      "to": "3498ca23664e251285f7893f4b75d7ac",
+      "id": "b70826577c9cfc5aac1f86a52b42a2c2-->3498ca23664e251285f7893f4b75d7ac",
+      "title": "<table class=\"table\">\n<tr><th>76</th><td>TouchEvent(state=b70826577c9cfc5aac1f86a52b42a2c2, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/dialog_frag_find_help_btn_veteran;text=Veteran resources;desc=Veteran resources;bounds=[[179, 1094], [901, 1252]](Act_find_professional_care/Button-Veteran re))</td></tr>\n</table>",
+      "label": "76",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=b70826577c9cfc5aac1f86a52b42a2c2, view=class=android.widget.Button;res=is.vertical.ptsdcoach:id/dialog_frag_find_help_btn_veteran;text=Veteran resources;desc=Veteran resources;bounds=[[179, 1094], [901, 1252]](Act_find_professional_care/Button-Veteran re))",
+          "event_id": 76,
+          "event_type": "click",
+          "view_images": [
+            "views/view_dbdc90a67fff7cbe89485b012f24aca2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "3498ca23664e251285f7893f4b75d7ac",
+      "to": "17993dce06f89f5491e28b4ee8ba969e",
+      "id": "3498ca23664e251285f7893f4b75d7ac-->17993dce06f89f5491e28b4ee8ba969e",
+      "title": "<table class=\"table\">\n<tr><th>77</th><td>TouchEvent(state=3498ca23664e251285f7893f4b75d7ac, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_find_professional_care/ImageButton-))</td></tr>\n</table>",
+      "label": "77",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=3498ca23664e251285f7893f4b75d7ac, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_find_professional_care/ImageButton-))",
+          "event_id": 77,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "a29905f8eaa240f1141083e7b29af07a",
+      "to": "17993dce06f89f5491e28b4ee8ba969e",
+      "id": "a29905f8eaa240f1141083e7b29af07a-->17993dce06f89f5491e28b4ee8ba969e",
+      "title": "<table class=\"table\">\n<tr><th>79</th><td>TouchEvent(state=a29905f8eaa240f1141083e7b29af07a, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_grow_support/ImageButton-))</td></tr>\n</table>",
+      "label": "79",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=a29905f8eaa240f1141083e7b29af07a, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_grow_support/ImageButton-))",
+          "event_id": 79,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "2a16795b7ebce5d5c34227ce2e62cf46",
+      "to": "17993dce06f89f5491e28b4ee8ba969e",
+      "id": "2a16795b7ebce5d5c34227ce2e62cf46-->17993dce06f89f5491e28b4ee8ba969e",
+      "title": "<table class=\"table\">\n<tr><th>82</th><td>KeyEvent(state=2a16795b7ebce5d5c34227ce2e62cf46, name=BACK)</td></tr>\n</table>",
+      "label": "82",
+      "events": [
+        {
+          "event_str": "KeyEvent(state=2a16795b7ebce5d5c34227ce2e62cf46, name=BACK)",
+          "event_id": 82,
+          "event_type": "key",
+          "view_images": []
+        }
+      ]
+    },
+    {
+      "from": "a6126ca263d6b63ae8cbbd348ef6a86a",
+      "to": "3f41d6694c0c2a21efb83123796e2794",
+      "id": "a6126ca263d6b63ae8cbbd348ef6a86a-->3f41d6694c0c2a21efb83123796e2794",
+      "title": "<table class=\"table\">\n<tr><th>86</th><td>TouchEvent(state=a6126ca263d6b63ae8cbbd348ef6a86a, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))</td></tr>\n<tr><th>88</th><td>KeyEvent(state=a6126ca263d6b63ae8cbbd348ef6a86a, name=BACK)</td></tr>\n</table>",
+      "label": "86, 88",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=a6126ca263d6b63ae8cbbd348ef6a86a, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))",
+          "event_id": 86,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        },
+        {
+          "event_str": "KeyEvent(state=a6126ca263d6b63ae8cbbd348ef6a86a, name=BACK)",
+          "event_id": 88,
+          "event_type": "key",
+          "view_images": []
+        }
+      ]
+    },
+    {
+      "from": "3053cb9d4772043c987c5e479449caf2",
+      "to": "3f41d6694c0c2a21efb83123796e2794",
+      "id": "3053cb9d4772043c987c5e479449caf2-->3f41d6694c0c2a21efb83123796e2794",
+      "title": "<table class=\"table\">\n<tr><th>90</th><td>TouchEvent(state=3053cb9d4772043c987c5e479449caf2, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))</td></tr>\n<tr><th>92</th><td>KeyEvent(state=3053cb9d4772043c987c5e479449caf2, name=BACK)</td></tr>\n</table>",
+      "label": "90, 92",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=3053cb9d4772043c987c5e479449caf2, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))",
+          "event_id": 90,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        },
+        {
+          "event_str": "KeyEvent(state=3053cb9d4772043c987c5e479449caf2, name=BACK)",
+          "event_id": 92,
+          "event_type": "key",
+          "view_images": []
+        }
+      ]
+    },
+    {
+      "from": "65ade631de57e891aa1e48e0fafd756d",
+      "to": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "id": "65ade631de57e891aa1e48e0fafd756d-->c7ba099f1ddc383ecf80e209e6683ab5",
+      "title": "<table class=\"table\">\n<tr><th>94</th><td>TouchEvent(state=65ade631de57e891aa1e48e0fafd756d, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))</td></tr>\n<tr><th>96</th><td>KeyEvent(state=65ade631de57e891aa1e48e0fafd756d, name=BACK)</td></tr>\n</table>",
+      "label": "94, 96",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=65ade631de57e891aa1e48e0fafd756d, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))",
+          "event_id": 94,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        },
+        {
+          "event_str": "KeyEvent(state=65ade631de57e891aa1e48e0fafd756d, name=BACK)",
+          "event_id": 96,
+          "event_type": "key",
+          "view_images": []
+        }
+      ]
+    },
+    {
+      "from": "9be72b646efb7c9e5926cf516e1b7840",
+      "to": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "id": "9be72b646efb7c9e5926cf516e1b7840-->c7ba099f1ddc383ecf80e209e6683ab5",
+      "title": "<table class=\"table\">\n<tr><th>97</th><td>IntentEvent(intent='am start is.vertical.ptsdcoach/is.vertical.ptsdcoach.Activities.Act_splash')</td></tr>\n</table>",
+      "label": "97",
+      "events": [
+        {
+          "event_str": "IntentEvent(intent='am start is.vertical.ptsdcoach/is.vertical.ptsdcoach.Activities.Act_splash')",
+          "event_id": 97,
+          "event_type": "intent",
+          "view_images": []
+        }
+      ]
+    },
+    {
+      "from": "0a9fb41a323970827e93744528a9c78e",
+      "to": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "id": "0a9fb41a323970827e93744528a9c78e-->c7ba099f1ddc383ecf80e209e6683ab5",
+      "title": "<table class=\"table\">\n<tr><th>98</th><td>IntentEvent(intent='am start is.vertical.ptsdcoach/is.vertical.ptsdcoach.Activities.Act_splash')</td></tr>\n</table>",
+      "label": "98",
+      "events": [
+        {
+          "event_str": "IntentEvent(intent='am start is.vertical.ptsdcoach/is.vertical.ptsdcoach.Activities.Act_splash')",
+          "event_id": 98,
+          "event_type": "intent",
+          "view_images": []
+        }
+      ]
+    },
+    {
+      "from": "22a07d5fc6d5de6e2d3c5e3185e356a4",
+      "to": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "id": "22a07d5fc6d5de6e2d3c5e3185e356a4-->c7ba099f1ddc383ecf80e209e6683ab5",
+      "title": "<table class=\"table\">\n<tr><th>100</th><td>TouchEvent(state=22a07d5fc6d5de6e2d3c5e3185e356a4, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))</td></tr>\n</table>",
+      "label": "100",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=22a07d5fc6d5de6e2d3c5e3185e356a4, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))",
+          "event_id": 100,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "32b32e23a334dc37b09b92e75ca061ae",
+      "to": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "id": "32b32e23a334dc37b09b92e75ca061ae-->c7ba099f1ddc383ecf80e209e6683ab5",
+      "title": "<table class=\"table\">\n<tr><th>102</th><td>TouchEvent(state=32b32e23a334dc37b09b92e75ca061ae, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))</td></tr>\n<tr><th>104</th><td>KeyEvent(state=32b32e23a334dc37b09b92e75ca061ae, name=BACK)</td></tr>\n</table>",
+      "label": "102, 104",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=32b32e23a334dc37b09b92e75ca061ae, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))",
+          "event_id": 102,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        },
+        {
+          "event_str": "KeyEvent(state=32b32e23a334dc37b09b92e75ca061ae, name=BACK)",
+          "event_id": 104,
+          "event_type": "key",
+          "view_images": []
+        }
+      ]
+    },
+    {
+      "from": "67c7a81d321af3fcc0f8a06db5545345",
+      "to": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "id": "67c7a81d321af3fcc0f8a06db5545345-->c7ba099f1ddc383ecf80e209e6683ab5",
+      "title": "<table class=\"table\">\n<tr><th>106</th><td>TouchEvent(state=67c7a81d321af3fcc0f8a06db5545345, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))</td></tr>\n<tr><th>108</th><td>KeyEvent(state=67c7a81d321af3fcc0f8a06db5545345, name=BACK)</td></tr>\n</table>",
+      "label": "106, 108",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=67c7a81d321af3fcc0f8a06db5545345, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))",
+          "event_id": 106,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        },
+        {
+          "event_str": "KeyEvent(state=67c7a81d321af3fcc0f8a06db5545345, name=BACK)",
+          "event_id": 108,
+          "event_type": "key",
+          "view_images": []
+        }
+      ]
+    },
+    {
+      "from": "29068c7ce840ce03c92fcc85623e610c",
+      "to": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "id": "29068c7ce840ce03c92fcc85623e610c-->c7ba099f1ddc383ecf80e209e6683ab5",
+      "title": "<table class=\"table\">\n<tr><th>110</th><td>TouchEvent(state=29068c7ce840ce03c92fcc85623e610c, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))</td></tr>\n<tr><th>112</th><td>KeyEvent(state=29068c7ce840ce03c92fcc85623e610c, name=BACK)</td></tr>\n</table>",
+      "label": "110, 112",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=29068c7ce840ce03c92fcc85623e610c, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))",
+          "event_id": 110,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        },
+        {
+          "event_str": "KeyEvent(state=29068c7ce840ce03c92fcc85623e610c, name=BACK)",
+          "event_id": 112,
+          "event_type": "key",
+          "view_images": []
+        }
+      ]
+    },
+    {
+      "from": "062e77ba858b8c00f8afd611851bd299",
+      "to": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "id": "062e77ba858b8c00f8afd611851bd299-->c7ba099f1ddc383ecf80e209e6683ab5",
+      "title": "<table class=\"table\">\n<tr><th>114</th><td>TouchEvent(state=062e77ba858b8c00f8afd611851bd299, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))</td></tr>\n<tr><th>116</th><td>KeyEvent(state=062e77ba858b8c00f8afd611851bd299, name=BACK)</td></tr>\n</table>",
+      "label": "114, 116",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=062e77ba858b8c00f8afd611851bd299, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))",
+          "event_id": 114,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        },
+        {
+          "event_str": "KeyEvent(state=062e77ba858b8c00f8afd611851bd299, name=BACK)",
+          "event_id": 116,
+          "event_type": "key",
+          "view_images": []
+        }
+      ]
+    },
+    {
+      "from": "0dfd8dfdc7fec70f8ed381d15e781185",
+      "to": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "id": "0dfd8dfdc7fec70f8ed381d15e781185-->c7ba099f1ddc383ecf80e209e6683ab5",
+      "title": "<table class=\"table\">\n<tr><th>118</th><td>TouchEvent(state=0dfd8dfdc7fec70f8ed381d15e781185, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))</td></tr>\n<tr><th>120</th><td>KeyEvent(state=0dfd8dfdc7fec70f8ed381d15e781185, name=BACK)</td></tr>\n</table>",
+      "label": "118, 120",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=0dfd8dfdc7fec70f8ed381d15e781185, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))",
+          "event_id": 118,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        },
+        {
+          "event_str": "KeyEvent(state=0dfd8dfdc7fec70f8ed381d15e781185, name=BACK)",
+          "event_id": 120,
+          "event_type": "key",
+          "view_images": []
+        }
+      ]
+    },
+    {
+      "from": "180d06e50974b66c41e1e565447bd21e",
+      "to": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "id": "180d06e50974b66c41e1e565447bd21e-->c7ba099f1ddc383ecf80e209e6683ab5",
+      "title": "<table class=\"table\">\n<tr><th>122</th><td>TouchEvent(state=180d06e50974b66c41e1e565447bd21e, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))</td></tr>\n<tr><th>124</th><td>KeyEvent(state=180d06e50974b66c41e1e565447bd21e, name=BACK)</td></tr>\n</table>",
+      "label": "122, 124",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=180d06e50974b66c41e1e565447bd21e, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))",
+          "event_id": 122,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        },
+        {
+          "event_str": "KeyEvent(state=180d06e50974b66c41e1e565447bd21e, name=BACK)",
+          "event_id": 124,
+          "event_type": "key",
+          "view_images": []
+        }
+      ]
+    },
+    {
+      "from": "f7a3b08bc0dd2b93ce1f0342484111e9",
+      "to": "c7ba099f1ddc383ecf80e209e6683ab5",
+      "id": "f7a3b08bc0dd2b93ce1f0342484111e9-->c7ba099f1ddc383ecf80e209e6683ab5",
+      "title": "<table class=\"table\">\n<tr><th>126</th><td>TouchEvent(state=f7a3b08bc0dd2b93ce1f0342484111e9, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))</td></tr>\n<tr><th>128</th><td>KeyEvent(state=f7a3b08bc0dd2b93ce1f0342484111e9, name=BACK)</td></tr>\n</table>",
+      "label": "126, 128",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=f7a3b08bc0dd2b93ce1f0342484111e9, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage_help/ImageButton-))",
+          "event_id": 126,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        },
+        {
+          "event_str": "KeyEvent(state=f7a3b08bc0dd2b93ce1f0342484111e9, name=BACK)",
+          "event_id": 128,
+          "event_type": "key",
+          "view_images": []
+        }
+      ]
+    },
+    {
+      "from": "d666379ad10efbfd8ec423532add9bb1",
+      "to": "d96ef38976a590c855fe2c718aefb9f2",
+      "id": "d666379ad10efbfd8ec423532add9bb1-->d96ef38976a590c855fe2c718aefb9f2",
+      "title": "<table class=\"table\">\n<tr><th>133</th><td>TouchEvent(state=d666379ad10efbfd8ec423532add9bb1, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_show_text/ImageButton-))</td></tr>\n</table>",
+      "label": "133",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=d666379ad10efbfd8ec423532add9bb1, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_show_text/ImageButton-))",
+          "event_id": 133,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "077d6b35931f9104687bf4f1c38e921f",
+      "to": "ac0900680a9f96eaba5687f0d8882c1a",
+      "id": "077d6b35931f9104687bf4f1c38e921f-->ac0900680a9f96eaba5687f0d8882c1a",
+      "title": "<table class=\"table\">\n<tr><th>135</th><td>TouchEvent(state=077d6b35931f9104687bf4f1c38e921f, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage/ImageButton-))</td></tr>\n</table>",
+      "label": "135",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=077d6b35931f9104687bf4f1c38e921f, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage/ImageButton-))",
+          "event_id": 135,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "cb1b31117bfe5bd86f0276ba400b1d24",
+      "to": "ac0900680a9f96eaba5687f0d8882c1a",
+      "id": "cb1b31117bfe5bd86f0276ba400b1d24-->ac0900680a9f96eaba5687f0d8882c1a",
+      "title": "<table class=\"table\">\n<tr><th>138</th><td>TouchEvent(state=cb1b31117bfe5bd86f0276ba400b1d24, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage/ImageButton-))</td></tr>\n</table>",
+      "label": "138",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=cb1b31117bfe5bd86f0276ba400b1d24, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage/ImageButton-))",
+          "event_id": 138,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "08baa5e906b8e2fd4f256a9d67f89e2e",
+      "to": "ac0900680a9f96eaba5687f0d8882c1a",
+      "id": "08baa5e906b8e2fd4f256a9d67f89e2e-->ac0900680a9f96eaba5687f0d8882c1a",
+      "title": "<table class=\"table\">\n<tr><th>141</th><td>TouchEvent(state=08baa5e906b8e2fd4f256a9d67f89e2e, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage/ImageButton-))</td></tr>\n</table>",
+      "label": "141",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=08baa5e906b8e2fd4f256a9d67f89e2e, view=class=android.widget.ImageButton;res=None;text=;desc=Navigate up;bounds=[[0, 63], [147, 210]](Act_manage/ImageButton-))",
+          "event_id": 141,
+          "event_type": "click",
+          "view_images": [
+            "views/view_9877c2100dc84882b709b321f61c1e4e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "547462570358277a172e022be3b0f6cb",
+      "to": "d46abb54c0dc56e273070ecf145d73b0",
+      "id": "547462570358277a172e022be3b0f6cb-->d46abb54c0dc56e273070ecf145d73b0",
+      "title": "<table class=\"table\">\n<tr><th>145</th><td>TouchEvent(state=547462570358277a172e022be3b0f6cb, view=class=android.widget.ImageButton;res=None;text=;desc=Home;bounds=[[0, 63], [147, 210]](Act_tabs/ImageButton-))</td></tr>\n</table>",
+      "label": "145",
+      "events": [
+        {
+          "event_str": "TouchEvent(state=547462570358277a172e022be3b0f6cb, view=class=android.widget.ImageButton;res=None;text=;desc=Home;bounds=[[0, 63], [147, 210]](Act_tabs/ImageButton-))",
+          "event_id": 145,
+          "event_type": "click",
+          "view_images": [
+            "views/view_464bb5d2578e95f4002db55b1b829a8f.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "num_nodes": 55,
+  "num_edges": 117,
+  "num_effective_events": 146,
+  "num_reached_activities": 11,
+  "test_date": "2026-03-24 17:06:35",
+  "time_spent": 1800.76006,
+  "num_transitions": 167,
+  "device_serial": "emulator-5554",
+  "device_model_number": "sdk_gphone_x86",
+  "device_sdk_version": 30,
+  "app_sha256": "3c7e33e78be00e060bee657df478a95188db9442879da0fe97e023a4d433fecf",
+  "app_package": "is.vertical.ptsdcoach",
+  "app_main_activity": "is.vertical.ptsdcoach.Activities.Act_splash",
+  "app_num_total_activities": 91
+}

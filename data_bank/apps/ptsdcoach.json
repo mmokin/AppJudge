@@ -1,0 +1,4584 @@
+{
+  "app": "ptsdcoach",
+  "run_count_total": 4,
+  "runs_by_model_tuple": {
+    "gpt-5.4-nano|gpt-5.4-nano|gpt-5.4-mini|gpt-5.4-mini": {
+      "run_ids": [
+        "ptsdcoach",
+        "ptsdcoach_4"
+      ],
+      "model_tuple": {
+        "primary_vision": "gpt-5.4-nano",
+        "primary_text": "gpt-5.4-nano",
+        "scanner_judge": "gpt-5.4-mini",
+        "weights": "gpt-5.4-mini"
+      },
+      "consistency_within_tuple": {
+        "counts.llm_verified_issues_count": {
+          "n": 2,
+          "mean": 174.5,
+          "std": 7.778175,
+          "min": 169.0,
+          "max": 180.0,
+          "cv": 0.044574
+        },
+        "counts.programmatic_issues_count": {
+          "n": 2,
+          "mean": 174.5,
+          "std": 7.778175,
+          "min": 169.0,
+          "max": 180.0,
+          "cv": 0.044574
+        },
+        "counts.screens_analyzed": {
+          "n": 2,
+          "mean": 31.0,
+          "std": 0.0,
+          "min": 31.0,
+          "max": 31.0,
+          "cv": 0.0
+        },
+        "duration_seconds": {
+          "n": 2,
+          "mean": 549.284169,
+          "std": 82.945504,
+          "min": 490.632841,
+          "max": 607.935498,
+          "cv": 0.151007
+        },
+        "playstore.aj_overall_score": {
+          "n": 2,
+          "mean": 52.0,
+          "std": 2.12132,
+          "min": 50.5,
+          "max": 53.5,
+          "cv": 0.040795
+        },
+        "playstore.corroborated_categories": {
+          "n": 2,
+          "mean": 2.0,
+          "std": 0.0,
+          "min": 2.0,
+          "max": 2.0,
+          "cv": 0.0
+        },
+        "playstore.matched_findings_count": {
+          "n": 2,
+          "mean": 11.0,
+          "std": 0.0,
+          "min": 11.0,
+          "max": 11.0,
+          "cv": 0.0
+        },
+        "playstore.rating": {
+          "n": 2,
+          "mean": 4.573171,
+          "std": 0.0,
+          "min": 4.5731707,
+          "max": 4.5731707,
+          "cv": 0.0
+        },
+        "playstore.review_count": {
+          "n": 2,
+          "mean": 946.0,
+          "std": 0.0,
+          "min": 946.0,
+          "max": 946.0,
+          "cv": 0.0
+        },
+        "playstore.reviews_fetched": {
+          "n": 2,
+          "mean": 400.0,
+          "std": 0.0,
+          "min": 400.0,
+          "max": 400.0,
+          "cv": 0.0
+        },
+        "quality_scores.accessibility": {
+          "n": 2,
+          "mean": 30.0,
+          "std": 0.0,
+          "min": 30.0,
+          "max": 30.0,
+          "cv": 0.0
+        },
+        "quality_scores.content_quality": {
+          "n": 2,
+          "mean": 65.0,
+          "std": 7.071068,
+          "min": 60.0,
+          "max": 70.0,
+          "cv": 0.108786
+        },
+        "quality_scores.dimension_weights.accessibility": {
+          "n": 2,
+          "mean": 0.285,
+          "std": 0.021213,
+          "min": 0.27,
+          "max": 0.3,
+          "cv": 0.074432
+        },
+        "quality_scores.dimension_weights.content_quality": {
+          "n": 2,
+          "mean": 0.275,
+          "std": 0.007071,
+          "min": 0.27,
+          "max": 0.28,
+          "cv": 0.025713
+        },
+        "quality_scores.dimension_weights.navigation_clarity": {
+          "n": 2,
+          "mean": 0.175,
+          "std": 0.007071,
+          "min": 0.17,
+          "max": 0.18,
+          "cv": 0.040406
+        },
+        "quality_scores.dimension_weights.overall_ux": {
+          "n": 2,
+          "mean": 0.175,
+          "std": 0.035355,
+          "min": 0.15,
+          "max": 0.2,
+          "cv": 0.202031
+        },
+        "quality_scores.dimension_weights.visual_design": {
+          "n": 2,
+          "mean": 0.09,
+          "std": 0.014142,
+          "min": 0.08,
+          "max": 0.1,
+          "cv": 0.157135
+        },
+        "quality_scores.navigation_clarity": {
+          "n": 2,
+          "mean": 60.0,
+          "std": 0.0,
+          "min": 60.0,
+          "max": 60.0,
+          "cv": 0.0
+        },
+        "quality_scores.overall_score": {
+          "n": 2,
+          "mean": 52.0,
+          "std": 2.12132,
+          "min": 50.5,
+          "max": 53.5,
+          "cv": 0.040795
+        },
+        "quality_scores.overall_ux": {
+          "n": 2,
+          "mean": 50.0,
+          "std": 0.0,
+          "min": 50.0,
+          "max": 50.0,
+          "cv": 0.0
+        },
+        "quality_scores.visual_design": {
+          "n": 2,
+          "mean": 70.0,
+          "std": 0.0,
+          "min": 70.0,
+          "max": 70.0,
+          "cv": 0.0
+        },
+        "run_number": {
+          "n": 2,
+          "mean": 2.5,
+          "std": 2.12132,
+          "min": 1.0,
+          "max": 4.0,
+          "cv": 0.848528
+        },
+        "scanner.aj_issues_on_unshared": {
+          "n": 2,
+          "mean": 29.0,
+          "std": 0.0,
+          "min": 29.0,
+          "max": 29.0,
+          "cv": 0.0
+        },
+        "scanner.aj_only_findings": {
+          "n": 2,
+          "mean": 29.0,
+          "std": 0.0,
+          "min": 29.0,
+          "max": 29.0,
+          "cv": 0.0
+        },
+        "scanner.aj_only_screens": {
+          "n": 2,
+          "mean": 14.0,
+          "std": 0.0,
+          "min": 14.0,
+          "max": 14.0,
+          "cv": 0.0
+        },
+        "scanner.f1": {
+          "n": 2,
+          "mean": 0.61695,
+          "std": 0.004313,
+          "min": 0.6139,
+          "max": 0.62,
+          "cv": 0.006991
+        },
+        "scanner.f1_shared": {
+          "n": 2,
+          "mean": 0.61695,
+          "std": 0.004313,
+          "min": 0.6139,
+          "max": 0.62,
+          "cv": 0.006991
+        },
+        "scanner.false_negatives": {
+          "n": 2,
+          "mean": 6.0,
+          "std": 0.0,
+          "min": 6.0,
+          "max": 6.0,
+          "cv": 0.0
+        },
+        "scanner.false_positives": {
+          "n": 2,
+          "mean": 32.5,
+          "std": 0.707107,
+          "min": 32.0,
+          "max": 33.0,
+          "cv": 0.021757
+        },
+        "scanner.per_check_counts.DuplicateClickableBoundsCheck.aj": {
+          "n": 2,
+          "mean": 4.0,
+          "std": 0.0,
+          "min": 4.0,
+          "max": 4.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.DuplicateClickableBoundsCheck.matched": {
+          "n": 2,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": null
+        },
+        "scanner.per_check_counts.DuplicateClickableBoundsCheck.scanner": {
+          "n": 2,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": null
+        },
+        "scanner.per_check_counts.ImageContrastCheck.aj": {
+          "n": 2,
+          "mean": 34.0,
+          "std": 0.0,
+          "min": 34.0,
+          "max": 34.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.ImageContrastCheck.matched": {
+          "n": 2,
+          "mean": 17.0,
+          "std": 0.0,
+          "min": 17.0,
+          "max": 17.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.ImageContrastCheck.scanner": {
+          "n": 2,
+          "mean": 24.0,
+          "std": 0.0,
+          "min": 24.0,
+          "max": 24.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.ItemTypeLabelCheck.aj": {
+          "n": 2,
+          "mean": 70.5,
+          "std": 10.606602,
+          "min": 63.0,
+          "max": 78.0,
+          "cv": 0.150448
+        },
+        "scanner.per_check_counts.ItemTypeLabelCheck.matched": {
+          "n": 2,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": null
+        },
+        "scanner.per_check_counts.ItemTypeLabelCheck.scanner": {
+          "n": 2,
+          "mean": 41.0,
+          "std": 0.0,
+          "min": 41.0,
+          "max": 41.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.LinkPurposeUnclearCheck.aj": {
+          "n": 2,
+          "mean": 9.0,
+          "std": 0.0,
+          "min": 9.0,
+          "max": 9.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.LinkPurposeUnclearCheck.matched": {
+          "n": 2,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": null
+        },
+        "scanner.per_check_counts.LinkPurposeUnclearCheck.scanner": {
+          "n": 2,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": null
+        },
+        "scanner.per_check_counts.RedundantDescriptionCheck.aj": {
+          "n": 2,
+          "mean": 28.0,
+          "std": 0.0,
+          "min": 28.0,
+          "max": 28.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.RedundantDescriptionCheck.matched": {
+          "n": 2,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": null
+        },
+        "scanner.per_check_counts.RedundantDescriptionCheck.scanner": {
+          "n": 2,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": null
+        },
+        "scanner.per_check_counts.SpeakableTextPresentCheck.aj": {
+          "n": 2,
+          "mean": 3.0,
+          "std": 0.0,
+          "min": 3.0,
+          "max": 3.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.SpeakableTextPresentCheck.matched": {
+          "n": 2,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": null
+        },
+        "scanner.per_check_counts.SpeakableTextPresentCheck.scanner": {
+          "n": 2,
+          "mean": 3.0,
+          "std": 0.0,
+          "min": 3.0,
+          "max": 3.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.TextContrastCheck.aj": {
+          "n": 2,
+          "mean": 11.0,
+          "std": 0.0,
+          "min": 11.0,
+          "max": 11.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.TextContrastCheck.matched": {
+          "n": 2,
+          "mean": 10.0,
+          "std": 0.0,
+          "min": 10.0,
+          "max": 10.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.TextContrastCheck.scanner": {
+          "n": 2,
+          "mean": 13.0,
+          "std": 0.0,
+          "min": 13.0,
+          "max": 13.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.TextTruncationCheck.aj": {
+          "n": 2,
+          "mean": 3.0,
+          "std": 0.0,
+          "min": 3.0,
+          "max": 3.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.TextTruncationCheck.matched": {
+          "n": 2,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": null
+        },
+        "scanner.per_check_counts.TextTruncationCheck.scanner": {
+          "n": 2,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": null
+        },
+        "scanner.per_check_counts.TouchTargetSizeCheck.aj": {
+          "n": 2,
+          "mean": 10.0,
+          "std": 0.0,
+          "min": 10.0,
+          "max": 10.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.TouchTargetSizeCheck.matched": {
+          "n": 2,
+          "mean": 4.0,
+          "std": 0.0,
+          "min": 4.0,
+          "max": 4.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.TouchTargetSizeCheck.scanner": {
+          "n": 2,
+          "mean": 6.0,
+          "std": 0.0,
+          "min": 6.0,
+          "max": 6.0,
+          "cv": 0.0
+        },
+        "scanner.precision": {
+          "n": 2,
+          "mean": 0.48825,
+          "std": 0.005445,
+          "min": 0.4844,
+          "max": 0.4921,
+          "cv": 0.011152
+        },
+        "scanner.precision_shared": {
+          "n": 2,
+          "mean": 0.48825,
+          "std": 0.005445,
+          "min": 0.4844,
+          "max": 0.4921,
+          "cv": 0.011152
+        },
+        "scanner.recall": {
+          "n": 2,
+          "mean": 0.8378,
+          "std": 0.0,
+          "min": 0.8378,
+          "max": 0.8378,
+          "cv": 0.0
+        },
+        "scanner.recall_shared": {
+          "n": 2,
+          "mean": 0.8378,
+          "std": 0.0,
+          "min": 0.8378,
+          "max": 0.8378,
+          "cv": 0.0
+        },
+        "scanner.scanner_issues_on_unshared": {
+          "n": 2,
+          "mean": 9.0,
+          "std": 0.0,
+          "min": 9.0,
+          "max": 9.0,
+          "cv": 0.0
+        },
+        "scanner.scanner_only_findings": {
+          "n": 2,
+          "mean": 9.0,
+          "std": 0.0,
+          "min": 9.0,
+          "max": 9.0,
+          "cv": 0.0
+        },
+        "scanner.scanner_only_screens": {
+          "n": 2,
+          "mean": 8.0,
+          "std": 0.0,
+          "min": 8.0,
+          "max": 8.0,
+          "cv": 0.0
+        },
+        "scanner.shared_screens": {
+          "n": 2,
+          "mean": 12.0,
+          "std": 0.0,
+          "min": 12.0,
+          "max": 12.0,
+          "cv": 0.0
+        },
+        "scanner.total_aj_issues": {
+          "n": 2,
+          "mean": 174.5,
+          "std": 7.778175,
+          "min": 169.0,
+          "max": 180.0,
+          "cv": 0.044574
+        },
+        "scanner.total_scanner_issues": {
+          "n": 2,
+          "mean": 87.0,
+          "std": 0.0,
+          "min": 87.0,
+          "max": 87.0,
+          "cv": 0.0
+        },
+        "scanner.true_positives": {
+          "n": 2,
+          "mean": 31.0,
+          "std": 0.0,
+          "min": 31.0,
+          "max": 31.0,
+          "cv": 0.0
+        },
+        "schema_version": {
+          "n": 2,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "cv": 0.0
+        },
+        "timing_breakdown.color_analysis": {
+          "n": 2,
+          "mean": 9.97845,
+          "std": 1.010385,
+          "min": 9.264,
+          "max": 10.6929,
+          "cv": 0.101257
+        },
+        "timing_breakdown.exploration_parsing": {
+          "n": 2,
+          "mean": 0.0433,
+          "std": 0.007778,
+          "min": 0.0378,
+          "max": 0.0488,
+          "cv": 0.179635
+        },
+        "timing_breakdown.playstore_fetch": {
+          "n": 2,
+          "mean": 0.40455,
+          "std": 0.534502,
+          "min": 0.0266,
+          "max": 0.7825,
+          "cv": 1.321226
+        },
+        "timing_breakdown.playstore_llm_match": {
+          "n": 2,
+          "mean": 61.43425,
+          "std": 21.942867,
+          "min": 45.9183,
+          "max": 76.9502,
+          "cv": 0.357176
+        },
+        "timing_breakdown.quality_metrics_llm": {
+          "n": 2,
+          "mean": 257.54135,
+          "std": 30.894839,
+          "min": 235.6954,
+          "max": 279.3873,
+          "cv": 0.119961
+        },
+        "timing_breakdown.report_generation": {
+          "n": 2,
+          "mean": 0.22135,
+          "std": 0.114339,
+          "min": 0.1405,
+          "max": 0.3022,
+          "cv": 0.516554
+        },
+        "timing_breakdown.scanner_comparison": {
+          "n": 2,
+          "mean": 143.46655,
+          "std": 11.643998,
+          "min": 135.233,
+          "max": 151.7001,
+          "cv": 0.081162
+        },
+        "timing_breakdown.screen_classification": {
+          "n": 2,
+          "mean": 56.63645,
+          "std": 17.068214,
+          "min": 44.5674,
+          "max": 68.7055,
+          "cv": 0.301364
+        },
+        "usage_primary.calls_text": {
+          "n": 2,
+          "mean": 52.0,
+          "std": 0.0,
+          "min": 52.0,
+          "max": 52.0,
+          "cv": 0.0
+        },
+        "usage_primary.calls_vision": {
+          "n": 2,
+          "mean": 59.0,
+          "std": 0.0,
+          "min": 59.0,
+          "max": 59.0,
+          "cv": 0.0
+        },
+        "usage_primary.completion_tokens": {
+          "n": 2,
+          "mean": 24848.0,
+          "std": 585.484415,
+          "min": 24434.0,
+          "max": 25262.0,
+          "cv": 0.023563
+        },
+        "usage_primary.cost_usd": {
+          "n": 2,
+          "mean": 0.149836,
+          "std": 0.00067,
+          "min": 0.149362,
+          "max": 0.15031,
+          "cv": 0.004474
+        },
+        "usage_primary.errors": {
+          "n": 2,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": null
+        },
+        "usage_primary.latency_seconds_total": {
+          "n": 2,
+          "mean": 326.03625,
+          "std": 71.709325,
+          "min": 275.3301,
+          "max": 376.7424,
+          "cv": 0.219943
+        },
+        "usage_primary.prompt_tokens": {
+          "n": 2,
+          "mean": 609901.5,
+          "std": 68.589358,
+          "min": 609853.0,
+          "max": 609950.0,
+          "cv": 0.000112
+        },
+        "usage_primary.total_tokens": {
+          "n": 2,
+          "mean": 634749.5,
+          "std": 516.895057,
+          "min": 634384.0,
+          "max": 635115.0,
+          "cv": 0.000814
+        },
+        "usage_scanner.calls_text": {
+          "n": 2,
+          "mean": 8.0,
+          "std": 0.0,
+          "min": 8.0,
+          "max": 8.0,
+          "cv": 0.0
+        },
+        "usage_scanner.calls_vision": {
+          "n": 2,
+          "mean": 13.0,
+          "std": 0.0,
+          "min": 13.0,
+          "max": 13.0,
+          "cv": 0.0
+        },
+        "usage_scanner.completion_tokens": {
+          "n": 2,
+          "mean": 17192.0,
+          "std": 813.172798,
+          "min": 16617.0,
+          "max": 17767.0,
+          "cv": 0.047299
+        },
+        "usage_scanner.cost_usd": {
+          "n": 2,
+          "mean": 0.186747,
+          "std": 0.00491,
+          "min": 0.183275,
+          "max": 0.190219,
+          "cv": 0.026293
+        },
+        "usage_scanner.errors": {
+          "n": 2,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": null
+        },
+        "usage_scanner.latency_seconds_total": {
+          "n": 2,
+          "mean": 133.84415,
+          "std": 11.383359,
+          "min": 125.7949,
+          "max": 141.8934,
+          "cv": 0.085049
+        },
+        "usage_scanner.prompt_tokens": {
+          "n": 2,
+          "mean": 145843.5,
+          "std": 1666.650683,
+          "min": 144665.0,
+          "max": 147022.0,
+          "cv": 0.011428
+        },
+        "usage_scanner.total_tokens": {
+          "n": 2,
+          "mean": 163035.5,
+          "std": 2479.823482,
+          "min": 161282.0,
+          "max": 164789.0,
+          "cv": 0.01521
+        }
+      }
+    },
+    "gemini-2.5-flash-lite|gemini-2.5-flash-lite|gpt-5.4-mini|gpt-5.4-mini": {
+      "run_ids": [
+        "ptsdcoach_2",
+        "ptsdcoach_3"
+      ],
+      "model_tuple": {
+        "primary_vision": "gemini-2.5-flash-lite",
+        "primary_text": "gemini-2.5-flash-lite",
+        "scanner_judge": "gpt-5.4-mini",
+        "weights": "gpt-5.4-mini"
+      },
+      "consistency_within_tuple": {
+        "counts.llm_verified_issues_count": {
+          "n": 2,
+          "mean": 326.5,
+          "std": 57.275649,
+          "min": 286.0,
+          "max": 367.0,
+          "cv": 0.175423
+        },
+        "counts.programmatic_issues_count": {
+          "n": 2,
+          "mean": 326.5,
+          "std": 57.275649,
+          "min": 286.0,
+          "max": 367.0,
+          "cv": 0.175423
+        },
+        "counts.screens_analyzed": {
+          "n": 2,
+          "mean": 31.0,
+          "std": 0.0,
+          "min": 31.0,
+          "max": 31.0,
+          "cv": 0.0
+        },
+        "duration_seconds": {
+          "n": 2,
+          "mean": 478.989535,
+          "std": 43.76131,
+          "min": 448.045616,
+          "max": 509.933454,
+          "cv": 0.091362
+        },
+        "playstore.aj_overall_score": {
+          "n": 2,
+          "mean": 61.75,
+          "std": 3.040559,
+          "min": 59.6,
+          "max": 63.9,
+          "cv": 0.04924
+        },
+        "playstore.corroborated_categories": {
+          "n": 2,
+          "mean": 2.0,
+          "std": 0.0,
+          "min": 2.0,
+          "max": 2.0,
+          "cv": 0.0
+        },
+        "playstore.matched_findings_count": {
+          "n": 2,
+          "mean": 11.0,
+          "std": 0.0,
+          "min": 11.0,
+          "max": 11.0,
+          "cv": 0.0
+        },
+        "playstore.rating": {
+          "n": 2,
+          "mean": 4.573171,
+          "std": 0.0,
+          "min": 4.5731707,
+          "max": 4.5731707,
+          "cv": 0.0
+        },
+        "playstore.review_count": {
+          "n": 2,
+          "mean": 946.0,
+          "std": 0.0,
+          "min": 946.0,
+          "max": 946.0,
+          "cv": 0.0
+        },
+        "playstore.reviews_fetched": {
+          "n": 2,
+          "mean": 400.0,
+          "std": 0.0,
+          "min": 400.0,
+          "max": 400.0,
+          "cv": 0.0
+        },
+        "quality_scores.accessibility": {
+          "n": 2,
+          "mean": 45.0,
+          "std": 7.071068,
+          "min": 40.0,
+          "max": 50.0,
+          "cv": 0.157135
+        },
+        "quality_scores.content_quality": {
+          "n": 2,
+          "mean": 75.0,
+          "std": 7.071068,
+          "min": 70.0,
+          "max": 80.0,
+          "cv": 0.094281
+        },
+        "quality_scores.dimension_weights.accessibility": {
+          "n": 2,
+          "mean": 0.275,
+          "std": 0.007071,
+          "min": 0.27,
+          "max": 0.28,
+          "cv": 0.025713
+        },
+        "quality_scores.dimension_weights.content_quality": {
+          "n": 2,
+          "mean": 0.275,
+          "std": 0.007071,
+          "min": 0.27,
+          "max": 0.28,
+          "cv": 0.025713
+        },
+        "quality_scores.dimension_weights.navigation_clarity": {
+          "n": 2,
+          "mean": 0.17,
+          "std": 0.0,
+          "min": 0.17,
+          "max": 0.17,
+          "cv": 0.0
+        },
+        "quality_scores.dimension_weights.overall_ux": {
+          "n": 2,
+          "mean": 0.2,
+          "std": 0.0,
+          "min": 0.2,
+          "max": 0.2,
+          "cv": 0.0
+        },
+        "quality_scores.dimension_weights.visual_design": {
+          "n": 2,
+          "mean": 0.08,
+          "std": 0.0,
+          "min": 0.08,
+          "max": 0.08,
+          "cv": 0.0
+        },
+        "quality_scores.navigation_clarity": {
+          "n": 2,
+          "mean": 75.0,
+          "std": 7.071068,
+          "min": 70.0,
+          "max": 80.0,
+          "cv": 0.094281
+        },
+        "quality_scores.overall_score": {
+          "n": 2,
+          "mean": 61.75,
+          "std": 3.040559,
+          "min": 59.6,
+          "max": 63.9,
+          "cv": 0.04924
+        },
+        "quality_scores.overall_ux": {
+          "n": 2,
+          "mean": 50.0,
+          "std": 0.0,
+          "min": 50.0,
+          "max": 50.0,
+          "cv": 0.0
+        },
+        "quality_scores.visual_design": {
+          "n": 2,
+          "mean": 75.0,
+          "std": 7.071068,
+          "min": 70.0,
+          "max": 80.0,
+          "cv": 0.094281
+        },
+        "run_number": {
+          "n": 2,
+          "mean": 2.5,
+          "std": 0.707107,
+          "min": 2.0,
+          "max": 3.0,
+          "cv": 0.282843
+        },
+        "scanner.aj_issues_on_unshared": {
+          "n": 2,
+          "mean": 28.5,
+          "std": 0.707107,
+          "min": 28.0,
+          "max": 29.0,
+          "cv": 0.024811
+        },
+        "scanner.aj_only_findings": {
+          "n": 2,
+          "mean": 28.5,
+          "std": 0.707107,
+          "min": 28.0,
+          "max": 29.0,
+          "cv": 0.024811
+        },
+        "scanner.aj_only_screens": {
+          "n": 2,
+          "mean": 16.0,
+          "std": 1.414214,
+          "min": 15.0,
+          "max": 17.0,
+          "cv": 0.088388
+        },
+        "scanner.f1": {
+          "n": 2,
+          "mean": 0.66,
+          "std": 0.0,
+          "min": 0.66,
+          "max": 0.66,
+          "cv": 0.0
+        },
+        "scanner.f1_shared": {
+          "n": 2,
+          "mean": 0.66,
+          "std": 0.0,
+          "min": 0.66,
+          "max": 0.66,
+          "cv": 0.0
+        },
+        "scanner.false_negatives": {
+          "n": 2,
+          "mean": 4.0,
+          "std": 0.0,
+          "min": 4.0,
+          "max": 4.0,
+          "cv": 0.0
+        },
+        "scanner.false_positives": {
+          "n": 2,
+          "mean": 30.0,
+          "std": 0.0,
+          "min": 30.0,
+          "max": 30.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.DuplicateClickableBoundsCheck.aj": {
+          "n": 2,
+          "mean": 4.0,
+          "std": 0.0,
+          "min": 4.0,
+          "max": 4.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.DuplicateClickableBoundsCheck.matched": {
+          "n": 2,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": null
+        },
+        "scanner.per_check_counts.DuplicateClickableBoundsCheck.scanner": {
+          "n": 2,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": null
+        },
+        "scanner.per_check_counts.ImageContrastCheck.aj": {
+          "n": 2,
+          "mean": 34.0,
+          "std": 0.0,
+          "min": 34.0,
+          "max": 34.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.ImageContrastCheck.matched": {
+          "n": 2,
+          "mean": 17.0,
+          "std": 0.0,
+          "min": 17.0,
+          "max": 17.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.ImageContrastCheck.scanner": {
+          "n": 2,
+          "mean": 24.0,
+          "std": 0.0,
+          "min": 24.0,
+          "max": 24.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.ItemTypeLabelCheck.aj": {
+          "n": 2,
+          "mean": 231.5,
+          "std": 54.447222,
+          "min": 193.0,
+          "max": 270.0,
+          "cv": 0.235193
+        },
+        "scanner.per_check_counts.ItemTypeLabelCheck.matched": {
+          "n": 2,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": null
+        },
+        "scanner.per_check_counts.ItemTypeLabelCheck.scanner": {
+          "n": 2,
+          "mean": 41.0,
+          "std": 0.0,
+          "min": 41.0,
+          "max": 41.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.LinkPurposeUnclearCheck.aj": {
+          "n": 2,
+          "mean": 3.0,
+          "std": 0.0,
+          "min": 3.0,
+          "max": 3.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.LinkPurposeUnclearCheck.matched": {
+          "n": 2,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": null
+        },
+        "scanner.per_check_counts.LinkPurposeUnclearCheck.scanner": {
+          "n": 2,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": null
+        },
+        "scanner.per_check_counts.RedundantDescriptionCheck.aj": {
+          "n": 2,
+          "mean": 28.0,
+          "std": 0.0,
+          "min": 28.0,
+          "max": 28.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.RedundantDescriptionCheck.matched": {
+          "n": 2,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": null
+        },
+        "scanner.per_check_counts.RedundantDescriptionCheck.scanner": {
+          "n": 2,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": null
+        },
+        "scanner.per_check_counts.SpeakableTextPresentCheck.aj": {
+          "n": 2,
+          "mean": 3.0,
+          "std": 0.0,
+          "min": 3.0,
+          "max": 3.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.SpeakableTextPresentCheck.matched": {
+          "n": 2,
+          "mean": 2.0,
+          "std": 0.0,
+          "min": 2.0,
+          "max": 2.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.SpeakableTextPresentCheck.scanner": {
+          "n": 2,
+          "mean": 3.0,
+          "std": 0.0,
+          "min": 3.0,
+          "max": 3.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.TextContrastCheck.aj": {
+          "n": 2,
+          "mean": 11.0,
+          "std": 0.0,
+          "min": 11.0,
+          "max": 11.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.TextContrastCheck.matched": {
+          "n": 2,
+          "mean": 10.0,
+          "std": 0.0,
+          "min": 10.0,
+          "max": 10.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.TextContrastCheck.scanner": {
+          "n": 2,
+          "mean": 13.0,
+          "std": 0.0,
+          "min": 13.0,
+          "max": 13.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.TouchTargetSizeCheck.aj": {
+          "n": 2,
+          "mean": 10.0,
+          "std": 0.0,
+          "min": 10.0,
+          "max": 10.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.TouchTargetSizeCheck.matched": {
+          "n": 2,
+          "mean": 4.0,
+          "std": 0.0,
+          "min": 4.0,
+          "max": 4.0,
+          "cv": 0.0
+        },
+        "scanner.per_check_counts.TouchTargetSizeCheck.scanner": {
+          "n": 2,
+          "mean": 6.0,
+          "std": 0.0,
+          "min": 6.0,
+          "max": 6.0,
+          "cv": 0.0
+        },
+        "scanner.precision": {
+          "n": 2,
+          "mean": 0.5238,
+          "std": 0.0,
+          "min": 0.5238,
+          "max": 0.5238,
+          "cv": 0.0
+        },
+        "scanner.precision_shared": {
+          "n": 2,
+          "mean": 0.5238,
+          "std": 0.0,
+          "min": 0.5238,
+          "max": 0.5238,
+          "cv": 0.0
+        },
+        "scanner.recall": {
+          "n": 2,
+          "mean": 0.8919,
+          "std": 0.0,
+          "min": 0.8919,
+          "max": 0.8919,
+          "cv": 0.0
+        },
+        "scanner.recall_shared": {
+          "n": 2,
+          "mean": 0.8919,
+          "std": 0.0,
+          "min": 0.8919,
+          "max": 0.8919,
+          "cv": 0.0
+        },
+        "scanner.scanner_issues_on_unshared": {
+          "n": 2,
+          "mean": 9.0,
+          "std": 0.0,
+          "min": 9.0,
+          "max": 9.0,
+          "cv": 0.0
+        },
+        "scanner.scanner_only_findings": {
+          "n": 2,
+          "mean": 9.0,
+          "std": 0.0,
+          "min": 9.0,
+          "max": 9.0,
+          "cv": 0.0
+        },
+        "scanner.scanner_only_screens": {
+          "n": 2,
+          "mean": 8.0,
+          "std": 0.0,
+          "min": 8.0,
+          "max": 8.0,
+          "cv": 0.0
+        },
+        "scanner.shared_screens": {
+          "n": 2,
+          "mean": 12.0,
+          "std": 0.0,
+          "min": 12.0,
+          "max": 12.0,
+          "cv": 0.0
+        },
+        "scanner.total_aj_issues": {
+          "n": 2,
+          "mean": 326.5,
+          "std": 57.275649,
+          "min": 286.0,
+          "max": 367.0,
+          "cv": 0.175423
+        },
+        "scanner.total_scanner_issues": {
+          "n": 2,
+          "mean": 87.0,
+          "std": 0.0,
+          "min": 87.0,
+          "max": 87.0,
+          "cv": 0.0
+        },
+        "scanner.true_positives": {
+          "n": 2,
+          "mean": 33.0,
+          "std": 0.0,
+          "min": 33.0,
+          "max": 33.0,
+          "cv": 0.0
+        },
+        "schema_version": {
+          "n": 2,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "cv": 0.0
+        },
+        "timing_breakdown.color_analysis": {
+          "n": 2,
+          "mean": 3.18495,
+          "std": 0.149129,
+          "min": 3.0795,
+          "max": 3.2904,
+          "cv": 0.046823
+        },
+        "timing_breakdown.exploration_parsing": {
+          "n": 2,
+          "mean": 0.02245,
+          "std": 0.002192,
+          "min": 0.0209,
+          "max": 0.024,
+          "cv": 0.097641
+        },
+        "timing_breakdown.playstore_fetch": {
+          "n": 2,
+          "mean": 0.01975,
+          "std": 0.011102,
+          "min": 0.0119,
+          "max": 0.0276,
+          "cv": 0.562105
+        },
+        "timing_breakdown.playstore_llm_match": {
+          "n": 2,
+          "mean": 44.62035,
+          "std": 1.454024,
+          "min": 43.5922,
+          "max": 45.6485,
+          "cv": 0.032587
+        },
+        "timing_breakdown.quality_metrics_llm": {
+          "n": 2,
+          "mean": 195.98965,
+          "std": 51.171974,
+          "min": 159.8056,
+          "max": 232.1737,
+          "cv": 0.261095
+        },
+        "timing_breakdown.report_generation": {
+          "n": 2,
+          "mean": 0.16925,
+          "std": 0.042214,
+          "min": 0.1394,
+          "max": 0.1991,
+          "cv": 0.24942
+        },
+        "timing_breakdown.scanner_comparison": {
+          "n": 2,
+          "mean": 156.87695,
+          "std": 0.45276,
+          "min": 156.5568,
+          "max": 157.1971,
+          "cv": 0.002886
+        },
+        "timing_breakdown.screen_classification": {
+          "n": 2,
+          "mean": 55.9934,
+          "std": 0.110874,
+          "min": 55.915,
+          "max": 56.0718,
+          "cv": 0.00198
+        },
+        "usage_primary.calls_text": {
+          "n": 2,
+          "mean": 52.0,
+          "std": 0.0,
+          "min": 52.0,
+          "max": 52.0,
+          "cv": 0.0
+        },
+        "usage_primary.calls_vision": {
+          "n": 2,
+          "mean": 59.5,
+          "std": 0.707107,
+          "min": 59.0,
+          "max": 60.0,
+          "cv": 0.011884
+        },
+        "usage_primary.completion_tokens": {
+          "n": 2,
+          "mean": 54066.5,
+          "std": 22070.923961,
+          "min": 38460.0,
+          "max": 69673.0,
+          "cv": 0.408218
+        },
+        "usage_primary.cost_usd": {
+          "n": 2,
+          "mean": 0.047697,
+          "std": 0.007827,
+          "min": 0.042162,
+          "max": 0.053231,
+          "cv": 0.164099
+        },
+        "usage_primary.errors": {
+          "n": 2,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": null
+        },
+        "usage_primary.latency_seconds_total": {
+          "n": 2,
+          "mean": 274.81415,
+          "std": 48.633178,
+          "min": 240.4253,
+          "max": 309.203,
+          "cv": 0.176968
+        },
+        "usage_primary.prompt_tokens": {
+          "n": 2,
+          "mean": 216685.5,
+          "std": 9891.716762,
+          "min": 209691.0,
+          "max": 223680.0,
+          "cv": 0.04565
+        },
+        "usage_primary.total_tokens": {
+          "n": 2,
+          "mean": 270752.0,
+          "std": 12179.207199,
+          "min": 262140.0,
+          "max": 279364.0,
+          "cv": 0.044983
+        },
+        "usage_scanner.calls_text": {
+          "n": 2,
+          "mean": 8.0,
+          "std": 0.0,
+          "min": 8.0,
+          "max": 8.0,
+          "cv": 0.0
+        },
+        "usage_scanner.calls_vision": {
+          "n": 2,
+          "mean": 14.0,
+          "std": 0.0,
+          "min": 14.0,
+          "max": 14.0,
+          "cv": 0.0
+        },
+        "usage_scanner.completion_tokens": {
+          "n": 2,
+          "mean": 17356.0,
+          "std": 298.399062,
+          "min": 17145.0,
+          "max": 17567.0,
+          "cv": 0.017193
+        },
+        "usage_scanner.cost_usd": {
+          "n": 2,
+          "mean": 0.188584,
+          "std": 0.002854,
+          "min": 0.186566,
+          "max": 0.190602,
+          "cv": 0.015133
+        },
+        "usage_scanner.errors": {
+          "n": 2,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": null
+        },
+        "usage_scanner.latency_seconds_total": {
+          "n": 2,
+          "mean": 152.6556,
+          "std": 1.274206,
+          "min": 151.7546,
+          "max": 153.5566,
+          "cv": 0.008347
+        },
+        "usage_scanner.prompt_tokens": {
+          "n": 2,
+          "mean": 147310.5,
+          "std": 2015.961433,
+          "min": 145885.0,
+          "max": 148736.0,
+          "cv": 0.013685
+        },
+        "usage_scanner.total_tokens": {
+          "n": 2,
+          "mean": 164666.5,
+          "std": 2314.360495,
+          "min": 163030.0,
+          "max": 166303.0,
+          "cv": 0.014055
+        }
+      }
+    }
+  },
+  "runs_by_sweep": {
+    "sweep1_gpt_primary": {
+      "run_ids": [
+        "ptsdcoach"
+      ],
+      "run_count": 1,
+      "runs_by_model_tuple": {
+        "gpt-5.4-nano|gpt-5.4-nano|gpt-5.4-mini|gpt-5.4-mini": {
+          "run_ids": [
+            "ptsdcoach"
+          ],
+          "model_tuple": {
+            "primary_vision": "gpt-5.4-nano",
+            "primary_text": "gpt-5.4-nano",
+            "scanner_judge": "gpt-5.4-mini",
+            "weights": "gpt-5.4-mini"
+          },
+          "consistency_within_tuple": {
+            "counts.llm_verified_issues_count": {
+              "n": 1,
+              "mean": 180.0,
+              "std": 0.0,
+              "min": 180.0,
+              "max": 180.0,
+              "cv": 0.0
+            },
+            "counts.programmatic_issues_count": {
+              "n": 1,
+              "mean": 180.0,
+              "std": 0.0,
+              "min": 180.0,
+              "max": 180.0,
+              "cv": 0.0
+            },
+            "counts.screens_analyzed": {
+              "n": 1,
+              "mean": 31.0,
+              "std": 0.0,
+              "min": 31.0,
+              "max": 31.0,
+              "cv": 0.0
+            },
+            "duration_seconds": {
+              "n": 1,
+              "mean": 490.632841,
+              "std": 0.0,
+              "min": 490.632841,
+              "max": 490.632841,
+              "cv": 0.0
+            },
+            "playstore.aj_overall_score": {
+              "n": 1,
+              "mean": 50.5,
+              "std": 0.0,
+              "min": 50.5,
+              "max": 50.5,
+              "cv": 0.0
+            },
+            "playstore.corroborated_categories": {
+              "n": 1,
+              "mean": 2.0,
+              "std": 0.0,
+              "min": 2.0,
+              "max": 2.0,
+              "cv": 0.0
+            },
+            "playstore.matched_findings_count": {
+              "n": 1,
+              "mean": 11.0,
+              "std": 0.0,
+              "min": 11.0,
+              "max": 11.0,
+              "cv": 0.0
+            },
+            "playstore.rating": {
+              "n": 1,
+              "mean": 4.573171,
+              "std": 0.0,
+              "min": 4.5731707,
+              "max": 4.5731707,
+              "cv": 0.0
+            },
+            "playstore.review_count": {
+              "n": 1,
+              "mean": 946.0,
+              "std": 0.0,
+              "min": 946.0,
+              "max": 946.0,
+              "cv": 0.0
+            },
+            "playstore.reviews_fetched": {
+              "n": 1,
+              "mean": 400.0,
+              "std": 0.0,
+              "min": 400.0,
+              "max": 400.0,
+              "cv": 0.0
+            },
+            "quality_scores.accessibility": {
+              "n": 1,
+              "mean": 30.0,
+              "std": 0.0,
+              "min": 30.0,
+              "max": 30.0,
+              "cv": 0.0
+            },
+            "quality_scores.content_quality": {
+              "n": 1,
+              "mean": 60.0,
+              "std": 0.0,
+              "min": 60.0,
+              "max": 60.0,
+              "cv": 0.0
+            },
+            "quality_scores.dimension_weights.accessibility": {
+              "n": 1,
+              "mean": 0.3,
+              "std": 0.0,
+              "min": 0.3,
+              "max": 0.3,
+              "cv": 0.0
+            },
+            "quality_scores.dimension_weights.content_quality": {
+              "n": 1,
+              "mean": 0.27,
+              "std": 0.0,
+              "min": 0.27,
+              "max": 0.27,
+              "cv": 0.0
+            },
+            "quality_scores.dimension_weights.navigation_clarity": {
+              "n": 1,
+              "mean": 0.18,
+              "std": 0.0,
+              "min": 0.18,
+              "max": 0.18,
+              "cv": 0.0
+            },
+            "quality_scores.dimension_weights.overall_ux": {
+              "n": 1,
+              "mean": 0.15,
+              "std": 0.0,
+              "min": 0.15,
+              "max": 0.15,
+              "cv": 0.0
+            },
+            "quality_scores.dimension_weights.visual_design": {
+              "n": 1,
+              "mean": 0.1,
+              "std": 0.0,
+              "min": 0.1,
+              "max": 0.1,
+              "cv": 0.0
+            },
+            "quality_scores.navigation_clarity": {
+              "n": 1,
+              "mean": 60.0,
+              "std": 0.0,
+              "min": 60.0,
+              "max": 60.0,
+              "cv": 0.0
+            },
+            "quality_scores.overall_score": {
+              "n": 1,
+              "mean": 50.5,
+              "std": 0.0,
+              "min": 50.5,
+              "max": 50.5,
+              "cv": 0.0
+            },
+            "quality_scores.overall_ux": {
+              "n": 1,
+              "mean": 50.0,
+              "std": 0.0,
+              "min": 50.0,
+              "max": 50.0,
+              "cv": 0.0
+            },
+            "quality_scores.visual_design": {
+              "n": 1,
+              "mean": 70.0,
+              "std": 0.0,
+              "min": 70.0,
+              "max": 70.0,
+              "cv": 0.0
+            },
+            "run_number": {
+              "n": 1,
+              "mean": 1.0,
+              "std": 0.0,
+              "min": 1.0,
+              "max": 1.0,
+              "cv": 0.0
+            },
+            "scanner.aj_issues_on_unshared": {
+              "n": 1,
+              "mean": 29.0,
+              "std": 0.0,
+              "min": 29.0,
+              "max": 29.0,
+              "cv": 0.0
+            },
+            "scanner.aj_only_findings": {
+              "n": 1,
+              "mean": 29.0,
+              "std": 0.0,
+              "min": 29.0,
+              "max": 29.0,
+              "cv": 0.0
+            },
+            "scanner.aj_only_screens": {
+              "n": 1,
+              "mean": 14.0,
+              "std": 0.0,
+              "min": 14.0,
+              "max": 14.0,
+              "cv": 0.0
+            },
+            "scanner.f1": {
+              "n": 1,
+              "mean": 0.6139,
+              "std": 0.0,
+              "min": 0.6139,
+              "max": 0.6139,
+              "cv": 0.0
+            },
+            "scanner.f1_shared": {
+              "n": 1,
+              "mean": 0.6139,
+              "std": 0.0,
+              "min": 0.6139,
+              "max": 0.6139,
+              "cv": 0.0
+            },
+            "scanner.false_negatives": {
+              "n": 1,
+              "mean": 6.0,
+              "std": 0.0,
+              "min": 6.0,
+              "max": 6.0,
+              "cv": 0.0
+            },
+            "scanner.false_positives": {
+              "n": 1,
+              "mean": 33.0,
+              "std": 0.0,
+              "min": 33.0,
+              "max": 33.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.DuplicateClickableBoundsCheck.aj": {
+              "n": 1,
+              "mean": 4.0,
+              "std": 0.0,
+              "min": 4.0,
+              "max": 4.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.DuplicateClickableBoundsCheck.matched": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.DuplicateClickableBoundsCheck.scanner": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.ImageContrastCheck.aj": {
+              "n": 1,
+              "mean": 34.0,
+              "std": 0.0,
+              "min": 34.0,
+              "max": 34.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.ImageContrastCheck.matched": {
+              "n": 1,
+              "mean": 17.0,
+              "std": 0.0,
+              "min": 17.0,
+              "max": 17.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.ImageContrastCheck.scanner": {
+              "n": 1,
+              "mean": 24.0,
+              "std": 0.0,
+              "min": 24.0,
+              "max": 24.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.ItemTypeLabelCheck.aj": {
+              "n": 1,
+              "mean": 78.0,
+              "std": 0.0,
+              "min": 78.0,
+              "max": 78.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.ItemTypeLabelCheck.matched": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.ItemTypeLabelCheck.scanner": {
+              "n": 1,
+              "mean": 41.0,
+              "std": 0.0,
+              "min": 41.0,
+              "max": 41.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.LinkPurposeUnclearCheck.aj": {
+              "n": 1,
+              "mean": 9.0,
+              "std": 0.0,
+              "min": 9.0,
+              "max": 9.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.LinkPurposeUnclearCheck.matched": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.LinkPurposeUnclearCheck.scanner": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.RedundantDescriptionCheck.aj": {
+              "n": 1,
+              "mean": 28.0,
+              "std": 0.0,
+              "min": 28.0,
+              "max": 28.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.RedundantDescriptionCheck.matched": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.RedundantDescriptionCheck.scanner": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.SpeakableTextPresentCheck.aj": {
+              "n": 1,
+              "mean": 3.0,
+              "std": 0.0,
+              "min": 3.0,
+              "max": 3.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.SpeakableTextPresentCheck.matched": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.SpeakableTextPresentCheck.scanner": {
+              "n": 1,
+              "mean": 3.0,
+              "std": 0.0,
+              "min": 3.0,
+              "max": 3.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TextContrastCheck.aj": {
+              "n": 1,
+              "mean": 11.0,
+              "std": 0.0,
+              "min": 11.0,
+              "max": 11.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TextContrastCheck.matched": {
+              "n": 1,
+              "mean": 10.0,
+              "std": 0.0,
+              "min": 10.0,
+              "max": 10.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TextContrastCheck.scanner": {
+              "n": 1,
+              "mean": 13.0,
+              "std": 0.0,
+              "min": 13.0,
+              "max": 13.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TextTruncationCheck.aj": {
+              "n": 1,
+              "mean": 3.0,
+              "std": 0.0,
+              "min": 3.0,
+              "max": 3.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TextTruncationCheck.matched": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.TextTruncationCheck.scanner": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.TouchTargetSizeCheck.aj": {
+              "n": 1,
+              "mean": 10.0,
+              "std": 0.0,
+              "min": 10.0,
+              "max": 10.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TouchTargetSizeCheck.matched": {
+              "n": 1,
+              "mean": 4.0,
+              "std": 0.0,
+              "min": 4.0,
+              "max": 4.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TouchTargetSizeCheck.scanner": {
+              "n": 1,
+              "mean": 6.0,
+              "std": 0.0,
+              "min": 6.0,
+              "max": 6.0,
+              "cv": 0.0
+            },
+            "scanner.precision": {
+              "n": 1,
+              "mean": 0.4844,
+              "std": 0.0,
+              "min": 0.4844,
+              "max": 0.4844,
+              "cv": 0.0
+            },
+            "scanner.precision_shared": {
+              "n": 1,
+              "mean": 0.4844,
+              "std": 0.0,
+              "min": 0.4844,
+              "max": 0.4844,
+              "cv": 0.0
+            },
+            "scanner.recall": {
+              "n": 1,
+              "mean": 0.8378,
+              "std": 0.0,
+              "min": 0.8378,
+              "max": 0.8378,
+              "cv": 0.0
+            },
+            "scanner.recall_shared": {
+              "n": 1,
+              "mean": 0.8378,
+              "std": 0.0,
+              "min": 0.8378,
+              "max": 0.8378,
+              "cv": 0.0
+            },
+            "scanner.scanner_issues_on_unshared": {
+              "n": 1,
+              "mean": 9.0,
+              "std": 0.0,
+              "min": 9.0,
+              "max": 9.0,
+              "cv": 0.0
+            },
+            "scanner.scanner_only_findings": {
+              "n": 1,
+              "mean": 9.0,
+              "std": 0.0,
+              "min": 9.0,
+              "max": 9.0,
+              "cv": 0.0
+            },
+            "scanner.scanner_only_screens": {
+              "n": 1,
+              "mean": 8.0,
+              "std": 0.0,
+              "min": 8.0,
+              "max": 8.0,
+              "cv": 0.0
+            },
+            "scanner.shared_screens": {
+              "n": 1,
+              "mean": 12.0,
+              "std": 0.0,
+              "min": 12.0,
+              "max": 12.0,
+              "cv": 0.0
+            },
+            "scanner.total_aj_issues": {
+              "n": 1,
+              "mean": 180.0,
+              "std": 0.0,
+              "min": 180.0,
+              "max": 180.0,
+              "cv": 0.0
+            },
+            "scanner.total_scanner_issues": {
+              "n": 1,
+              "mean": 87.0,
+              "std": 0.0,
+              "min": 87.0,
+              "max": 87.0,
+              "cv": 0.0
+            },
+            "scanner.true_positives": {
+              "n": 1,
+              "mean": 31.0,
+              "std": 0.0,
+              "min": 31.0,
+              "max": 31.0,
+              "cv": 0.0
+            },
+            "schema_version": {
+              "n": 1,
+              "mean": 1.0,
+              "std": 0.0,
+              "min": 1.0,
+              "max": 1.0,
+              "cv": 0.0
+            },
+            "timing_breakdown.color_analysis": {
+              "n": 1,
+              "mean": 9.264,
+              "std": 0.0,
+              "min": 9.264,
+              "max": 9.264,
+              "cv": 0.0
+            },
+            "timing_breakdown.exploration_parsing": {
+              "n": 1,
+              "mean": 0.0488,
+              "std": 0.0,
+              "min": 0.0488,
+              "max": 0.0488,
+              "cv": 0.0
+            },
+            "timing_breakdown.playstore_fetch": {
+              "n": 1,
+              "mean": 0.7825,
+              "std": 0.0,
+              "min": 0.7825,
+              "max": 0.7825,
+              "cv": 0.0
+            },
+            "timing_breakdown.playstore_llm_match": {
+              "n": 1,
+              "mean": 45.9183,
+              "std": 0.0,
+              "min": 45.9183,
+              "max": 45.9183,
+              "cv": 0.0
+            },
+            "timing_breakdown.quality_metrics_llm": {
+              "n": 1,
+              "mean": 235.6954,
+              "std": 0.0,
+              "min": 235.6954,
+              "max": 235.6954,
+              "cv": 0.0
+            },
+            "timing_breakdown.report_generation": {
+              "n": 1,
+              "mean": 0.1405,
+              "std": 0.0,
+              "min": 0.1405,
+              "max": 0.1405,
+              "cv": 0.0
+            },
+            "timing_breakdown.scanner_comparison": {
+              "n": 1,
+              "mean": 135.233,
+              "std": 0.0,
+              "min": 135.233,
+              "max": 135.233,
+              "cv": 0.0
+            },
+            "timing_breakdown.screen_classification": {
+              "n": 1,
+              "mean": 44.5674,
+              "std": 0.0,
+              "min": 44.5674,
+              "max": 44.5674,
+              "cv": 0.0
+            },
+            "usage_primary.calls_text": {
+              "n": 1,
+              "mean": 52.0,
+              "std": 0.0,
+              "min": 52.0,
+              "max": 52.0,
+              "cv": 0.0
+            },
+            "usage_primary.calls_vision": {
+              "n": 1,
+              "mean": 59.0,
+              "std": 0.0,
+              "min": 59.0,
+              "max": 59.0,
+              "cv": 0.0
+            },
+            "usage_primary.completion_tokens": {
+              "n": 1,
+              "mean": 25262.0,
+              "std": 0.0,
+              "min": 25262.0,
+              "max": 25262.0,
+              "cv": 0.0
+            },
+            "usage_primary.cost_usd": {
+              "n": 1,
+              "mean": 0.15031,
+              "std": 0.0,
+              "min": 0.15031,
+              "max": 0.15031,
+              "cv": 0.0
+            },
+            "usage_primary.errors": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "usage_primary.latency_seconds_total": {
+              "n": 1,
+              "mean": 275.3301,
+              "std": 0.0,
+              "min": 275.3301,
+              "max": 275.3301,
+              "cv": 0.0
+            },
+            "usage_primary.prompt_tokens": {
+              "n": 1,
+              "mean": 609853.0,
+              "std": 0.0,
+              "min": 609853.0,
+              "max": 609853.0,
+              "cv": 0.0
+            },
+            "usage_primary.total_tokens": {
+              "n": 1,
+              "mean": 635115.0,
+              "std": 0.0,
+              "min": 635115.0,
+              "max": 635115.0,
+              "cv": 0.0
+            },
+            "usage_scanner.calls_text": {
+              "n": 1,
+              "mean": 8.0,
+              "std": 0.0,
+              "min": 8.0,
+              "max": 8.0,
+              "cv": 0.0
+            },
+            "usage_scanner.calls_vision": {
+              "n": 1,
+              "mean": 13.0,
+              "std": 0.0,
+              "min": 13.0,
+              "max": 13.0,
+              "cv": 0.0
+            },
+            "usage_scanner.completion_tokens": {
+              "n": 1,
+              "mean": 17767.0,
+              "std": 0.0,
+              "min": 17767.0,
+              "max": 17767.0,
+              "cv": 0.0
+            },
+            "usage_scanner.cost_usd": {
+              "n": 1,
+              "mean": 0.190219,
+              "std": 0.0,
+              "min": 0.190219,
+              "max": 0.190219,
+              "cv": 0.0
+            },
+            "usage_scanner.errors": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "usage_scanner.latency_seconds_total": {
+              "n": 1,
+              "mean": 125.7949,
+              "std": 0.0,
+              "min": 125.7949,
+              "max": 125.7949,
+              "cv": 0.0
+            },
+            "usage_scanner.prompt_tokens": {
+              "n": 1,
+              "mean": 147022.0,
+              "std": 0.0,
+              "min": 147022.0,
+              "max": 147022.0,
+              "cv": 0.0
+            },
+            "usage_scanner.total_tokens": {
+              "n": 1,
+              "mean": 164789.0,
+              "std": 0.0,
+              "min": 164789.0,
+              "max": 164789.0,
+              "cv": 0.0
+            }
+          }
+        }
+      }
+    },
+    "sweep3_gemini_cross_model": {
+      "run_ids": [
+        "ptsdcoach_2"
+      ],
+      "run_count": 1,
+      "runs_by_model_tuple": {
+        "gemini-2.5-flash-lite|gemini-2.5-flash-lite|gpt-5.4-mini|gpt-5.4-mini": {
+          "run_ids": [
+            "ptsdcoach_2"
+          ],
+          "model_tuple": {
+            "primary_vision": "gemini-2.5-flash-lite",
+            "primary_text": "gemini-2.5-flash-lite",
+            "scanner_judge": "gpt-5.4-mini",
+            "weights": "gpt-5.4-mini"
+          },
+          "consistency_within_tuple": {
+            "counts.llm_verified_issues_count": {
+              "n": 1,
+              "mean": 367.0,
+              "std": 0.0,
+              "min": 367.0,
+              "max": 367.0,
+              "cv": 0.0
+            },
+            "counts.programmatic_issues_count": {
+              "n": 1,
+              "mean": 367.0,
+              "std": 0.0,
+              "min": 367.0,
+              "max": 367.0,
+              "cv": 0.0
+            },
+            "counts.screens_analyzed": {
+              "n": 1,
+              "mean": 31.0,
+              "std": 0.0,
+              "min": 31.0,
+              "max": 31.0,
+              "cv": 0.0
+            },
+            "duration_seconds": {
+              "n": 1,
+              "mean": 509.933454,
+              "std": 0.0,
+              "min": 509.933454,
+              "max": 509.933454,
+              "cv": 0.0
+            },
+            "playstore.aj_overall_score": {
+              "n": 1,
+              "mean": 63.9,
+              "std": 0.0,
+              "min": 63.9,
+              "max": 63.9,
+              "cv": 0.0
+            },
+            "playstore.corroborated_categories": {
+              "n": 1,
+              "mean": 2.0,
+              "std": 0.0,
+              "min": 2.0,
+              "max": 2.0,
+              "cv": 0.0
+            },
+            "playstore.matched_findings_count": {
+              "n": 1,
+              "mean": 11.0,
+              "std": 0.0,
+              "min": 11.0,
+              "max": 11.0,
+              "cv": 0.0
+            },
+            "playstore.rating": {
+              "n": 1,
+              "mean": 4.573171,
+              "std": 0.0,
+              "min": 4.5731707,
+              "max": 4.5731707,
+              "cv": 0.0
+            },
+            "playstore.review_count": {
+              "n": 1,
+              "mean": 946.0,
+              "std": 0.0,
+              "min": 946.0,
+              "max": 946.0,
+              "cv": 0.0
+            },
+            "playstore.reviews_fetched": {
+              "n": 1,
+              "mean": 400.0,
+              "std": 0.0,
+              "min": 400.0,
+              "max": 400.0,
+              "cv": 0.0
+            },
+            "quality_scores.accessibility": {
+              "n": 1,
+              "mean": 50.0,
+              "std": 0.0,
+              "min": 50.0,
+              "max": 50.0,
+              "cv": 0.0
+            },
+            "quality_scores.content_quality": {
+              "n": 1,
+              "mean": 80.0,
+              "std": 0.0,
+              "min": 80.0,
+              "max": 80.0,
+              "cv": 0.0
+            },
+            "quality_scores.dimension_weights.accessibility": {
+              "n": 1,
+              "mean": 0.28,
+              "std": 0.0,
+              "min": 0.28,
+              "max": 0.28,
+              "cv": 0.0
+            },
+            "quality_scores.dimension_weights.content_quality": {
+              "n": 1,
+              "mean": 0.27,
+              "std": 0.0,
+              "min": 0.27,
+              "max": 0.27,
+              "cv": 0.0
+            },
+            "quality_scores.dimension_weights.navigation_clarity": {
+              "n": 1,
+              "mean": 0.17,
+              "std": 0.0,
+              "min": 0.17,
+              "max": 0.17,
+              "cv": 0.0
+            },
+            "quality_scores.dimension_weights.overall_ux": {
+              "n": 1,
+              "mean": 0.2,
+              "std": 0.0,
+              "min": 0.2,
+              "max": 0.2,
+              "cv": 0.0
+            },
+            "quality_scores.dimension_weights.visual_design": {
+              "n": 1,
+              "mean": 0.08,
+              "std": 0.0,
+              "min": 0.08,
+              "max": 0.08,
+              "cv": 0.0
+            },
+            "quality_scores.navigation_clarity": {
+              "n": 1,
+              "mean": 70.0,
+              "std": 0.0,
+              "min": 70.0,
+              "max": 70.0,
+              "cv": 0.0
+            },
+            "quality_scores.overall_score": {
+              "n": 1,
+              "mean": 63.9,
+              "std": 0.0,
+              "min": 63.9,
+              "max": 63.9,
+              "cv": 0.0
+            },
+            "quality_scores.overall_ux": {
+              "n": 1,
+              "mean": 50.0,
+              "std": 0.0,
+              "min": 50.0,
+              "max": 50.0,
+              "cv": 0.0
+            },
+            "quality_scores.visual_design": {
+              "n": 1,
+              "mean": 80.0,
+              "std": 0.0,
+              "min": 80.0,
+              "max": 80.0,
+              "cv": 0.0
+            },
+            "run_number": {
+              "n": 1,
+              "mean": 2.0,
+              "std": 0.0,
+              "min": 2.0,
+              "max": 2.0,
+              "cv": 0.0
+            },
+            "scanner.aj_issues_on_unshared": {
+              "n": 1,
+              "mean": 28.0,
+              "std": 0.0,
+              "min": 28.0,
+              "max": 28.0,
+              "cv": 0.0
+            },
+            "scanner.aj_only_findings": {
+              "n": 1,
+              "mean": 28.0,
+              "std": 0.0,
+              "min": 28.0,
+              "max": 28.0,
+              "cv": 0.0
+            },
+            "scanner.aj_only_screens": {
+              "n": 1,
+              "mean": 17.0,
+              "std": 0.0,
+              "min": 17.0,
+              "max": 17.0,
+              "cv": 0.0
+            },
+            "scanner.f1": {
+              "n": 1,
+              "mean": 0.66,
+              "std": 0.0,
+              "min": 0.66,
+              "max": 0.66,
+              "cv": 0.0
+            },
+            "scanner.f1_shared": {
+              "n": 1,
+              "mean": 0.66,
+              "std": 0.0,
+              "min": 0.66,
+              "max": 0.66,
+              "cv": 0.0
+            },
+            "scanner.false_negatives": {
+              "n": 1,
+              "mean": 4.0,
+              "std": 0.0,
+              "min": 4.0,
+              "max": 4.0,
+              "cv": 0.0
+            },
+            "scanner.false_positives": {
+              "n": 1,
+              "mean": 30.0,
+              "std": 0.0,
+              "min": 30.0,
+              "max": 30.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.DuplicateClickableBoundsCheck.aj": {
+              "n": 1,
+              "mean": 4.0,
+              "std": 0.0,
+              "min": 4.0,
+              "max": 4.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.DuplicateClickableBoundsCheck.matched": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.DuplicateClickableBoundsCheck.scanner": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.ImageContrastCheck.aj": {
+              "n": 1,
+              "mean": 34.0,
+              "std": 0.0,
+              "min": 34.0,
+              "max": 34.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.ImageContrastCheck.matched": {
+              "n": 1,
+              "mean": 17.0,
+              "std": 0.0,
+              "min": 17.0,
+              "max": 17.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.ImageContrastCheck.scanner": {
+              "n": 1,
+              "mean": 24.0,
+              "std": 0.0,
+              "min": 24.0,
+              "max": 24.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.ItemTypeLabelCheck.aj": {
+              "n": 1,
+              "mean": 270.0,
+              "std": 0.0,
+              "min": 270.0,
+              "max": 270.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.ItemTypeLabelCheck.matched": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.ItemTypeLabelCheck.scanner": {
+              "n": 1,
+              "mean": 41.0,
+              "std": 0.0,
+              "min": 41.0,
+              "max": 41.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.LinkPurposeUnclearCheck.aj": {
+              "n": 1,
+              "mean": 3.0,
+              "std": 0.0,
+              "min": 3.0,
+              "max": 3.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.LinkPurposeUnclearCheck.matched": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.LinkPurposeUnclearCheck.scanner": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.RedundantDescriptionCheck.aj": {
+              "n": 1,
+              "mean": 28.0,
+              "std": 0.0,
+              "min": 28.0,
+              "max": 28.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.RedundantDescriptionCheck.matched": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.RedundantDescriptionCheck.scanner": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.SpeakableTextPresentCheck.aj": {
+              "n": 1,
+              "mean": 3.0,
+              "std": 0.0,
+              "min": 3.0,
+              "max": 3.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.SpeakableTextPresentCheck.matched": {
+              "n": 1,
+              "mean": 2.0,
+              "std": 0.0,
+              "min": 2.0,
+              "max": 2.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.SpeakableTextPresentCheck.scanner": {
+              "n": 1,
+              "mean": 3.0,
+              "std": 0.0,
+              "min": 3.0,
+              "max": 3.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TextContrastCheck.aj": {
+              "n": 1,
+              "mean": 11.0,
+              "std": 0.0,
+              "min": 11.0,
+              "max": 11.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TextContrastCheck.matched": {
+              "n": 1,
+              "mean": 10.0,
+              "std": 0.0,
+              "min": 10.0,
+              "max": 10.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TextContrastCheck.scanner": {
+              "n": 1,
+              "mean": 13.0,
+              "std": 0.0,
+              "min": 13.0,
+              "max": 13.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TextScalingCheck.aj": {
+              "n": 1,
+              "mean": 2.0,
+              "std": 0.0,
+              "min": 2.0,
+              "max": 2.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TextScalingCheck.matched": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.TextScalingCheck.scanner": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.TextTruncationCheck.aj": {
+              "n": 1,
+              "mean": 2.0,
+              "std": 0.0,
+              "min": 2.0,
+              "max": 2.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TextTruncationCheck.matched": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.TextTruncationCheck.scanner": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.TouchTargetSizeCheck.aj": {
+              "n": 1,
+              "mean": 10.0,
+              "std": 0.0,
+              "min": 10.0,
+              "max": 10.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TouchTargetSizeCheck.matched": {
+              "n": 1,
+              "mean": 4.0,
+              "std": 0.0,
+              "min": 4.0,
+              "max": 4.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TouchTargetSizeCheck.scanner": {
+              "n": 1,
+              "mean": 6.0,
+              "std": 0.0,
+              "min": 6.0,
+              "max": 6.0,
+              "cv": 0.0
+            },
+            "scanner.precision": {
+              "n": 1,
+              "mean": 0.5238,
+              "std": 0.0,
+              "min": 0.5238,
+              "max": 0.5238,
+              "cv": 0.0
+            },
+            "scanner.precision_shared": {
+              "n": 1,
+              "mean": 0.5238,
+              "std": 0.0,
+              "min": 0.5238,
+              "max": 0.5238,
+              "cv": 0.0
+            },
+            "scanner.recall": {
+              "n": 1,
+              "mean": 0.8919,
+              "std": 0.0,
+              "min": 0.8919,
+              "max": 0.8919,
+              "cv": 0.0
+            },
+            "scanner.recall_shared": {
+              "n": 1,
+              "mean": 0.8919,
+              "std": 0.0,
+              "min": 0.8919,
+              "max": 0.8919,
+              "cv": 0.0
+            },
+            "scanner.scanner_issues_on_unshared": {
+              "n": 1,
+              "mean": 9.0,
+              "std": 0.0,
+              "min": 9.0,
+              "max": 9.0,
+              "cv": 0.0
+            },
+            "scanner.scanner_only_findings": {
+              "n": 1,
+              "mean": 9.0,
+              "std": 0.0,
+              "min": 9.0,
+              "max": 9.0,
+              "cv": 0.0
+            },
+            "scanner.scanner_only_screens": {
+              "n": 1,
+              "mean": 8.0,
+              "std": 0.0,
+              "min": 8.0,
+              "max": 8.0,
+              "cv": 0.0
+            },
+            "scanner.shared_screens": {
+              "n": 1,
+              "mean": 12.0,
+              "std": 0.0,
+              "min": 12.0,
+              "max": 12.0,
+              "cv": 0.0
+            },
+            "scanner.total_aj_issues": {
+              "n": 1,
+              "mean": 367.0,
+              "std": 0.0,
+              "min": 367.0,
+              "max": 367.0,
+              "cv": 0.0
+            },
+            "scanner.total_scanner_issues": {
+              "n": 1,
+              "mean": 87.0,
+              "std": 0.0,
+              "min": 87.0,
+              "max": 87.0,
+              "cv": 0.0
+            },
+            "scanner.true_positives": {
+              "n": 1,
+              "mean": 33.0,
+              "std": 0.0,
+              "min": 33.0,
+              "max": 33.0,
+              "cv": 0.0
+            },
+            "schema_version": {
+              "n": 1,
+              "mean": 1.0,
+              "std": 0.0,
+              "min": 1.0,
+              "max": 1.0,
+              "cv": 0.0
+            },
+            "timing_breakdown.color_analysis": {
+              "n": 1,
+              "mean": 3.2904,
+              "std": 0.0,
+              "min": 3.2904,
+              "max": 3.2904,
+              "cv": 0.0
+            },
+            "timing_breakdown.exploration_parsing": {
+              "n": 1,
+              "mean": 0.0209,
+              "std": 0.0,
+              "min": 0.0209,
+              "max": 0.0209,
+              "cv": 0.0
+            },
+            "timing_breakdown.playstore_fetch": {
+              "n": 1,
+              "mean": 0.0276,
+              "std": 0.0,
+              "min": 0.0276,
+              "max": 0.0276,
+              "cv": 0.0
+            },
+            "timing_breakdown.playstore_llm_match": {
+              "n": 1,
+              "mean": 43.5922,
+              "std": 0.0,
+              "min": 43.5922,
+              "max": 43.5922,
+              "cv": 0.0
+            },
+            "timing_breakdown.quality_metrics_llm": {
+              "n": 1,
+              "mean": 232.1737,
+              "std": 0.0,
+              "min": 232.1737,
+              "max": 232.1737,
+              "cv": 0.0
+            },
+            "timing_breakdown.report_generation": {
+              "n": 1,
+              "mean": 0.1991,
+              "std": 0.0,
+              "min": 0.1991,
+              "max": 0.1991,
+              "cv": 0.0
+            },
+            "timing_breakdown.scanner_comparison": {
+              "n": 1,
+              "mean": 157.1971,
+              "std": 0.0,
+              "min": 157.1971,
+              "max": 157.1971,
+              "cv": 0.0
+            },
+            "timing_breakdown.screen_classification": {
+              "n": 1,
+              "mean": 56.0718,
+              "std": 0.0,
+              "min": 56.0718,
+              "max": 56.0718,
+              "cv": 0.0
+            },
+            "usage_primary.calls_text": {
+              "n": 1,
+              "mean": 52.0,
+              "std": 0.0,
+              "min": 52.0,
+              "max": 52.0,
+              "cv": 0.0
+            },
+            "usage_primary.calls_vision": {
+              "n": 1,
+              "mean": 59.0,
+              "std": 0.0,
+              "min": 59.0,
+              "max": 59.0,
+              "cv": 0.0
+            },
+            "usage_primary.completion_tokens": {
+              "n": 1,
+              "mean": 69673.0,
+              "std": 0.0,
+              "min": 69673.0,
+              "max": 69673.0,
+              "cv": 0.0
+            },
+            "usage_primary.cost_usd": {
+              "n": 1,
+              "mean": 0.053231,
+              "std": 0.0,
+              "min": 0.053231,
+              "max": 0.053231,
+              "cv": 0.0
+            },
+            "usage_primary.errors": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "usage_primary.latency_seconds_total": {
+              "n": 1,
+              "mean": 309.203,
+              "std": 0.0,
+              "min": 309.203,
+              "max": 309.203,
+              "cv": 0.0
+            },
+            "usage_primary.prompt_tokens": {
+              "n": 1,
+              "mean": 209691.0,
+              "std": 0.0,
+              "min": 209691.0,
+              "max": 209691.0,
+              "cv": 0.0
+            },
+            "usage_primary.total_tokens": {
+              "n": 1,
+              "mean": 279364.0,
+              "std": 0.0,
+              "min": 279364.0,
+              "max": 279364.0,
+              "cv": 0.0
+            },
+            "usage_scanner.calls_text": {
+              "n": 1,
+              "mean": 8.0,
+              "std": 0.0,
+              "min": 8.0,
+              "max": 8.0,
+              "cv": 0.0
+            },
+            "usage_scanner.calls_vision": {
+              "n": 1,
+              "mean": 14.0,
+              "std": 0.0,
+              "min": 14.0,
+              "max": 14.0,
+              "cv": 0.0
+            },
+            "usage_scanner.completion_tokens": {
+              "n": 1,
+              "mean": 17145.0,
+              "std": 0.0,
+              "min": 17145.0,
+              "max": 17145.0,
+              "cv": 0.0
+            },
+            "usage_scanner.cost_usd": {
+              "n": 1,
+              "mean": 0.186566,
+              "std": 0.0,
+              "min": 0.186566,
+              "max": 0.186566,
+              "cv": 0.0
+            },
+            "usage_scanner.errors": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "usage_scanner.latency_seconds_total": {
+              "n": 1,
+              "mean": 153.5566,
+              "std": 0.0,
+              "min": 153.5566,
+              "max": 153.5566,
+              "cv": 0.0
+            },
+            "usage_scanner.prompt_tokens": {
+              "n": 1,
+              "mean": 145885.0,
+              "std": 0.0,
+              "min": 145885.0,
+              "max": 145885.0,
+              "cv": 0.0
+            },
+            "usage_scanner.total_tokens": {
+              "n": 1,
+              "mean": 163030.0,
+              "std": 0.0,
+              "min": 163030.0,
+              "max": 163030.0,
+              "cv": 0.0
+            }
+          }
+        }
+      }
+    },
+    "sweep4_gemini_consistency": {
+      "run_ids": [
+        "ptsdcoach_3"
+      ],
+      "run_count": 1,
+      "runs_by_model_tuple": {
+        "gemini-2.5-flash-lite|gemini-2.5-flash-lite|gpt-5.4-mini|gpt-5.4-mini": {
+          "run_ids": [
+            "ptsdcoach_3"
+          ],
+          "model_tuple": {
+            "primary_vision": "gemini-2.5-flash-lite",
+            "primary_text": "gemini-2.5-flash-lite",
+            "scanner_judge": "gpt-5.4-mini",
+            "weights": "gpt-5.4-mini"
+          },
+          "consistency_within_tuple": {
+            "counts.llm_verified_issues_count": {
+              "n": 1,
+              "mean": 286.0,
+              "std": 0.0,
+              "min": 286.0,
+              "max": 286.0,
+              "cv": 0.0
+            },
+            "counts.programmatic_issues_count": {
+              "n": 1,
+              "mean": 286.0,
+              "std": 0.0,
+              "min": 286.0,
+              "max": 286.0,
+              "cv": 0.0
+            },
+            "counts.screens_analyzed": {
+              "n": 1,
+              "mean": 31.0,
+              "std": 0.0,
+              "min": 31.0,
+              "max": 31.0,
+              "cv": 0.0
+            },
+            "duration_seconds": {
+              "n": 1,
+              "mean": 448.045616,
+              "std": 0.0,
+              "min": 448.045616,
+              "max": 448.045616,
+              "cv": 0.0
+            },
+            "playstore.aj_overall_score": {
+              "n": 1,
+              "mean": 59.6,
+              "std": 0.0,
+              "min": 59.6,
+              "max": 59.6,
+              "cv": 0.0
+            },
+            "playstore.corroborated_categories": {
+              "n": 1,
+              "mean": 2.0,
+              "std": 0.0,
+              "min": 2.0,
+              "max": 2.0,
+              "cv": 0.0
+            },
+            "playstore.matched_findings_count": {
+              "n": 1,
+              "mean": 11.0,
+              "std": 0.0,
+              "min": 11.0,
+              "max": 11.0,
+              "cv": 0.0
+            },
+            "playstore.rating": {
+              "n": 1,
+              "mean": 4.573171,
+              "std": 0.0,
+              "min": 4.5731707,
+              "max": 4.5731707,
+              "cv": 0.0
+            },
+            "playstore.review_count": {
+              "n": 1,
+              "mean": 946.0,
+              "std": 0.0,
+              "min": 946.0,
+              "max": 946.0,
+              "cv": 0.0
+            },
+            "playstore.reviews_fetched": {
+              "n": 1,
+              "mean": 400.0,
+              "std": 0.0,
+              "min": 400.0,
+              "max": 400.0,
+              "cv": 0.0
+            },
+            "quality_scores.accessibility": {
+              "n": 1,
+              "mean": 40.0,
+              "std": 0.0,
+              "min": 40.0,
+              "max": 40.0,
+              "cv": 0.0
+            },
+            "quality_scores.content_quality": {
+              "n": 1,
+              "mean": 70.0,
+              "std": 0.0,
+              "min": 70.0,
+              "max": 70.0,
+              "cv": 0.0
+            },
+            "quality_scores.dimension_weights.accessibility": {
+              "n": 1,
+              "mean": 0.27,
+              "std": 0.0,
+              "min": 0.27,
+              "max": 0.27,
+              "cv": 0.0
+            },
+            "quality_scores.dimension_weights.content_quality": {
+              "n": 1,
+              "mean": 0.28,
+              "std": 0.0,
+              "min": 0.28,
+              "max": 0.28,
+              "cv": 0.0
+            },
+            "quality_scores.dimension_weights.navigation_clarity": {
+              "n": 1,
+              "mean": 0.17,
+              "std": 0.0,
+              "min": 0.17,
+              "max": 0.17,
+              "cv": 0.0
+            },
+            "quality_scores.dimension_weights.overall_ux": {
+              "n": 1,
+              "mean": 0.2,
+              "std": 0.0,
+              "min": 0.2,
+              "max": 0.2,
+              "cv": 0.0
+            },
+            "quality_scores.dimension_weights.visual_design": {
+              "n": 1,
+              "mean": 0.08,
+              "std": 0.0,
+              "min": 0.08,
+              "max": 0.08,
+              "cv": 0.0
+            },
+            "quality_scores.navigation_clarity": {
+              "n": 1,
+              "mean": 80.0,
+              "std": 0.0,
+              "min": 80.0,
+              "max": 80.0,
+              "cv": 0.0
+            },
+            "quality_scores.overall_score": {
+              "n": 1,
+              "mean": 59.6,
+              "std": 0.0,
+              "min": 59.6,
+              "max": 59.6,
+              "cv": 0.0
+            },
+            "quality_scores.overall_ux": {
+              "n": 1,
+              "mean": 50.0,
+              "std": 0.0,
+              "min": 50.0,
+              "max": 50.0,
+              "cv": 0.0
+            },
+            "quality_scores.visual_design": {
+              "n": 1,
+              "mean": 70.0,
+              "std": 0.0,
+              "min": 70.0,
+              "max": 70.0,
+              "cv": 0.0
+            },
+            "run_number": {
+              "n": 1,
+              "mean": 3.0,
+              "std": 0.0,
+              "min": 3.0,
+              "max": 3.0,
+              "cv": 0.0
+            },
+            "scanner.aj_issues_on_unshared": {
+              "n": 1,
+              "mean": 29.0,
+              "std": 0.0,
+              "min": 29.0,
+              "max": 29.0,
+              "cv": 0.0
+            },
+            "scanner.aj_only_findings": {
+              "n": 1,
+              "mean": 29.0,
+              "std": 0.0,
+              "min": 29.0,
+              "max": 29.0,
+              "cv": 0.0
+            },
+            "scanner.aj_only_screens": {
+              "n": 1,
+              "mean": 15.0,
+              "std": 0.0,
+              "min": 15.0,
+              "max": 15.0,
+              "cv": 0.0
+            },
+            "scanner.f1": {
+              "n": 1,
+              "mean": 0.66,
+              "std": 0.0,
+              "min": 0.66,
+              "max": 0.66,
+              "cv": 0.0
+            },
+            "scanner.f1_shared": {
+              "n": 1,
+              "mean": 0.66,
+              "std": 0.0,
+              "min": 0.66,
+              "max": 0.66,
+              "cv": 0.0
+            },
+            "scanner.false_negatives": {
+              "n": 1,
+              "mean": 4.0,
+              "std": 0.0,
+              "min": 4.0,
+              "max": 4.0,
+              "cv": 0.0
+            },
+            "scanner.false_positives": {
+              "n": 1,
+              "mean": 30.0,
+              "std": 0.0,
+              "min": 30.0,
+              "max": 30.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.DuplicateClickableBoundsCheck.aj": {
+              "n": 1,
+              "mean": 4.0,
+              "std": 0.0,
+              "min": 4.0,
+              "max": 4.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.DuplicateClickableBoundsCheck.matched": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.DuplicateClickableBoundsCheck.scanner": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.ImageContrastCheck.aj": {
+              "n": 1,
+              "mean": 34.0,
+              "std": 0.0,
+              "min": 34.0,
+              "max": 34.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.ImageContrastCheck.matched": {
+              "n": 1,
+              "mean": 17.0,
+              "std": 0.0,
+              "min": 17.0,
+              "max": 17.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.ImageContrastCheck.scanner": {
+              "n": 1,
+              "mean": 24.0,
+              "std": 0.0,
+              "min": 24.0,
+              "max": 24.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.ItemTypeLabelCheck.aj": {
+              "n": 1,
+              "mean": 193.0,
+              "std": 0.0,
+              "min": 193.0,
+              "max": 193.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.ItemTypeLabelCheck.matched": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.ItemTypeLabelCheck.scanner": {
+              "n": 1,
+              "mean": 41.0,
+              "std": 0.0,
+              "min": 41.0,
+              "max": 41.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.LinkPurposeUnclearCheck.aj": {
+              "n": 1,
+              "mean": 3.0,
+              "std": 0.0,
+              "min": 3.0,
+              "max": 3.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.LinkPurposeUnclearCheck.matched": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.LinkPurposeUnclearCheck.scanner": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.RedundantDescriptionCheck.aj": {
+              "n": 1,
+              "mean": 28.0,
+              "std": 0.0,
+              "min": 28.0,
+              "max": 28.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.RedundantDescriptionCheck.matched": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.RedundantDescriptionCheck.scanner": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.SpeakableTextPresentCheck.aj": {
+              "n": 1,
+              "mean": 3.0,
+              "std": 0.0,
+              "min": 3.0,
+              "max": 3.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.SpeakableTextPresentCheck.matched": {
+              "n": 1,
+              "mean": 2.0,
+              "std": 0.0,
+              "min": 2.0,
+              "max": 2.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.SpeakableTextPresentCheck.scanner": {
+              "n": 1,
+              "mean": 3.0,
+              "std": 0.0,
+              "min": 3.0,
+              "max": 3.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TextContrastCheck.aj": {
+              "n": 1,
+              "mean": 11.0,
+              "std": 0.0,
+              "min": 11.0,
+              "max": 11.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TextContrastCheck.matched": {
+              "n": 1,
+              "mean": 10.0,
+              "std": 0.0,
+              "min": 10.0,
+              "max": 10.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TextContrastCheck.scanner": {
+              "n": 1,
+              "mean": 13.0,
+              "std": 0.0,
+              "min": 13.0,
+              "max": 13.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TouchTargetSizeCheck.aj": {
+              "n": 1,
+              "mean": 10.0,
+              "std": 0.0,
+              "min": 10.0,
+              "max": 10.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TouchTargetSizeCheck.matched": {
+              "n": 1,
+              "mean": 4.0,
+              "std": 0.0,
+              "min": 4.0,
+              "max": 4.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TouchTargetSizeCheck.scanner": {
+              "n": 1,
+              "mean": 6.0,
+              "std": 0.0,
+              "min": 6.0,
+              "max": 6.0,
+              "cv": 0.0
+            },
+            "scanner.precision": {
+              "n": 1,
+              "mean": 0.5238,
+              "std": 0.0,
+              "min": 0.5238,
+              "max": 0.5238,
+              "cv": 0.0
+            },
+            "scanner.precision_shared": {
+              "n": 1,
+              "mean": 0.5238,
+              "std": 0.0,
+              "min": 0.5238,
+              "max": 0.5238,
+              "cv": 0.0
+            },
+            "scanner.recall": {
+              "n": 1,
+              "mean": 0.8919,
+              "std": 0.0,
+              "min": 0.8919,
+              "max": 0.8919,
+              "cv": 0.0
+            },
+            "scanner.recall_shared": {
+              "n": 1,
+              "mean": 0.8919,
+              "std": 0.0,
+              "min": 0.8919,
+              "max": 0.8919,
+              "cv": 0.0
+            },
+            "scanner.scanner_issues_on_unshared": {
+              "n": 1,
+              "mean": 9.0,
+              "std": 0.0,
+              "min": 9.0,
+              "max": 9.0,
+              "cv": 0.0
+            },
+            "scanner.scanner_only_findings": {
+              "n": 1,
+              "mean": 9.0,
+              "std": 0.0,
+              "min": 9.0,
+              "max": 9.0,
+              "cv": 0.0
+            },
+            "scanner.scanner_only_screens": {
+              "n": 1,
+              "mean": 8.0,
+              "std": 0.0,
+              "min": 8.0,
+              "max": 8.0,
+              "cv": 0.0
+            },
+            "scanner.shared_screens": {
+              "n": 1,
+              "mean": 12.0,
+              "std": 0.0,
+              "min": 12.0,
+              "max": 12.0,
+              "cv": 0.0
+            },
+            "scanner.total_aj_issues": {
+              "n": 1,
+              "mean": 286.0,
+              "std": 0.0,
+              "min": 286.0,
+              "max": 286.0,
+              "cv": 0.0
+            },
+            "scanner.total_scanner_issues": {
+              "n": 1,
+              "mean": 87.0,
+              "std": 0.0,
+              "min": 87.0,
+              "max": 87.0,
+              "cv": 0.0
+            },
+            "scanner.true_positives": {
+              "n": 1,
+              "mean": 33.0,
+              "std": 0.0,
+              "min": 33.0,
+              "max": 33.0,
+              "cv": 0.0
+            },
+            "schema_version": {
+              "n": 1,
+              "mean": 1.0,
+              "std": 0.0,
+              "min": 1.0,
+              "max": 1.0,
+              "cv": 0.0
+            },
+            "timing_breakdown.color_analysis": {
+              "n": 1,
+              "mean": 3.0795,
+              "std": 0.0,
+              "min": 3.0795,
+              "max": 3.0795,
+              "cv": 0.0
+            },
+            "timing_breakdown.exploration_parsing": {
+              "n": 1,
+              "mean": 0.024,
+              "std": 0.0,
+              "min": 0.024,
+              "max": 0.024,
+              "cv": 0.0
+            },
+            "timing_breakdown.playstore_fetch": {
+              "n": 1,
+              "mean": 0.0119,
+              "std": 0.0,
+              "min": 0.0119,
+              "max": 0.0119,
+              "cv": 0.0
+            },
+            "timing_breakdown.playstore_llm_match": {
+              "n": 1,
+              "mean": 45.6485,
+              "std": 0.0,
+              "min": 45.6485,
+              "max": 45.6485,
+              "cv": 0.0
+            },
+            "timing_breakdown.quality_metrics_llm": {
+              "n": 1,
+              "mean": 159.8056,
+              "std": 0.0,
+              "min": 159.8056,
+              "max": 159.8056,
+              "cv": 0.0
+            },
+            "timing_breakdown.report_generation": {
+              "n": 1,
+              "mean": 0.1394,
+              "std": 0.0,
+              "min": 0.1394,
+              "max": 0.1394,
+              "cv": 0.0
+            },
+            "timing_breakdown.scanner_comparison": {
+              "n": 1,
+              "mean": 156.5568,
+              "std": 0.0,
+              "min": 156.5568,
+              "max": 156.5568,
+              "cv": 0.0
+            },
+            "timing_breakdown.screen_classification": {
+              "n": 1,
+              "mean": 55.915,
+              "std": 0.0,
+              "min": 55.915,
+              "max": 55.915,
+              "cv": 0.0
+            },
+            "usage_primary.calls_text": {
+              "n": 1,
+              "mean": 52.0,
+              "std": 0.0,
+              "min": 52.0,
+              "max": 52.0,
+              "cv": 0.0
+            },
+            "usage_primary.calls_vision": {
+              "n": 1,
+              "mean": 60.0,
+              "std": 0.0,
+              "min": 60.0,
+              "max": 60.0,
+              "cv": 0.0
+            },
+            "usage_primary.completion_tokens": {
+              "n": 1,
+              "mean": 38460.0,
+              "std": 0.0,
+              "min": 38460.0,
+              "max": 38460.0,
+              "cv": 0.0
+            },
+            "usage_primary.cost_usd": {
+              "n": 1,
+              "mean": 0.042162,
+              "std": 0.0,
+              "min": 0.042162,
+              "max": 0.042162,
+              "cv": 0.0
+            },
+            "usage_primary.errors": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "usage_primary.latency_seconds_total": {
+              "n": 1,
+              "mean": 240.4253,
+              "std": 0.0,
+              "min": 240.4253,
+              "max": 240.4253,
+              "cv": 0.0
+            },
+            "usage_primary.prompt_tokens": {
+              "n": 1,
+              "mean": 223680.0,
+              "std": 0.0,
+              "min": 223680.0,
+              "max": 223680.0,
+              "cv": 0.0
+            },
+            "usage_primary.total_tokens": {
+              "n": 1,
+              "mean": 262140.0,
+              "std": 0.0,
+              "min": 262140.0,
+              "max": 262140.0,
+              "cv": 0.0
+            },
+            "usage_scanner.calls_text": {
+              "n": 1,
+              "mean": 8.0,
+              "std": 0.0,
+              "min": 8.0,
+              "max": 8.0,
+              "cv": 0.0
+            },
+            "usage_scanner.calls_vision": {
+              "n": 1,
+              "mean": 14.0,
+              "std": 0.0,
+              "min": 14.0,
+              "max": 14.0,
+              "cv": 0.0
+            },
+            "usage_scanner.completion_tokens": {
+              "n": 1,
+              "mean": 17567.0,
+              "std": 0.0,
+              "min": 17567.0,
+              "max": 17567.0,
+              "cv": 0.0
+            },
+            "usage_scanner.cost_usd": {
+              "n": 1,
+              "mean": 0.190602,
+              "std": 0.0,
+              "min": 0.190602,
+              "max": 0.190602,
+              "cv": 0.0
+            },
+            "usage_scanner.errors": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "usage_scanner.latency_seconds_total": {
+              "n": 1,
+              "mean": 151.7546,
+              "std": 0.0,
+              "min": 151.7546,
+              "max": 151.7546,
+              "cv": 0.0
+            },
+            "usage_scanner.prompt_tokens": {
+              "n": 1,
+              "mean": 148736.0,
+              "std": 0.0,
+              "min": 148736.0,
+              "max": 148736.0,
+              "cv": 0.0
+            },
+            "usage_scanner.total_tokens": {
+              "n": 1,
+              "mean": 166303.0,
+              "std": 0.0,
+              "min": 166303.0,
+              "max": 166303.0,
+              "cv": 0.0
+            }
+          }
+        }
+      }
+    },
+    "sweep2_gpt_consistency": {
+      "run_ids": [
+        "ptsdcoach_4"
+      ],
+      "run_count": 1,
+      "runs_by_model_tuple": {
+        "gpt-5.4-nano|gpt-5.4-nano|gpt-5.4-mini|gpt-5.4-mini": {
+          "run_ids": [
+            "ptsdcoach_4"
+          ],
+          "model_tuple": {
+            "primary_vision": "gpt-5.4-nano",
+            "primary_text": "gpt-5.4-nano",
+            "scanner_judge": "gpt-5.4-mini",
+            "weights": "gpt-5.4-mini"
+          },
+          "consistency_within_tuple": {
+            "counts.llm_verified_issues_count": {
+              "n": 1,
+              "mean": 169.0,
+              "std": 0.0,
+              "min": 169.0,
+              "max": 169.0,
+              "cv": 0.0
+            },
+            "counts.programmatic_issues_count": {
+              "n": 1,
+              "mean": 169.0,
+              "std": 0.0,
+              "min": 169.0,
+              "max": 169.0,
+              "cv": 0.0
+            },
+            "counts.screens_analyzed": {
+              "n": 1,
+              "mean": 31.0,
+              "std": 0.0,
+              "min": 31.0,
+              "max": 31.0,
+              "cv": 0.0
+            },
+            "duration_seconds": {
+              "n": 1,
+              "mean": 607.935498,
+              "std": 0.0,
+              "min": 607.935498,
+              "max": 607.935498,
+              "cv": 0.0
+            },
+            "playstore.aj_overall_score": {
+              "n": 1,
+              "mean": 53.5,
+              "std": 0.0,
+              "min": 53.5,
+              "max": 53.5,
+              "cv": 0.0
+            },
+            "playstore.corroborated_categories": {
+              "n": 1,
+              "mean": 2.0,
+              "std": 0.0,
+              "min": 2.0,
+              "max": 2.0,
+              "cv": 0.0
+            },
+            "playstore.matched_findings_count": {
+              "n": 1,
+              "mean": 11.0,
+              "std": 0.0,
+              "min": 11.0,
+              "max": 11.0,
+              "cv": 0.0
+            },
+            "playstore.rating": {
+              "n": 1,
+              "mean": 4.573171,
+              "std": 0.0,
+              "min": 4.5731707,
+              "max": 4.5731707,
+              "cv": 0.0
+            },
+            "playstore.review_count": {
+              "n": 1,
+              "mean": 946.0,
+              "std": 0.0,
+              "min": 946.0,
+              "max": 946.0,
+              "cv": 0.0
+            },
+            "playstore.reviews_fetched": {
+              "n": 1,
+              "mean": 400.0,
+              "std": 0.0,
+              "min": 400.0,
+              "max": 400.0,
+              "cv": 0.0
+            },
+            "quality_scores.accessibility": {
+              "n": 1,
+              "mean": 30.0,
+              "std": 0.0,
+              "min": 30.0,
+              "max": 30.0,
+              "cv": 0.0
+            },
+            "quality_scores.content_quality": {
+              "n": 1,
+              "mean": 70.0,
+              "std": 0.0,
+              "min": 70.0,
+              "max": 70.0,
+              "cv": 0.0
+            },
+            "quality_scores.dimension_weights.accessibility": {
+              "n": 1,
+              "mean": 0.27,
+              "std": 0.0,
+              "min": 0.27,
+              "max": 0.27,
+              "cv": 0.0
+            },
+            "quality_scores.dimension_weights.content_quality": {
+              "n": 1,
+              "mean": 0.28,
+              "std": 0.0,
+              "min": 0.28,
+              "max": 0.28,
+              "cv": 0.0
+            },
+            "quality_scores.dimension_weights.navigation_clarity": {
+              "n": 1,
+              "mean": 0.17,
+              "std": 0.0,
+              "min": 0.17,
+              "max": 0.17,
+              "cv": 0.0
+            },
+            "quality_scores.dimension_weights.overall_ux": {
+              "n": 1,
+              "mean": 0.2,
+              "std": 0.0,
+              "min": 0.2,
+              "max": 0.2,
+              "cv": 0.0
+            },
+            "quality_scores.dimension_weights.visual_design": {
+              "n": 1,
+              "mean": 0.08,
+              "std": 0.0,
+              "min": 0.08,
+              "max": 0.08,
+              "cv": 0.0
+            },
+            "quality_scores.navigation_clarity": {
+              "n": 1,
+              "mean": 60.0,
+              "std": 0.0,
+              "min": 60.0,
+              "max": 60.0,
+              "cv": 0.0
+            },
+            "quality_scores.overall_score": {
+              "n": 1,
+              "mean": 53.5,
+              "std": 0.0,
+              "min": 53.5,
+              "max": 53.5,
+              "cv": 0.0
+            },
+            "quality_scores.overall_ux": {
+              "n": 1,
+              "mean": 50.0,
+              "std": 0.0,
+              "min": 50.0,
+              "max": 50.0,
+              "cv": 0.0
+            },
+            "quality_scores.visual_design": {
+              "n": 1,
+              "mean": 70.0,
+              "std": 0.0,
+              "min": 70.0,
+              "max": 70.0,
+              "cv": 0.0
+            },
+            "run_number": {
+              "n": 1,
+              "mean": 4.0,
+              "std": 0.0,
+              "min": 4.0,
+              "max": 4.0,
+              "cv": 0.0
+            },
+            "scanner.aj_issues_on_unshared": {
+              "n": 1,
+              "mean": 29.0,
+              "std": 0.0,
+              "min": 29.0,
+              "max": 29.0,
+              "cv": 0.0
+            },
+            "scanner.aj_only_findings": {
+              "n": 1,
+              "mean": 29.0,
+              "std": 0.0,
+              "min": 29.0,
+              "max": 29.0,
+              "cv": 0.0
+            },
+            "scanner.aj_only_screens": {
+              "n": 1,
+              "mean": 14.0,
+              "std": 0.0,
+              "min": 14.0,
+              "max": 14.0,
+              "cv": 0.0
+            },
+            "scanner.f1": {
+              "n": 1,
+              "mean": 0.62,
+              "std": 0.0,
+              "min": 0.62,
+              "max": 0.62,
+              "cv": 0.0
+            },
+            "scanner.f1_shared": {
+              "n": 1,
+              "mean": 0.62,
+              "std": 0.0,
+              "min": 0.62,
+              "max": 0.62,
+              "cv": 0.0
+            },
+            "scanner.false_negatives": {
+              "n": 1,
+              "mean": 6.0,
+              "std": 0.0,
+              "min": 6.0,
+              "max": 6.0,
+              "cv": 0.0
+            },
+            "scanner.false_positives": {
+              "n": 1,
+              "mean": 32.0,
+              "std": 0.0,
+              "min": 32.0,
+              "max": 32.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.DuplicateClickableBoundsCheck.aj": {
+              "n": 1,
+              "mean": 4.0,
+              "std": 0.0,
+              "min": 4.0,
+              "max": 4.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.DuplicateClickableBoundsCheck.matched": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.DuplicateClickableBoundsCheck.scanner": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.ImageContrastCheck.aj": {
+              "n": 1,
+              "mean": 34.0,
+              "std": 0.0,
+              "min": 34.0,
+              "max": 34.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.ImageContrastCheck.matched": {
+              "n": 1,
+              "mean": 17.0,
+              "std": 0.0,
+              "min": 17.0,
+              "max": 17.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.ImageContrastCheck.scanner": {
+              "n": 1,
+              "mean": 24.0,
+              "std": 0.0,
+              "min": 24.0,
+              "max": 24.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.ItemTypeLabelCheck.aj": {
+              "n": 1,
+              "mean": 63.0,
+              "std": 0.0,
+              "min": 63.0,
+              "max": 63.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.ItemTypeLabelCheck.matched": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.ItemTypeLabelCheck.scanner": {
+              "n": 1,
+              "mean": 41.0,
+              "std": 0.0,
+              "min": 41.0,
+              "max": 41.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.LabelQualityCheck.aj": {
+              "n": 1,
+              "mean": 1.0,
+              "std": 0.0,
+              "min": 1.0,
+              "max": 1.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.LabelQualityCheck.matched": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.LabelQualityCheck.scanner": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.LinkPurposeUnclearCheck.aj": {
+              "n": 1,
+              "mean": 9.0,
+              "std": 0.0,
+              "min": 9.0,
+              "max": 9.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.LinkPurposeUnclearCheck.matched": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.LinkPurposeUnclearCheck.scanner": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.RedundantDescriptionCheck.aj": {
+              "n": 1,
+              "mean": 28.0,
+              "std": 0.0,
+              "min": 28.0,
+              "max": 28.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.RedundantDescriptionCheck.matched": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.RedundantDescriptionCheck.scanner": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.SpeakableTextPresentCheck.aj": {
+              "n": 1,
+              "mean": 3.0,
+              "std": 0.0,
+              "min": 3.0,
+              "max": 3.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.SpeakableTextPresentCheck.matched": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.SpeakableTextPresentCheck.scanner": {
+              "n": 1,
+              "mean": 3.0,
+              "std": 0.0,
+              "min": 3.0,
+              "max": 3.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TextContrastCheck.aj": {
+              "n": 1,
+              "mean": 11.0,
+              "std": 0.0,
+              "min": 11.0,
+              "max": 11.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TextContrastCheck.matched": {
+              "n": 1,
+              "mean": 10.0,
+              "std": 0.0,
+              "min": 10.0,
+              "max": 10.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TextContrastCheck.scanner": {
+              "n": 1,
+              "mean": 13.0,
+              "std": 0.0,
+              "min": 13.0,
+              "max": 13.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TextTruncationCheck.aj": {
+              "n": 1,
+              "mean": 3.0,
+              "std": 0.0,
+              "min": 3.0,
+              "max": 3.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TextTruncationCheck.matched": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.TextTruncationCheck.scanner": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.TouchTargetSizeCheck.aj": {
+              "n": 1,
+              "mean": 10.0,
+              "std": 0.0,
+              "min": 10.0,
+              "max": 10.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TouchTargetSizeCheck.matched": {
+              "n": 1,
+              "mean": 4.0,
+              "std": 0.0,
+              "min": 4.0,
+              "max": 4.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TouchTargetSizeCheck.scanner": {
+              "n": 1,
+              "mean": 6.0,
+              "std": 0.0,
+              "min": 6.0,
+              "max": 6.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TraversalOrderCheck.aj": {
+              "n": 1,
+              "mean": 1.0,
+              "std": 0.0,
+              "min": 1.0,
+              "max": 1.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.TraversalOrderCheck.matched": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.TraversalOrderCheck.scanner": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.UnexposedTextCheck.aj": {
+              "n": 1,
+              "mean": 2.0,
+              "std": 0.0,
+              "min": 2.0,
+              "max": 2.0,
+              "cv": 0.0
+            },
+            "scanner.per_check_counts.UnexposedTextCheck.matched": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.per_check_counts.UnexposedTextCheck.scanner": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "scanner.precision": {
+              "n": 1,
+              "mean": 0.4921,
+              "std": 0.0,
+              "min": 0.4921,
+              "max": 0.4921,
+              "cv": 0.0
+            },
+            "scanner.precision_shared": {
+              "n": 1,
+              "mean": 0.4921,
+              "std": 0.0,
+              "min": 0.4921,
+              "max": 0.4921,
+              "cv": 0.0
+            },
+            "scanner.recall": {
+              "n": 1,
+              "mean": 0.8378,
+              "std": 0.0,
+              "min": 0.8378,
+              "max": 0.8378,
+              "cv": 0.0
+            },
+            "scanner.recall_shared": {
+              "n": 1,
+              "mean": 0.8378,
+              "std": 0.0,
+              "min": 0.8378,
+              "max": 0.8378,
+              "cv": 0.0
+            },
+            "scanner.scanner_issues_on_unshared": {
+              "n": 1,
+              "mean": 9.0,
+              "std": 0.0,
+              "min": 9.0,
+              "max": 9.0,
+              "cv": 0.0
+            },
+            "scanner.scanner_only_findings": {
+              "n": 1,
+              "mean": 9.0,
+              "std": 0.0,
+              "min": 9.0,
+              "max": 9.0,
+              "cv": 0.0
+            },
+            "scanner.scanner_only_screens": {
+              "n": 1,
+              "mean": 8.0,
+              "std": 0.0,
+              "min": 8.0,
+              "max": 8.0,
+              "cv": 0.0
+            },
+            "scanner.shared_screens": {
+              "n": 1,
+              "mean": 12.0,
+              "std": 0.0,
+              "min": 12.0,
+              "max": 12.0,
+              "cv": 0.0
+            },
+            "scanner.total_aj_issues": {
+              "n": 1,
+              "mean": 169.0,
+              "std": 0.0,
+              "min": 169.0,
+              "max": 169.0,
+              "cv": 0.0
+            },
+            "scanner.total_scanner_issues": {
+              "n": 1,
+              "mean": 87.0,
+              "std": 0.0,
+              "min": 87.0,
+              "max": 87.0,
+              "cv": 0.0
+            },
+            "scanner.true_positives": {
+              "n": 1,
+              "mean": 31.0,
+              "std": 0.0,
+              "min": 31.0,
+              "max": 31.0,
+              "cv": 0.0
+            },
+            "schema_version": {
+              "n": 1,
+              "mean": 1.0,
+              "std": 0.0,
+              "min": 1.0,
+              "max": 1.0,
+              "cv": 0.0
+            },
+            "timing_breakdown.color_analysis": {
+              "n": 1,
+              "mean": 10.6929,
+              "std": 0.0,
+              "min": 10.6929,
+              "max": 10.6929,
+              "cv": 0.0
+            },
+            "timing_breakdown.exploration_parsing": {
+              "n": 1,
+              "mean": 0.0378,
+              "std": 0.0,
+              "min": 0.0378,
+              "max": 0.0378,
+              "cv": 0.0
+            },
+            "timing_breakdown.playstore_fetch": {
+              "n": 1,
+              "mean": 0.0266,
+              "std": 0.0,
+              "min": 0.0266,
+              "max": 0.0266,
+              "cv": 0.0
+            },
+            "timing_breakdown.playstore_llm_match": {
+              "n": 1,
+              "mean": 76.9502,
+              "std": 0.0,
+              "min": 76.9502,
+              "max": 76.9502,
+              "cv": 0.0
+            },
+            "timing_breakdown.quality_metrics_llm": {
+              "n": 1,
+              "mean": 279.3873,
+              "std": 0.0,
+              "min": 279.3873,
+              "max": 279.3873,
+              "cv": 0.0
+            },
+            "timing_breakdown.report_generation": {
+              "n": 1,
+              "mean": 0.3022,
+              "std": 0.0,
+              "min": 0.3022,
+              "max": 0.3022,
+              "cv": 0.0
+            },
+            "timing_breakdown.scanner_comparison": {
+              "n": 1,
+              "mean": 151.7001,
+              "std": 0.0,
+              "min": 151.7001,
+              "max": 151.7001,
+              "cv": 0.0
+            },
+            "timing_breakdown.screen_classification": {
+              "n": 1,
+              "mean": 68.7055,
+              "std": 0.0,
+              "min": 68.7055,
+              "max": 68.7055,
+              "cv": 0.0
+            },
+            "usage_primary.calls_text": {
+              "n": 1,
+              "mean": 52.0,
+              "std": 0.0,
+              "min": 52.0,
+              "max": 52.0,
+              "cv": 0.0
+            },
+            "usage_primary.calls_vision": {
+              "n": 1,
+              "mean": 59.0,
+              "std": 0.0,
+              "min": 59.0,
+              "max": 59.0,
+              "cv": 0.0
+            },
+            "usage_primary.completion_tokens": {
+              "n": 1,
+              "mean": 24434.0,
+              "std": 0.0,
+              "min": 24434.0,
+              "max": 24434.0,
+              "cv": 0.0
+            },
+            "usage_primary.cost_usd": {
+              "n": 1,
+              "mean": 0.149362,
+              "std": 0.0,
+              "min": 0.149362,
+              "max": 0.149362,
+              "cv": 0.0
+            },
+            "usage_primary.errors": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "usage_primary.latency_seconds_total": {
+              "n": 1,
+              "mean": 376.7424,
+              "std": 0.0,
+              "min": 376.7424,
+              "max": 376.7424,
+              "cv": 0.0
+            },
+            "usage_primary.prompt_tokens": {
+              "n": 1,
+              "mean": 609950.0,
+              "std": 0.0,
+              "min": 609950.0,
+              "max": 609950.0,
+              "cv": 0.0
+            },
+            "usage_primary.total_tokens": {
+              "n": 1,
+              "mean": 634384.0,
+              "std": 0.0,
+              "min": 634384.0,
+              "max": 634384.0,
+              "cv": 0.0
+            },
+            "usage_scanner.calls_text": {
+              "n": 1,
+              "mean": 8.0,
+              "std": 0.0,
+              "min": 8.0,
+              "max": 8.0,
+              "cv": 0.0
+            },
+            "usage_scanner.calls_vision": {
+              "n": 1,
+              "mean": 13.0,
+              "std": 0.0,
+              "min": 13.0,
+              "max": 13.0,
+              "cv": 0.0
+            },
+            "usage_scanner.completion_tokens": {
+              "n": 1,
+              "mean": 16617.0,
+              "std": 0.0,
+              "min": 16617.0,
+              "max": 16617.0,
+              "cv": 0.0
+            },
+            "usage_scanner.cost_usd": {
+              "n": 1,
+              "mean": 0.183275,
+              "std": 0.0,
+              "min": 0.183275,
+              "max": 0.183275,
+              "cv": 0.0
+            },
+            "usage_scanner.errors": {
+              "n": 1,
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "cv": null
+            },
+            "usage_scanner.latency_seconds_total": {
+              "n": 1,
+              "mean": 141.8934,
+              "std": 0.0,
+              "min": 141.8934,
+              "max": 141.8934,
+              "cv": 0.0
+            },
+            "usage_scanner.prompt_tokens": {
+              "n": 1,
+              "mean": 144665.0,
+              "std": 0.0,
+              "min": 144665.0,
+              "max": 144665.0,
+              "cv": 0.0
+            },
+            "usage_scanner.total_tokens": {
+              "n": 1,
+              "mean": 161282.0,
+              "std": 0.0,
+              "min": 161282.0,
+              "max": 161282.0,
+              "cv": 0.0
+            }
+          }
+        }
+      }
+    }
+  }
+}

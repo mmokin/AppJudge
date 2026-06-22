@@ -1,0 +1,155 @@
+{
+  "27498c1f8db37ffcea1fbcd8940422a9": {
+    "screen_type": "loading",
+    "screen_label": "ABS WORKOUT splash/loading screen",
+    "has_navigation": false,
+    "interactive_elements_count": 0,
+    "confidence": 78,
+    "screen_id": "27498c1f8db37ffcea1fbcd8940422a9",
+    "is_homepage": false
+  },
+  "c8da08d50f81c3675c9d90606664f63f": {
+    "screen_type": "home",
+    "screen_label": "Abs Workout plan days list",
+    "has_navigation": true,
+    "interactive_elements_count": 8,
+    "confidence": 78,
+    "screen_id": "c8da08d50f81c3675c9d90606664f63f",
+    "is_homepage": true
+  },
+  "ac2ef30276d0ecb9a3cf3d5acae4d110": {
+    "screen_type": "content",
+    "screen_label": "Workout tip - First lesson",
+    "has_navigation": true,
+    "interactive_elements_count": 2,
+    "confidence": 78,
+    "screen_id": "ac2ef30276d0ecb9a3cf3d5acae4d110",
+    "is_homepage": false
+  },
+  "d6c719fd6cd25898b09fe29a4e49aa6d": {
+    "screen_type": "content",
+    "screen_label": "Workout plan days list (Abs Workout)",
+    "has_navigation": true,
+    "interactive_elements_count": 9,
+    "confidence": 78,
+    "screen_id": "d6c719fd6cd25898b09fe29a4e49aa6d",
+    "is_homepage": false
+  },
+  "9c85002afd9080cfd899e7d90df90ebf": {
+    "screen_type": "content",
+    "screen_label": "Tip List",
+    "has_navigation": true,
+    "interactive_elements_count": 1,
+    "confidence": 88,
+    "screen_id": "9c85002afd9080cfd899e7d90df90ebf",
+    "is_homepage": false
+  },
+  "bfeebb046c273275572c8420b699cf17": {
+    "screen_type": "error",
+    "screen_label": "System UI not responding dialog",
+    "has_navigation": true,
+    "interactive_elements_count": 2,
+    "confidence": 78,
+    "screen_id": "bfeebb046c273275572c8420b699cf17",
+    "is_homepage": false
+  },
+  "3a3d4bd42c3b95f50760f161728ea974": {
+    "screen_type": "content",
+    "screen_label": "Workout day 2 exercise list with start button",
+    "has_navigation": true,
+    "interactive_elements_count": 7,
+    "confidence": 78,
+    "screen_id": "3a3d4bd42c3b95f50760f161728ea974",
+    "is_homepage": false
+  },
+  "cc85f8c7628821830edfcc5f5f90cce4": {
+    "screen_type": "content",
+    "screen_label": "Rest Day information page",
+    "has_navigation": true,
+    "interactive_elements_count": 1,
+    "confidence": 78,
+    "screen_id": "cc85f8c7628821830edfcc5f5f90cce4",
+    "is_homepage": false
+  },
+  "68dc6fc9e3d4c1264f658baddc0fafa6": {
+    "screen_type": "home",
+    "screen_label": "Routines list",
+    "has_navigation": true,
+    "interactive_elements_count": 3,
+    "confidence": 88,
+    "screen_id": "68dc6fc9e3d4c1264f658baddc0fafa6",
+    "is_homepage": false
+  },
+  "b8dc2f608e1a867effd0929d56b6b6d8": {
+    "screen_type": "content",
+    "screen_label": "Reports history and charts",
+    "has_navigation": true,
+    "interactive_elements_count": 10,
+    "confidence": 78,
+    "screen_id": "b8dc2f608e1a867effd0929d56b6b6d8",
+    "is_homepage": false
+  },
+  "93ed3638cca040e868e4f9ef8efe84cc": {
+    "screen_type": "content",
+    "screen_label": "History calendar view",
+    "has_navigation": true,
+    "interactive_elements_count": 33,
+    "confidence": 78,
+    "screen_id": "93ed3638cca040e868e4f9ef8efe84cc",
+    "is_homepage": false
+  },
+  "3aff0dda5916757c0df11a534e27d1ad": {
+    "screen_type": "form",
+    "screen_label": "Date picker dialog (set date)",
+    "has_navigation": false,
+    "interactive_elements_count": 3,
+    "confidence": 86,
+    "screen_id": "3aff0dda5916757c0df11a534e27d1ad",
+    "is_homepage": false
+  },
+  "d6fca99339c07d5803a7c452383bc255": {
+    "screen_type": "error",
+    "screen_label": "System UI isn't responding dialog",
+    "has_navigation": false,
+    "interactive_elements_count": 2,
+    "confidence": 95,
+    "screen_id": "d6fca99339c07d5803a7c452383bc255",
+    "is_homepage": false
+  },
+  "d3c8e5db3a9cb390d4bac4a20c25d0d5": {
+    "screen_type": "form",
+    "screen_label": "Edit weight value (LB/KG) with cancel/save",
+    "has_navigation": true,
+    "interactive_elements_count": 5,
+    "confidence": 78,
+    "screen_id": "d3c8e5db3a9cb390d4bac4a20c25d0d5",
+    "is_homepage": false
+  },
+  "2714f38075a13cde34b392dfeec3e3f1": {
+    "screen_type": "error",
+    "screen_label": "System UI isn't responding dialog",
+    "has_navigation": false,
+    "interactive_elements_count": 2,
+    "confidence": 98,
+    "screen_id": "2714f38075a13cde34b392dfeec3e3f1",
+    "is_homepage": false
+  },
+  "f662540c46e5ef4c6877cdc242d7f419": {
+    "screen_type": "settings",
+    "screen_label": "Workout and voice (TTS) settings",
+    "has_navigation": true,
+    "interactive_elements_count": 10,
+    "confidence": 95,
+    "screen_id": "f662540c46e5ef4c6877cdc242d7f419",
+    "is_homepage": false
+  },
+  "24535c7a788c8a72f5e261a9cbb96c4e": {
+    "screen_type": "settings",
+    "screen_label": "Workout settings with duration picker dialog",
+    "has_navigation": true,
+    "interactive_elements_count": 6,
+    "confidence": 86,
+    "screen_id": "24535c7a788c8a72f5e261a9cbb96c4e",
+    "is_homepage": false
+  }
+}

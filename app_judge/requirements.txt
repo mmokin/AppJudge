@@ -1,0 +1,32 @@
+# Core dependencies
+numpy>=1.24.0
+scipy>=1.10.0
+scikit-learn>=1.2.0
+Pillow>=9.4.0
+networkx>=3.0
+matplotlib>=3.7.0
+
+# LLM APIs
+openai>=1.0.0
+google-generativeai>=0.3.0
+
+# Android interaction
+adb-shell>=0.4.0
+
+# Play Store scraping
+google-play-scraper>=1.2.0
+
+# XML processing (stdlib, listed for reference)
+# xml.etree.ElementTree
+
+# Web report
+jinja2>=3.1.0
+
+# Data analysis
+pandas>=2.0.0
+
+# Content Quality enrichment — readability scores (Flesch, F-K, SMOG)
+# Used by app_judge/utils/content_enrichment.py. Graceful-degrade: if the
+# package is missing, readability signals are skipped but the rest of the
+# enrichment pipeline still runs.
+textstat>=0.7.0

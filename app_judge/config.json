@@ -1,0 +1,43 @@
+{
+    "app_judge": {
+        "version": "1.0.0",
+        "description": "LLM-as-a-Judge for Automated Mobile App Quality Assessment"
+    },
+    "llm": {
+        "gpt": {
+            "primary_model": "gpt-5.4-nano"
+        },
+        "gemini": {
+            "primary_model": "gemini-2.0-flash"
+        }
+    },
+    "analysis": {
+        "max_screenshots": 15,
+        "screenshot_similarity_threshold": 0.85,
+        "exploration_timeout_minutes": 10,
+        "default_dominant_colors": 5
+    },
+    "categories": {
+        "productivity": {"weight_profile": "productivity"},
+        "mental_health": {"weight_profile": "mental_health"},
+        "fitness": {"weight_profile": "fitness"},
+        "cooking": {"weight_profile": "cooking"},
+        "education": {"weight_profile": "education"}
+    },
+    "evaluation": {
+        "rq1_min_apps": 30,
+        "rq2_min_apps": 20,
+        "rq3_repeated_assessments": 3,
+        "rq3_apps_per_category": 3,
+        "human_evaluators_target": 5,
+        "attention_check_threshold": 0.67
+    },
+    "paths": {
+        "apps_registry": "data/apps.json",
+        "playstore_cache": "data/playstore",
+        "atf_results": "data/atf_results",
+        "llm_assessments": "data/llm_assessments",
+        "human_evaluations": "data/human_evaluations",
+        "results": "data/results"
+    }
+}

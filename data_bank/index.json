@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "app": "artly",
+      "run_number": 1,
+      "run_id": "artly",
+      "sweep_id": "sweep1_gpt_primary",
+      "sweep_label": "Sweep 1 GPT primary",
+      "model_primary": "gpt-5.4-nano",
+      "timestamp_start": "2026-04-26T05:21:24.977324",
+      "path": "runs/artly__run1__gpt-5.4-nano.json"
+    },
+    {
+      "app": "artly",
+      "run_number": 2,
+      "run_id": "artly_2",
+      "sweep_id": "sweep3_gemini_cross_model",
+      "sweep_label": "Sweep 3 Gemini cross-model",
+      "model_primary": "gemini-2.5-flash-lite",
+      "timestamp_start": "2026-04-27T00:16:47.324176",
+      "path": "runs/artly__run2__gemini-2.5-flash-lite.json"
+    },
+    {
+      "app": "artly",
+      "run_number": 3,
+      "run_id": "artly_3",
+      "sweep_id": "sweep4_gemini_consistency",
+      "sweep_label": "Sweep 4 Gemini consistency",
+      "model_primary": "gemini-2.5-flash-lite",
+      "timestamp_start": "2026-04-27T04:46:48.224102",
+      "path": "runs/artly__run3__gemini-2.5-flash-lite.json"
+    },
+    {
+      "app": "artly",
+      "run_number": 4,
+      "run_id": "artly_4",
+      "sweep_id": "sweep2_gpt_consistency",
+      "sweep_label": "Sweep 2 GPT consistency",
+      "model_primary": "gpt-5.4-nano",
+      "timestamp_start": "2026-04-27T21:30:54.113177",
+      "path": "runs/artly__run4__gpt-5.4-nano.json"
+    },
+    {
+      "app": "ptsdcoach",
+      "run_number": 1,
+      "run_id": "ptsdcoach",
+      "sweep_id": "sweep1_gpt_primary",
+      "sweep_label": "Sweep 1 GPT primary",
+      "model_primary": "gpt-5.4-nano",
+      "timestamp_start": "2026-04-26T02:46:32.074940",
+      "path": "runs/ptsdcoach__run1__gpt-5.4-nano.json"
+    },
+    {
+      "app": "ptsdcoach",
+      "run_number": 2,
+      "run_id": "ptsdcoach_2",
+      "sweep_id": "sweep3_gemini_cross_model",
+      "sweep_label": "Sweep 3 Gemini cross-model",
+      "model_primary": "gemini-2.5-flash-lite",
+      "timestamp_start": "2026-04-26T18:47:08.095976",
+      "path": "runs/ptsdcoach__run2__gemini-2.5-flash-lite.json"
+    },
+    {
+      "app": "ptsdcoach",
+      "run_number": 3,
+      "run_id": "ptsdcoach_3",
+      "sweep_id": "sweep4_gemini_consistency",
+      "sweep_label": "Sweep 4 Gemini consistency",
+      "model_primary": "gemini-2.5-flash-lite",
+      "timestamp_start": "2026-04-27T02:36:22.713012",
+      "path": "runs/ptsdcoach__run3__gemini-2.5-flash-lite.json"
+    },
+    {
+      "app": "ptsdcoach",
+      "run_number": 4,
+      "run_id": "ptsdcoach_4",
+      "sweep_id": "sweep2_gpt_consistency",
+      "sweep_label": "Sweep 2 GPT consistency",
+      "model_primary": "gpt-5.4-nano",
+      "timestamp_start": "2026-04-27T19:05:37.481775",
+      "path": "runs/ptsdcoach__run4__gpt-5.4-nano.json"
+    }
+  ]
+}

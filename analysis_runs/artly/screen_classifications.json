@@ -1,0 +1,146 @@
+{
+  "3dcf2f49bb5ff17b046dd99b647fb9a9": {
+    "screen_type": "content",
+    "screen_label": "Art movements learning list",
+    "has_navigation": true,
+    "interactive_elements_count": 11,
+    "confidence": 86,
+    "screen_id": "3dcf2f49bb5ff17b046dd99b647fb9a9",
+    "is_homepage": true
+  },
+  "ce298db8fa053723a8dcc1ab18dd56e6": {
+    "screen_type": "content",
+    "screen_label": "Famous Artworks lesson page",
+    "has_navigation": true,
+    "interactive_elements_count": 5,
+    "confidence": 88,
+    "screen_id": "ce298db8fa053723a8dcc1ab18dd56e6",
+    "is_homepage": false
+  },
+  "51f0a35e9a7310cf718bb40d685c2d7f": {
+    "screen_type": "content",
+    "screen_label": "Topic page: Northern Renaissance (locked/unlock prompt)",
+    "has_navigation": true,
+    "interactive_elements_count": 4,
+    "confidence": 78,
+    "screen_id": "51f0a35e9a7310cf718bb40d685c2d7f",
+    "is_homepage": false
+  },
+  "a5300d1399c6a817fd0fb006b1f352b4": {
+    "screen_type": "error",
+    "screen_label": "System UI not responding dialog",
+    "has_navigation": true,
+    "interactive_elements_count": 2,
+    "confidence": 92,
+    "screen_id": "a5300d1399c6a817fd0fb006b1f352b4",
+    "is_homepage": false
+  },
+  "967c69972fdfa1ec75ac435fde0c1e44": {
+    "screen_type": "content",
+    "screen_label": "Hearts needed / premium lessons prompt",
+    "has_navigation": true,
+    "interactive_elements_count": 2,
+    "confidence": 78,
+    "screen_id": "967c69972fdfa1ec75ac435fde0c1e44",
+    "is_homepage": false
+  },
+  "c8257efb6e216d13dc25ee2e62fe3e97": {
+    "screen_type": "form",
+    "screen_label": "Subscription plan selection (remove ads)",
+    "has_navigation": false,
+    "interactive_elements_count": 5,
+    "confidence": 78,
+    "screen_id": "c8257efb6e216d13dc25ee2e62fe3e97",
+    "is_homepage": false
+  },
+  "c3e4d23453a3ae418f41a5393edaf6bc": {
+    "screen_type": "content",
+    "screen_label": "Artwork of the day details (St Mary Magdalene)",
+    "has_navigation": true,
+    "interactive_elements_count": 4,
+    "confidence": 78,
+    "screen_id": "c3e4d23453a3ae418f41a5393edaf6bc",
+    "is_homepage": false
+  },
+  "55d08767d66dde71e495b766e0383dff": {
+    "screen_type": "content",
+    "screen_label": "Achievements and Favorites overview",
+    "has_navigation": true,
+    "interactive_elements_count": 3,
+    "confidence": 78,
+    "screen_id": "55d08767d66dde71e495b766e0383dff",
+    "is_homepage": false
+  },
+  "9ac63a32f875d09d7f03d5849b91cae5": {
+    "screen_type": "settings",
+    "screen_label": "Sounds and notification toggles",
+    "has_navigation": false,
+    "interactive_elements_count": 3,
+    "confidence": 92,
+    "screen_id": "9ac63a32f875d09d7f03d5849b91cae5",
+    "is_homepage": false
+  },
+  "f30ed3296c5e216831c2ff94177d7be7": {
+    "screen_type": "form",
+    "screen_label": "Notification time confirmation dialog",
+    "has_navigation": false,
+    "interactive_elements_count": 2,
+    "confidence": 78,
+    "screen_id": "f30ed3296c5e216831c2ff94177d7be7",
+    "is_homepage": false
+  },
+  "57fcee7cb49597c03c41fd4d3e70b39a": {
+    "screen_type": "error",
+    "screen_label": "System UI isn't responding dialog",
+    "has_navigation": false,
+    "interactive_elements_count": 2,
+    "confidence": 92,
+    "screen_id": "57fcee7cb49597c03c41fd4d3e70b39a",
+    "is_homepage": false
+  },
+  "d122beda25f3a9a478c916ebf4845c53": {
+    "screen_type": "content",
+    "screen_label": "Learning list of art movements",
+    "has_navigation": true,
+    "interactive_elements_count": 8,
+    "confidence": 78,
+    "screen_id": "d122beda25f3a9a478c916ebf4845c53",
+    "is_homepage": false
+  },
+  "e48dfeae963ce2acd8e3522949aca11d": {
+    "screen_type": "content",
+    "screen_label": "Artwork detail page (Study of a Male Nude)",
+    "has_navigation": true,
+    "interactive_elements_count": 2,
+    "confidence": 92,
+    "screen_id": "e48dfeae963ce2acd8e3522949aca11d",
+    "is_homepage": false
+  },
+  "4c2bae18b8ce72309b1246b6e78c6eaf": {
+    "screen_type": "error",
+    "screen_label": "System UI isn't responding dialog",
+    "has_navigation": false,
+    "interactive_elements_count": 3,
+    "confidence": 92,
+    "screen_id": "4c2bae18b8ce72309b1246b6e78c6eaf",
+    "is_homepage": false
+  },
+  "1bb03666d55c868f2240c4eaae407a76": {
+    "screen_type": "content",
+    "screen_label": "Artwork detail page (St Mary Magdalene)",
+    "has_navigation": true,
+    "interactive_elements_count": 2,
+    "confidence": 88,
+    "screen_id": "1bb03666d55c868f2240c4eaae407a76",
+    "is_homepage": false
+  },
+  "15aedcfca8573e59581f306e0ef87197": {
+    "screen_type": "content",
+    "screen_label": "Art movements grid with share/review prompt modal",
+    "has_navigation": true,
+    "interactive_elements_count": 6,
+    "confidence": 78,
+    "screen_id": "15aedcfca8573e59581f306e0ef87197",
+    "is_homepage": false
+  }
+}

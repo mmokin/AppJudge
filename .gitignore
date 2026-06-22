@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.installed.cfg
+*.egg
+.eggs/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Secrets / local config
+.env
+.env.*
+*.key
+*_secret*
+credentials.json
+
+# Generated exploration / analysis output (regenerated per run)
+output/**/*
+!output/.gitkeep
+analysis_runs/**/debug_*.log
+analysis_runs/**/*.tmp
+data_bank/runs/*
+
+# APKs (third-party, not redistributable)
+apks/*.apk
+
+# Scanner exports (third-party content)
+scanner_results/**/*
+!scanner_results/.gitkeep
+
+# Build / packaging artefacts
+build/
+dist/
+*.zip

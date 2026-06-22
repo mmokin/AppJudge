@@ -1,0 +1,281 @@
+{
+  "93a19a8749c11850217510c5b918ff38": {
+    "screen_type": "form",
+    "screen_label": "Feedback prompt: Take quick survey",
+    "has_navigation": true,
+    "interactive_elements_count": 3,
+    "confidence": 78,
+    "screen_id": "93a19a8749c11850217510c5b918ff38",
+    "is_homepage": false
+  },
+  "891ae37ff842a4de413bcfc6d9987f36": {
+    "screen_type": "home",
+    "screen_label": "Track Progress",
+    "has_navigation": true,
+    "interactive_elements_count": 6,
+    "confidence": 92,
+    "screen_id": "891ae37ff842a4de413bcfc6d9987f36",
+    "is_homepage": true
+  },
+  "c3e2734e0bd8706b225e3b6aa10277b4": {
+    "screen_type": "home",
+    "screen_label": "PTSD Coach main dashboard with feature tiles and crisis resources",
+    "has_navigation": true,
+    "interactive_elements_count": 10,
+    "confidence": 86,
+    "screen_id": "c3e2734e0bd8706b225e3b6aa10277b4",
+    "is_homepage": false
+  },
+  "865a614ae78693be766902aedae6898d": {
+    "screen_type": "navigation",
+    "screen_label": "PTSD Coach navigation drawer (Home/How to Use/Personalize/etc.)",
+    "has_navigation": true,
+    "interactive_elements_count": 15,
+    "confidence": 86,
+    "screen_id": "865a614ae78693be766902aedae6898d",
+    "is_homepage": false
+  },
+  "3e1970a327544b888de4f5716cfe79e2": {
+    "screen_type": "settings",
+    "screen_label": "Reminders settings",
+    "has_navigation": true,
+    "interactive_elements_count": 4,
+    "confidence": 95,
+    "screen_id": "3e1970a327544b888de4f5716cfe79e2",
+    "is_homepage": false
+  },
+  "7d437d79dcb224eab5b5895101c717b8": {
+    "screen_type": "settings",
+    "screen_label": "Reminders settings",
+    "has_navigation": true,
+    "interactive_elements_count": 6,
+    "confidence": 96,
+    "screen_id": "7d437d79dcb224eab5b5895101c717b8",
+    "is_homepage": false
+  },
+  "29936c8448584c00a413cb5d0b57d189": {
+    "screen_type": "settings",
+    "screen_label": "Reminders settings toggles",
+    "has_navigation": true,
+    "interactive_elements_count": 3,
+    "confidence": 96,
+    "screen_id": "29936c8448584c00a413cb5d0b57d189",
+    "is_homepage": false
+  },
+  "4e26eb5c519aa22219038d9535b9bc49": {
+    "screen_type": "content",
+    "screen_label": "PTSD Coach quote and reminders screen",
+    "has_navigation": true,
+    "interactive_elements_count": 4,
+    "confidence": 78,
+    "screen_id": "4e26eb5c519aa22219038d9535b9bc49",
+    "is_homepage": false
+  },
+  "c4251ae60034f6d41dd4b481ad279b8c": {
+    "screen_type": "navigation",
+    "screen_label": "Home menu drawer (PTSD Coach)",
+    "has_navigation": true,
+    "interactive_elements_count": 10,
+    "confidence": 86,
+    "screen_id": "c4251ae60034f6d41dd4b481ad279b8c",
+    "is_homepage": false
+  },
+  "68a5a29310b654f1c658fb3fbf127ee1": {
+    "screen_type": "settings",
+    "screen_label": "Reminders settings (Assessment Reminder frequency/day/time and other reminder toggles)",
+    "has_navigation": true,
+    "interactive_elements_count": 6,
+    "confidence": 92,
+    "screen_id": "68a5a29310b654f1c658fb3fbf127ee1",
+    "is_homepage": false
+  },
+  "b2f44573fc89e4135bcadc279a2ecb28": {
+    "screen_type": "home",
+    "screen_label": "Manage symptoms (select symptom category)",
+    "has_navigation": true,
+    "interactive_elements_count": 9,
+    "confidence": 86,
+    "screen_id": "b2f44573fc89e4135bcadc279a2ecb28",
+    "is_homepage": false
+  },
+  "4303cf43583666981af2117212d9a319": {
+    "screen_type": "content",
+    "screen_label": "Manage Symptoms Help Topics",
+    "has_navigation": true,
+    "interactive_elements_count": 10,
+    "confidence": 86,
+    "screen_id": "4303cf43583666981af2117212d9a319",
+    "is_homepage": false
+  },
+  "a7e725bf2b54809a7009a859d95f44e2": {
+    "screen_type": "home",
+    "screen_label": "Manage tools and favorites",
+    "has_navigation": true,
+    "interactive_elements_count": 12,
+    "confidence": 86,
+    "screen_id": "a7e725bf2b54809a7009a859d95f44e2",
+    "is_homepage": false
+  },
+  "8ebf9ef84e41ad7865f829f3771e38be": {
+    "screen_type": "content",
+    "screen_label": "PTSD Checklist (PCL-5) information and instructions",
+    "has_navigation": true,
+    "interactive_elements_count": 1,
+    "confidence": 78,
+    "screen_id": "8ebf9ef84e41ad7865f829f3771e38be",
+    "is_homepage": false
+  },
+  "06ae689f25d3fc475241f6eb75e2609c": {
+    "screen_type": "content",
+    "screen_label": "PTSD symptoms tracking introduction",
+    "has_navigation": true,
+    "interactive_elements_count": 2,
+    "confidence": 78,
+    "screen_id": "06ae689f25d3fc475241f6eb75e2609c",
+    "is_homepage": false
+  },
+  "31659e21be46225a3c774dd59bfda687": {
+    "screen_type": "content",
+    "screen_label": "PTSD self-screen information page",
+    "has_navigation": true,
+    "interactive_elements_count": 2,
+    "confidence": 78,
+    "screen_id": "31659e21be46225a3c774dd59bfda687",
+    "is_homepage": false
+  },
+  "0b86e78e2807f63fc3a618b9eaf721ca": {
+    "screen_type": "form",
+    "screen_label": "Distress Meter prompt with info modal and continue action",
+    "has_navigation": true,
+    "interactive_elements_count": 5,
+    "confidence": 78,
+    "screen_id": "0b86e78e2807f63fc3a618b9eaf721ca",
+    "is_homepage": false
+  },
+  "04d2f4805328d8d7aa1bfe84e0040e09": {
+    "screen_type": "form",
+    "screen_label": "Distress Meter input",
+    "has_navigation": true,
+    "interactive_elements_count": 6,
+    "confidence": 93,
+    "screen_id": "04d2f4805328d8d7aa1bfe84e0040e09",
+    "is_homepage": false
+  },
+  "2590252ad32bcc7bdf3cf184a555745a": {
+    "screen_type": "content",
+    "screen_label": "Learn - PTSD resources",
+    "has_navigation": true,
+    "interactive_elements_count": 7,
+    "confidence": 78,
+    "screen_id": "2590252ad32bcc7bdf3cf184a555745a",
+    "is_homepage": false
+  },
+  "7244b075e20bdfb9a8c4f754aaa2d70b": {
+    "screen_type": "content",
+    "screen_label": "Getting Professional Help (Learn tab)",
+    "has_navigation": true,
+    "interactive_elements_count": 8,
+    "confidence": 86,
+    "screen_id": "7244b075e20bdfb9a8c4f754aaa2d70b",
+    "is_homepage": false
+  },
+  "17550e11093fec02b44673d963d09514": {
+    "screen_type": "content",
+    "screen_label": "Help - list of coping exercises",
+    "has_navigation": true,
+    "interactive_elements_count": 11,
+    "confidence": 86,
+    "screen_id": "17550e11093fec02b44673d963d09514",
+    "is_homepage": false
+  },
+  "31bf4f67ed6feb17dc1f9f4b5f6f2c23": {
+    "screen_type": "home",
+    "screen_label": "Manage - Add a Favorite",
+    "has_navigation": true,
+    "interactive_elements_count": 4,
+    "confidence": 78,
+    "screen_id": "31bf4f67ed6feb17dc1f9f4b5f6f2c23",
+    "is_homepage": false
+  },
+  "4be52b66757c4deedc89f54c54124317": {
+    "screen_type": "home",
+    "screen_label": "Support tab with crisis resources and personal support contacts",
+    "has_navigation": true,
+    "interactive_elements_count": 7,
+    "confidence": 86,
+    "screen_id": "4be52b66757c4deedc89f54c54124317",
+    "is_homepage": false
+  },
+  "f758011e5eff3897e12f813e7629250e": {
+    "screen_type": "navigation",
+    "screen_label": "Support options with contact picker sheet",
+    "has_navigation": true,
+    "interactive_elements_count": 4,
+    "confidence": 78,
+    "screen_id": "f758011e5eff3897e12f813e7629250e",
+    "is_homepage": false
+  },
+  "c73e10f6714d4e5759a34ce7f7cc5312": {
+    "screen_type": "content",
+    "screen_label": "Crisis Resources contact options",
+    "has_navigation": true,
+    "interactive_elements_count": 9,
+    "confidence": 93,
+    "screen_id": "c73e10f6714d4e5759a34ce7f7cc5312",
+    "is_homepage": false
+  },
+  "2743d23893fa0e26d02b40b9e0d9e478": {
+    "screen_type": "form",
+    "screen_label": "Choose Veteran or Civilian resources",
+    "has_navigation": true,
+    "interactive_elements_count": 3,
+    "confidence": 78,
+    "screen_id": "2743d23893fa0e26d02b40b9e0d9e478",
+    "is_homepage": false
+  },
+  "90fff6741bf69dbda2fc1b6828bec660": {
+    "screen_type": "content",
+    "screen_label": "Find Professional Care - Veteran/Civilian resources",
+    "has_navigation": true,
+    "interactive_elements_count": 7,
+    "confidence": 86,
+    "screen_id": "90fff6741bf69dbda2fc1b6828bec660",
+    "is_homepage": false
+  },
+  "dc5e66c623e79c784e3a8d1add7a416a": {
+    "screen_type": "content",
+    "screen_label": "Grow Your Support (cards)",
+    "has_navigation": true,
+    "interactive_elements_count": 4,
+    "confidence": 78,
+    "screen_id": "dc5e66c623e79c784e3a8d1add7a416a",
+    "is_homepage": false
+  },
+  "788645d172e2726822944e90caa8a620": {
+    "screen_type": "content",
+    "screen_label": "Change Your Perspective informational article",
+    "has_navigation": true,
+    "interactive_elements_count": 1,
+    "confidence": 78,
+    "screen_id": "788645d172e2726822944e90caa8a620",
+    "is_homepage": false
+  },
+  "464230e7c6fd9141261b6d6d0112bf21": {
+    "screen_type": "content",
+    "screen_label": "Distress Meter Help information",
+    "has_navigation": true,
+    "interactive_elements_count": 1,
+    "confidence": 78,
+    "screen_id": "464230e7c6fd9141261b6d6d0112bf21",
+    "is_homepage": false
+  },
+  "87bc1f284d9084b66934d34937fe23da": {
+    "screen_type": "content",
+    "screen_label": "Make Arguments Healthier - When Your Loved One is Angry",
+    "has_navigation": true,
+    "interactive_elements_count": 5,
+    "confidence": 86,
+    "screen_id": "87bc1f284d9084b66934d34937fe23da",
+    "is_homepage": false
+  }
+}

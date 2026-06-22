@@ -1,0 +1,579 @@
+{
+  "nodes": [
+    {
+      "id": "27498c1f8db37ffcea1fbcd8940422a9",
+      "name": "StartActivity",
+      "image": "states/screen_2026-03-29_005436.png",
+      "activity": "loseweight.weightloss.absworkout.activity.StartActivity",
+      "package": "absworkout.bellyfatworkout.waistworkout.abdominalworkout",
+      "structure_str": "27498c1f8db37ffcea1fbcd8940422a9",
+      "state_str": "db94f0cdcced16383e1586c2290b3e16",
+      "is_outside_app": false,
+      "label": "StartActivity (27498c...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "c8da08d50f81c3675c9d90606664f63f",
+      "name": "LWIndexActivity",
+      "image": "states/screen_2026-03-29_005446.png",
+      "activity": "loseweight.weightloss.absworkout.LWIndexActivity",
+      "package": "absworkout.bellyfatworkout.waistworkout.abdominalworkout",
+      "structure_str": "c8da08d50f81c3675c9d90606664f63f",
+      "state_str": "ccb48f54956bf99cfd98cb666911225a",
+      "is_outside_app": false,
+      "label": "LWIndexActivity (c8da08...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "ac2ef30276d0ecb9a3cf3d5acae4d110",
+      "name": "TipsActivity",
+      "image": "states/screen_2026-03-29_005459.png",
+      "activity": "loseweight.weightloss.absworkout.activity.TipsActivity",
+      "package": "absworkout.bellyfatworkout.waistworkout.abdominalworkout",
+      "structure_str": "ac2ef30276d0ecb9a3cf3d5acae4d110",
+      "state_str": "44a57f49fe04d414c9e43a6fea0b83d0",
+      "is_outside_app": false,
+      "label": "TipsActivity (ac2ef3...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "d6c719fd6cd25898b09fe29a4e49aa6d",
+      "name": "LWIndexActivity",
+      "image": "states/screen_2026-03-29_005511.png",
+      "activity": "loseweight.weightloss.absworkout.LWIndexActivity",
+      "package": "absworkout.bellyfatworkout.waistworkout.abdominalworkout",
+      "structure_str": "d6c719fd6cd25898b09fe29a4e49aa6d",
+      "state_str": "d145ca92850892cf8faacebcaffe366e",
+      "is_outside_app": false,
+      "label": "LWIndexActivity (d6c719...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "9c85002afd9080cfd899e7d90df90ebf",
+      "name": "TipsListActivity",
+      "image": "states/screen_2026-03-29_005533.png",
+      "activity": "loseweight.weightloss.absworkout.activity.TipsListActivity",
+      "package": "absworkout.bellyfatworkout.waistworkout.abdominalworkout",
+      "structure_str": "9c85002afd9080cfd899e7d90df90ebf",
+      "state_str": "21c6ff5925866a4d3ab77fc9cfe2c06e",
+      "is_outside_app": false,
+      "label": "TipsListActivity (9c8500...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "bfeebb046c273275572c8420b699cf17",
+      "name": "LWIndexActivity",
+      "image": "states/screen_2026-03-29_005653.png",
+      "activity": "loseweight.weightloss.absworkout.LWIndexActivity",
+      "package": "absworkout.bellyfatworkout.waistworkout.abdominalworkout",
+      "structure_str": "bfeebb046c273275572c8420b699cf17",
+      "state_str": "d03bae802c6d23086ee6b41badebf1b1",
+      "is_outside_app": false,
+      "label": "LWIndexActivity (bfeebb...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "3a3d4bd42c3b95f50760f161728ea974",
+      "name": "LWActionIntroActivity",
+      "image": "states/screen_2026-03-29_005715.png",
+      "activity": "loseweight.weightloss.absworkout.activity.LWActionIntroActivity",
+      "package": "absworkout.bellyfatworkout.waistworkout.abdominalworkout",
+      "structure_str": "3a3d4bd42c3b95f50760f161728ea974",
+      "state_str": "016645451d282e4c1b43b628c441c542",
+      "is_outside_app": false,
+      "label": "LWActionIntroActivity (3a3d4b...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "cc85f8c7628821830edfcc5f5f90cce4",
+      "name": "LWActionIntroActivity",
+      "image": "states/screen_2026-03-29_005801.png",
+      "activity": "loseweight.weightloss.absworkout.activity.LWActionIntroActivity",
+      "package": "absworkout.bellyfatworkout.waistworkout.abdominalworkout",
+      "structure_str": "cc85f8c7628821830edfcc5f5f90cce4",
+      "state_str": "ec5282745ee0dd33379038ef4b0f1b21",
+      "is_outside_app": false,
+      "label": "LWActionIntroActivity (cc85f8...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "68dc6fc9e3d4c1264f658baddc0fafa6",
+      "name": "LWIndexActivity",
+      "image": "states/screen_2026-03-29_020003.png",
+      "activity": "loseweight.weightloss.absworkout.LWIndexActivity",
+      "package": "absworkout.bellyfatworkout.waistworkout.abdominalworkout",
+      "structure_str": "68dc6fc9e3d4c1264f658baddc0fafa6",
+      "state_str": "cffb234d16eea67c5f2969cf4ef5d1e8",
+      "is_outside_app": false,
+      "label": "LWIndexActivity (68dc6f...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "b8dc2f608e1a867effd0929d56b6b6d8",
+      "name": "LWIndexActivity",
+      "image": "states/screen_2026-03-29_020145.png",
+      "activity": "loseweight.weightloss.absworkout.LWIndexActivity",
+      "package": "absworkout.bellyfatworkout.waistworkout.abdominalworkout",
+      "structure_str": "b8dc2f608e1a867effd0929d56b6b6d8",
+      "state_str": "cc54ce635ad1b0868a8f769137fb8fd2",
+      "is_outside_app": false,
+      "label": "LWIndexActivity (b8dc2f...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "93ed3638cca040e868e4f9ef8efe84cc",
+      "name": "LWHistoryActivity",
+      "image": "states/screen_2026-03-29_020219.png",
+      "activity": "loseweight.weightloss.absworkout.activity.LWHistoryActivity",
+      "package": "absworkout.bellyfatworkout.waistworkout.abdominalworkout",
+      "structure_str": "93ed3638cca040e868e4f9ef8efe84cc",
+      "state_str": "dd55bb76017f6d4d76ac37cf5834cdcf",
+      "is_outside_app": false,
+      "label": "LWHistoryActivity (93ed36...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "3aff0dda5916757c0df11a534e27d1ad",
+      "name": "LWHistoryActivity",
+      "image": "states/screen_2026-03-29_020325.png",
+      "activity": "loseweight.weightloss.absworkout.activity.LWHistoryActivity",
+      "package": "absworkout.bellyfatworkout.waistworkout.abdominalworkout",
+      "structure_str": "3aff0dda5916757c0df11a534e27d1ad",
+      "state_str": "b96c0058f88e400573e7684126873db9",
+      "is_outside_app": false,
+      "label": "LWHistoryActivity (3aff0d...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "d6fca99339c07d5803a7c452383bc255",
+      "name": "LWHistoryActivity",
+      "image": "states/screen_2026-03-29_020359.png",
+      "activity": "loseweight.weightloss.absworkout.activity.LWHistoryActivity",
+      "package": "absworkout.bellyfatworkout.waistworkout.abdominalworkout",
+      "structure_str": "d6fca99339c07d5803a7c452383bc255",
+      "state_str": "db374fed1910e11df41f58830858733b",
+      "is_outside_app": false,
+      "label": "LWHistoryActivity (d6fca9...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "d3c8e5db3a9cb390d4bac4a20c25d0d5",
+      "name": "LWIndexActivity",
+      "image": "states/screen_2026-03-29_020600.png",
+      "activity": "loseweight.weightloss.absworkout.LWIndexActivity",
+      "package": "absworkout.bellyfatworkout.waistworkout.abdominalworkout",
+      "structure_str": "d3c8e5db3a9cb390d4bac4a20c25d0d5",
+      "state_str": "832be6d4b500f4c3a52162762bb5e931",
+      "is_outside_app": false,
+      "label": "LWIndexActivity (d3c8e5...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "2714f38075a13cde34b392dfeec3e3f1",
+      "name": "StartActivity",
+      "image": "states/screen_2026-03-29_021918.png",
+      "activity": "loseweight.weightloss.absworkout.activity.StartActivity",
+      "package": "absworkout.bellyfatworkout.waistworkout.abdominalworkout",
+      "structure_str": "2714f38075a13cde34b392dfeec3e3f1",
+      "state_str": "53a4331ce81fae1f0baa630325fefa47",
+      "is_outside_app": false,
+      "label": "StartActivity (2714f3...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "f662540c46e5ef4c6877cdc242d7f419",
+      "name": "LWIndexActivity",
+      "image": "states/screen_2026-03-29_021941.png",
+      "activity": "loseweight.weightloss.absworkout.LWIndexActivity",
+      "package": "absworkout.bellyfatworkout.waistworkout.abdominalworkout",
+      "structure_str": "f662540c46e5ef4c6877cdc242d7f419",
+      "state_str": "d6dc6990da2a3e11cc0841e14ed10fbb",
+      "is_outside_app": false,
+      "label": "LWIndexActivity (f66254...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    },
+    {
+      "id": "24535c7a788c8a72f5e261a9cbb96c4e",
+      "name": "LWIndexActivity",
+      "image": "states/screen_2026-03-29_022015.png",
+      "activity": "loseweight.weightloss.absworkout.LWIndexActivity",
+      "package": "absworkout.bellyfatworkout.waistworkout.abdominalworkout",
+      "structure_str": "24535c7a788c8a72f5e261a9cbb96c4e",
+      "state_str": "232d6e541fbd8469a992261f75f6b4ed",
+      "is_outside_app": false,
+      "label": "LWIndexActivity (24535c...)",
+      "shape": "box",
+      "color": {
+        "background": "#ddd6fe",
+        "border": "#6d28d9"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "source": "27498c1f8db37ffcea1fbcd8940422a9",
+      "target": "c8da08d50f81c3675c9d90606664f63f",
+      "action": "ManualEvent(time=1774745676.4365551)",
+      "sequence": 2
+    },
+    {
+      "id": "e2",
+      "source": "c8da08d50f81c3675c9d90606664f63f",
+      "target": "ac2ef30276d0ecb9a3cf3d5acae4d110",
+      "action": "click: <RelativeLayout>",
+      "sequence": 3
+    },
+    {
+      "id": "e3",
+      "source": "ac2ef30276d0ecb9a3cf3d5acae4d110",
+      "target": "d6c719fd6cd25898b09fe29a4e49aa6d",
+      "action": "click: <ImageButton>",
+      "sequence": 4
+    },
+    {
+      "id": "e4",
+      "source": "ac2ef30276d0ecb9a3cf3d5acae4d110",
+      "target": "d6c719fd6cd25898b09fe29a4e49aa6d",
+      "action": "KeyEvent(state=44a57f49fe04d414c9e43a6fea0b83d0, name=BACK)",
+      "sequence": 8
+    },
+    {
+      "id": "e5",
+      "source": "ac2ef30276d0ecb9a3cf3d5acae4d110",
+      "target": "9c85002afd9080cfd899e7d90df90ebf",
+      "action": "click: <Button>",
+      "sequence": 6
+    },
+    {
+      "id": "e6",
+      "source": "ac2ef30276d0ecb9a3cf3d5acae4d110",
+      "target": "bfeebb046c273275572c8420b699cf17",
+      "action": "click: <ImageButton>",
+      "sequence": 26
+    },
+    {
+      "id": "e7",
+      "source": "ac2ef30276d0ecb9a3cf3d5acae4d110",
+      "target": "b8dc2f608e1a867effd0929d56b6b6d8",
+      "action": "click: <ImageButton>",
+      "sequence": 34
+    },
+    {
+      "id": "e8",
+      "source": "ac2ef30276d0ecb9a3cf3d5acae4d110",
+      "target": "f662540c46e5ef4c6877cdc242d7f419",
+      "action": "click: <ImageButton>",
+      "sequence": 93
+    },
+    {
+      "id": "e9",
+      "source": "d6c719fd6cd25898b09fe29a4e49aa6d",
+      "target": "ac2ef30276d0ecb9a3cf3d5acae4d110",
+      "action": "click: <RelativeLayout>",
+      "sequence": 5
+    },
+    {
+      "id": "e10",
+      "source": "d6c719fd6cd25898b09fe29a4e49aa6d",
+      "target": "bfeebb046c273275572c8420b699cf17",
+      "action": "click: <LinearLayout>",
+      "sequence": 9
+    },
+    {
+      "id": "e11",
+      "source": "d6c719fd6cd25898b09fe29a4e49aa6d",
+      "target": "3a3d4bd42c3b95f50760f161728ea974",
+      "action": "click: <LinearLayout>",
+      "sequence": 11
+    },
+    {
+      "id": "e12",
+      "source": "d6c719fd6cd25898b09fe29a4e49aa6d",
+      "target": "cc85f8c7628821830edfcc5f5f90cce4",
+      "action": "click: <LinearLayout>",
+      "sequence": 15
+    },
+    {
+      "id": "e13",
+      "source": "d6c719fd6cd25898b09fe29a4e49aa6d",
+      "target": "cc85f8c7628821830edfcc5f5f90cce4",
+      "action": "click: <LinearLayout>",
+      "sequence": 23
+    },
+    {
+      "id": "e14",
+      "source": "d6c719fd6cd25898b09fe29a4e49aa6d",
+      "target": "68dc6fc9e3d4c1264f658baddc0fafa6",
+      "action": "click: <TextView>Routines</TextView>",
+      "sequence": 25
+    },
+    {
+      "id": "e15",
+      "source": "d6c719fd6cd25898b09fe29a4e49aa6d",
+      "target": "b8dc2f608e1a867effd0929d56b6b6d8",
+      "action": "click: <TextView>Reports</TextView>",
+      "sequence": 33
+    },
+    {
+      "id": "e16",
+      "source": "d6c719fd6cd25898b09fe29a4e49aa6d",
+      "target": "f662540c46e5ef4c6877cdc242d7f419",
+      "action": "click: <TextView>Settings</TextView>",
+      "sequence": 92
+    },
+    {
+      "id": "e17",
+      "source": "9c85002afd9080cfd899e7d90df90ebf",
+      "target": "ac2ef30276d0ecb9a3cf3d5acae4d110",
+      "action": "click: <ImageButton>",
+      "sequence": 7
+    },
+    {
+      "id": "e18",
+      "source": "bfeebb046c273275572c8420b699cf17",
+      "target": "d6c719fd6cd25898b09fe29a4e49aa6d",
+      "action": "click: <Button>Close app</Button>",
+      "sequence": 10
+    },
+    {
+      "id": "e19",
+      "source": "bfeebb046c273275572c8420b699cf17",
+      "target": "68dc6fc9e3d4c1264f658baddc0fafa6",
+      "action": "click: <Button>Wait</Button>",
+      "sequence": 27
+    },
+    {
+      "id": "e20",
+      "source": "bfeebb046c273275572c8420b699cf17",
+      "target": "d3c8e5db3a9cb390d4bac4a20c25d0d5",
+      "action": "click: <Button>Close app</Button>",
+      "sequence": 55
+    },
+    {
+      "id": "e21",
+      "source": "bfeebb046c273275572c8420b699cf17",
+      "target": "24535c7a788c8a72f5e261a9cbb96c4e",
+      "action": "click: <Button>Close app</Button>",
+      "sequence": 108
+    },
+    {
+      "id": "e22",
+      "source": "3a3d4bd42c3b95f50760f161728ea974",
+      "target": "d6c719fd6cd25898b09fe29a4e49aa6d",
+      "action": "click: <ImageButton>",
+      "sequence": 12
+    },
+    {
+      "id": "e23",
+      "source": "cc85f8c7628821830edfcc5f5f90cce4",
+      "target": "d6c719fd6cd25898b09fe29a4e49aa6d",
+      "action": "click: <ImageButton>",
+      "sequence": 16
+    },
+    {
+      "id": "e24",
+      "source": "cc85f8c7628821830edfcc5f5f90cce4",
+      "target": "d6c719fd6cd25898b09fe29a4e49aa6d",
+      "action": "click: <FrameLayout>",
+      "sequence": 24
+    },
+    {
+      "id": "e25",
+      "source": "68dc6fc9e3d4c1264f658baddc0fafa6",
+      "target": "ac2ef30276d0ecb9a3cf3d5acae4d110",
+      "action": "click: <RelativeLayout>",
+      "sequence": 26
+    },
+    {
+      "id": "e26",
+      "source": "68dc6fc9e3d4c1264f658baddc0fafa6",
+      "target": "3a3d4bd42c3b95f50760f161728ea974",
+      "action": "click: <RelativeLayout>",
+      "sequence": 28
+    },
+    {
+      "id": "e27",
+      "source": "68dc6fc9e3d4c1264f658baddc0fafa6",
+      "target": "d6c719fd6cd25898b09fe29a4e49aa6d",
+      "action": "click: <TextView>Training</TextView>",
+      "sequence": 32
+    },
+    {
+      "id": "e28",
+      "source": "3a3d4bd42c3b95f50760f161728ea974",
+      "target": "68dc6fc9e3d4c1264f658baddc0fafa6",
+      "action": "click: <ImageButton>",
+      "sequence": 29
+    },
+    {
+      "id": "e29",
+      "source": "b8dc2f608e1a867effd0929d56b6b6d8",
+      "target": "ac2ef30276d0ecb9a3cf3d5acae4d110",
+      "action": "click: <RelativeLayout>",
+      "sequence": 34
+    },
+    {
+      "id": "e30",
+      "source": "b8dc2f608e1a867effd0929d56b6b6d8",
+      "target": "93ed3638cca040e868e4f9ef8efe84cc",
+      "action": "click: <TextView>History</TextView>",
+      "sequence": 35
+    },
+    {
+      "id": "e31",
+      "source": "b8dc2f608e1a867effd0929d56b6b6d8",
+      "target": "93ed3638cca040e868e4f9ef8efe84cc",
+      "action": "click: <LinearLayout>",
+      "sequence": 37
+    },
+    {
+      "id": "e32",
+      "source": "b8dc2f608e1a867effd0929d56b6b6d8",
+      "target": "93ed3638cca040e868e4f9ef8efe84cc",
+      "action": "click: <Button>RECORDS</Button>",
+      "sequence": 40
+    },
+    {
+      "id": "e33",
+      "source": "b8dc2f608e1a867effd0929d56b6b6d8",
+      "target": "d3c8e5db3a9cb390d4bac4a20c25d0d5",
+      "action": "click: <ImageView>",
+      "sequence": 47
+    },
+    {
+      "id": "e34",
+      "source": "93ed3638cca040e868e4f9ef8efe84cc",
+      "target": "b8dc2f608e1a867effd0929d56b6b6d8",
+      "action": "click: <ImageButton>",
+      "sequence": 36
+    },
+    {
+      "id": "e35",
+      "source": "93ed3638cca040e868e4f9ef8efe84cc",
+      "target": "3aff0dda5916757c0df11a534e27d1ad",
+      "action": "click: <TextView>2026/02</TextView>",
+      "sequence": 41
+    },
+    {
+      "id": "e36",
+      "source": "3aff0dda5916757c0df11a534e27d1ad",
+      "target": "d6fca99339c07d5803a7c452383bc255",
+      "action": "click: <Button>Apr</Button>",
+      "sequence": 42
+    },
+    {
+      "id": "e37",
+      "source": "3aff0dda5916757c0df11a534e27d1ad",
+      "target": "93ed3638cca040e868e4f9ef8efe84cc",
+      "action": "click: <Button>CANCEL</Button>",
+      "sequence": 44
+    },
+    {
+      "id": "e38",
+      "source": "d6fca99339c07d5803a7c452383bc255",
+      "target": "3aff0dda5916757c0df11a534e27d1ad",
+      "action": "click: <Button>Close app</Button>",
+      "sequence": 43
+    },
+    {
+      "id": "e39",
+      "source": "d3c8e5db3a9cb390d4bac4a20c25d0d5",
+      "target": "bfeebb046c273275572c8420b699cf17",
+      "action": "click: <ImageView>",
+      "sequence": 55
+    },
+    {
+      "id": "e40",
+      "source": "2714f38075a13cde34b392dfeec3e3f1",
+      "target": "d6c719fd6cd25898b09fe29a4e49aa6d",
+      "action": "click: <Button>Close app</Button>",
+      "sequence": 91
+    },
+    {
+      "id": "e41",
+      "source": "f662540c46e5ef4c6877cdc242d7f419",
+      "target": "ac2ef30276d0ecb9a3cf3d5acae4d110",
+      "action": "click: <RelativeLayout>",
+      "sequence": 93
+    },
+    {
+      "id": "e42",
+      "source": "f662540c46e5ef4c6877cdc242d7f419",
+      "target": "24535c7a788c8a72f5e261a9cbb96c4e",
+      "action": "click: <RelativeLayout>",
+      "sequence": 94
+    },
+    {
+      "id": "e43",
+      "source": "24535c7a788c8a72f5e261a9cbb96c4e",
+      "target": "bfeebb046c273275572c8420b699cf17",
+      "action": "click: <ImageButton>",
+      "sequence": 108
+    }
+  ]
+}

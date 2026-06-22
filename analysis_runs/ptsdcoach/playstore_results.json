@@ -1,0 +1,236 @@
+{
+  "metadata": {
+    "package_name": "is.vertical.ptsdcoach",
+    "app_name": "PTSD Coach",
+    "rating": 4.5731707,
+    "rating_count": 2928,
+    "review_count": 946,
+    "installs": "100,000+",
+    "category": "Health & Fitness",
+    "developer": "US Department of Veterans Affairs (VA)",
+    "description": "PTSD Coach was designed for Veterans and military Servicemembers who have, or may have, Posttraumatic Stress Disorder (PTSD). This app provides users with education about PTSD, information about professional care, a self-assessment for PTSD, opportunities to find support, and tools that can help users manage the stresses of daily life with PTSD. Tools range from relaxation skills and positive self-talk to anger management and other common self-help strategies. Users can customize tools based on ",
+    "icon_url": "https://play-lh.googleusercontent.com/DyMKKKOr7oNzPYd8ZbazDFpZese2_JxpjTt4n4bNpp3YHAugaHI3PhTOqXz08-2GvxIA3mZAovfEXv8qZbKu",
+    "content_rating": "Everyone",
+    "updated": 1769023896,
+    "version": "4.0.0",
+    "min_android": ""
+  },
+  "review_analysis": {
+    "categories": {
+      "crashes": {
+        "review_count": 3,
+        "verified_count": 3,
+        "keyword_count": 0,
+        "keyword_candidate_count": 5,
+        "reviews": [
+          {
+            "content": "the safety plan part of the app is not working and the app keeps stopping. Otherwise this is a very useful tools I will be informing my clients about.",
+            "score": 3,
+            "thumbsUpCount": 1,
+            "keyword": "not working",
+            "llm_reason": "It explicitly says the app \u201ckeeps stopping,\u201d indicating an unexpected malfunction consistent with crashing/stopping.",
+            "llm_verified": true
+          },
+          {
+            "content": "This app could be for everyone as well, however, it says it is for VA citizens only. If As soon as I reinstalled this on my tablet, it crashes. (On my phone this app won't crash, thank you.)",
+            "score": 2,
+            "thumbsUpCount": 15,
+            "keyword": "crashes",
+            "llm_reason": "The reviewer reports a real malfunction: after reinstalling on their tablet, the app \u201ccrashes\u201d (unexpectedly closes/doesn\u2019t work).",
+            "llm_verified": true
+          },
+          {
+            "content": "I believe this app has PTSD it keep crashing so much ,fix it before I remove myself from it",
+            "score": 3,
+            "thumbsUpCount": 17,
+            "keyword": "crashing",
+            "llm_reason": "The reviewer explicitly says the app \u201ckeep crashing so much,\u201d indicating an actual malfunction (unexpected crashing).",
+            "llm_verified": true
+          }
+        ],
+        "aj_also_flagged": false,
+        "aj_check_classes": [],
+        "crash_data_confirms": false,
+        "corroborated": false,
+        "evidence": []
+      },
+      "accessibility": {
+        "review_count": 3,
+        "verified_count": 1,
+        "keyword_count": 2,
+        "keyword_candidate_count": 3,
+        "reviews": [
+          {
+            "content": "Helps a little - too bright, needs a dark mode especially for night use. Once a favorite is added, the only way to remove it is to uninstall the app and reinstall the app. It does not appear to track and it appears to be completely private. This review is totally public.",
+            "score": 4,
+            "thumbsUpCount": 1,
+            "keyword": "too bright",
+            "llm_reason": "Mentions needing a dark mode for night use due to the app being 'too bright,' which is a readability/visual accessibility issue (contrast/brightness).",
+            "llm_verified": true
+          },
+          {
+            "content": "They have a lot of activities but some of them move too fast, or the speaker sounds angry and aggressive, as opposed to calm. I noticed my anxiety increased after some of the activities. In contrast, I also have a life time membership to the Calm app and Headspace, and I find those mindfulness and meditation apps to be more beneficial that this one. I was recently diagnosed with PTSD and had high hopes for this app but maybe it's geared more towards veterans who are used to taking orders",
+            "score": 2,
+            "thumbsUpCount": 7,
+            "keyword": "contrast",
+            "llm_verified": false
+          },
+          {
+            "content": "Like the tracking. Only wish there was a night mode.",
+            "score": 4,
+            "thumbsUpCount": 10,
+            "keyword": "night mode",
+            "llm_verified": false
+          }
+        ],
+        "aj_also_flagged": true,
+        "aj_check_classes": [
+          "TextContrastCheck",
+          "SpeakableTextPresentCheck",
+          "ImageContrastCheck",
+          "ItemTypeLabelCheck",
+          "TouchTargetSizeCheck"
+        ],
+        "crash_data_confirms": false,
+        "corroborated": true,
+        "evidence": [
+          "App Judge found 136 related issues algorithmically"
+        ]
+      },
+      "content_quality": {
+        "review_count": 3,
+        "verified_count": 3,
+        "keyword_count": 0,
+        "keyword_candidate_count": 46,
+        "reviews": [
+          {
+            "content": "I believe it is helpful for veterans to help assess if their behavioral and mental issues could be symptoms of PTSD and give them an opportunity to reach out for help. For me personally the app isnt a viable long term treatment tool. Without psychological counseling and professional treatment this app is not very helpful past the assessment stage. It could be effective as an aid if used in conjunction with a CBT -1 treatment program. I can't truthfully say this app has helped my PTSD",
+            "score": 4,
+            "thumbsUpCount": 52,
+            "keyword": "very helpful",
+            "llm_reason": "The reviewer comments on usefulness and effectiveness of the app\u2019s information/content, stating it isn\u2019t viable long-term treatment and is not very helpful past the assessment stage.",
+            "llm_verified": true
+          },
+          {
+            "content": "The same literature and self assessments available on Google. It's not helpful.",
+            "score": 2,
+            "thumbsUpCount": 64,
+            "keyword": "not helpful",
+            "llm_reason": "It explicitly says the content is \u201cnot helpful,\u201d comparing it to material available on Google, which is a direct complaint about usefulness/quality of the app\u2019s information.",
+            "llm_verified": true
+          },
+          {
+            "content": "Very helpful. Makes me feel there are answers. However dates of battles and participating in death continues to trouble me.",
+            "score": 5,
+            "thumbsUpCount": 5,
+            "keyword": "very helpful",
+            "llm_reason": "The reviewer says the app is helpful but that the dates of battles and participation in death \u201ctrouble\u201d them, implying inaccurate or unclear information.",
+            "llm_verified": true
+          }
+        ],
+        "aj_also_flagged": false,
+        "aj_check_classes": [],
+        "crash_data_confirms": false,
+        "corroborated": false,
+        "evidence": []
+      },
+      "visual_design": {
+        "review_count": 0,
+        "verified_count": 0,
+        "keyword_count": 0,
+        "keyword_candidate_count": 0,
+        "reviews": [],
+        "aj_also_flagged": false,
+        "aj_check_classes": [],
+        "crash_data_confirms": false,
+        "corroborated": false,
+        "evidence": []
+      },
+      "navigation_clarity": {
+        "review_count": 3,
+        "verified_count": 1,
+        "keyword_count": 2,
+        "keyword_candidate_count": 9,
+        "reviews": [
+          {
+            "content": "Changed from 5* to 2*. The new app may look shiny from a developer's view but is much less useful for me. When I need support I don't need to go through screen after screen of options. I need to access the tools I need. The old app was easy to navigate. My anxiety actually increases trying to navigate to new app. I will use this until I find a better option. It feels like the redesign was done without users input. Very disappointed.",
+            "score": 2,
+            "thumbsUpCount": 2,
+            "keyword": "easy to navigate",
+            "llm_reason": "Mentions the redesign makes it harder to access tools, requiring going through many screens/options, and that the old app was easy to navigate\u2014difficulty finding the needed features.",
+            "llm_verified": true
+          },
+          {
+            "content": "So nice that it's free, add free, and is very easy to navigate, even for someone like me who is not tech savvy at all. My favorite thing is that it can track your progress (or lack thereof) and it tracks what tools help and what tools don't. It has been a huge part of my recovery from C-PTSD. I'm so thankful my therapist told me about it.",
+            "score": 5,
+            "thumbsUpCount": 2,
+            "keyword": "easy to navigate",
+            "llm_verified": false
+          },
+          {
+            "content": "This app isn't just for veterans. It's an app for anyone struggling with mental health. It's easy to navigate, there's multiple ways to manage your symptoms, and you can personalize it to match what you need and what helps. ex: You need to calm down from a panic attack and ask to look at pictures that help you. You can import your own photos (I use events with friends or scenery that I liked) that helps you calm down and think of happier times. Start here.",
+            "score": 5,
+            "thumbsUpCount": 1,
+            "keyword": "easy to navigate",
+            "llm_verified": false
+          }
+        ],
+        "aj_also_flagged": true,
+        "aj_check_classes": [
+          "LinkPurposeUnclearCheck",
+          "DuplicateClickableBoundsCheck"
+        ],
+        "crash_data_confirms": false,
+        "corroborated": true,
+        "evidence": [
+          "App Judge found 13 related issues algorithmically"
+        ]
+      },
+      "overall_ux": {
+        "review_count": 3,
+        "verified_count": 3,
+        "keyword_count": 0,
+        "keyword_candidate_count": 59,
+        "reviews": [
+          {
+            "content": "During a recent crisis I used grounding and thought shifting through the app, it made me feel like the people who put the app together \"get it\" in a way that most people don't. When stress is high it's hard to remember what tools I have and where to find them, the app uses the same strategies I'm learning in therapy and it feels seamless to use it when I need it. Explore the app before you need it, there are a lot of options and it's easier to find what works for you when you're calm and safe.",
+            "score": 5,
+            "thumbsUpCount": 544,
+            "keyword": "seamless",
+            "llm_reason": "The reviewer describes a holistic experience of using the app during stress, emphasizing ease of finding and using tools and overall satisfaction (\u201cfeels seamless to use it when I need it\u201d).",
+            "llm_verified": true
+          },
+          {
+            "content": "Amazing app, no add-on costs. You can track your overall mental health and PTSD symptoms over time. Great for those with depression and anxiety too. You can connect to Vets if you want. There is no pressure. I get in my head and this helps me crawl out. A lot of different therapies, like sound, music, guided meditation, sayings, pictures, customizable pics, and this helps.",
+            "score": 5,
+            "thumbsUpCount": 1041,
+            "keyword": "amazing app",
+            "llm_reason": "The review describes a holistic overall experience (helpful, no pressure, easy to use) rather than a single specific issue.",
+            "llm_verified": true
+          },
+          {
+            "content": "I love this app. When i first used it. It wasnt that helpful. But now. When i took the time to learn what it can do amd help improve. Mental stability and clarity. It's saved my life in the mor ings with inspirational quotes. I love how there are soo many tools to us at disposal. And if things get really worry some i can instantly connect with a rep to help me through my tough time. This app helps every day and on the really bad days its a mood lifter when i have no where else to turn too.",
+            "score": 5,
+            "thumbsUpCount": 142,
+            "keyword": "love this app",
+            "llm_reason": "The reviewer describes a holistic overall experience (initially not helpful, then improved, mental stability/clarity, many tools, ability to connect with a rep), which reflects general satisfaction and ease of use rather than a single specific issue.",
+            "llm_verified": true
+          }
+        ],
+        "aj_also_flagged": false,
+        "aj_check_classes": [],
+        "crash_data_confirms": false,
+        "corroborated": false,
+        "evidence": []
+      }
+    },
+    "total_reviews_analysed": 400,
+    "total_keyword_candidates": 122,
+    "total_verified": 11,
+    "total_keyword_shown": 4,
+    "corroborated_categories": 2,
+    "methodology": "keyword_prefilter + llm_verification + data_corroboration"
+  },
+  "aj_overall_score": 50.5,
+  "playstore_rating": 4.5731707
+}
