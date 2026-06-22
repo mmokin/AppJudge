@@ -2,9 +2,16 @@
 
 > Automated mobile app quality assessment via hybrid algorithmic + LLM analysis.
 
-[Watch the demo](https://github.com/mmokin/AppJudge/raw/main/docs/demo.mp4) · [Read the dissertation (PDF)](docs/App_Judge_Dissertation.pdf)
+[Read the dissertation (PDF)](docs/App_Judge_Dissertation.pdf) · [Download the demo video (51 MB)](docs/demo.mp4)
 
-<video src="https://github.com/mmokin/AppJudge/raw/main/docs/demo.mp4" controls width="100%"></video>
+<!--
+  ─── INLINE VIDEO PLAYER ───
+  GitHub only renders <video> tags whose src is on its user-attachments CDN
+  (https://github.com/user-attachments/assets/UUID). To get the inline player,
+  edit this README in the GitHub web editor and drag-drop docs/demo.mp4 into
+  the editor on the line below — GitHub uploads it and inserts a working
+  <video> tag automatically.
+-->
 
 ## Overview
 
