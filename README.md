@@ -4,20 +4,12 @@
 
 [Read the dissertation (PDF)](docs/App_Judge_Dissertation.pdf) · [Download the demo video (51 MB)](docs/demo.mp4)
 
-<!--
-  ─── INLINE VIDEO PLAYER ───
-  GitHub only renders <video> tags whose src is on its user-attachments CDN
-  (https://github.com/user-attachments/assets/UUID). To get the inline player,
-  edit this README in the GitHub web editor and drag-drop docs/demo.mp4 into
-  the editor on the line below — GitHub uploads it and inserts a working
-  <video> tag automatically.
--->
 
 ## Overview
 
-App Judge is the final-year BSc Computer Science dissertation project of Michael Alelegn at King's College London (2026). It evaluates Android applications across five quality dimensions — accessibility, navigation, visual design, content quality, and user experience — by combining a deterministic algorithmic pipeline with a structured LLM analysis stage.
+App Judge is the final-year BSc Computer Science dissertation project of Michael Alelegn at King's College London (2026). It evaluates Android applications across five quality dimensions accessibility, navigation, visual design, content quality, and user experience by combining a deterministic algorithmic pipeline with a structured LLM analysis stage.
 
-The system drives an Android emulator using a modified [DroidBot](https://github.com/honeynet/droidbot) exploration engine, captures screenshots and view hierarchies, runs algorithmic checks (contrast ratios, touch target sizes, navigation structure), and feeds the extracted evidence to an LLM that interprets findings, flags semantic issues, and produces an interactive HTML report.
+The system drives ADB connected to an emulator using a modified [DroidBot](https://github.com/honeynet/droidbot) exploration engine, captures screenshots and view hierarchies, runs algorithmic checks (contrast ratios, touch target sizes, navigation structure), and feeds the extracted evidence to an LLM that interprets findings, flags semantic issues, and produces an interactive HTML report.
 
 The core thesis contribution is the hybrid architecture: deterministic algorithms produce precise measurements that pure LLM approaches cannot reliably make, while the LLM stage adds the semantic interpretation that pure algorithmic tools (like Google Accessibility Scanner) cannot.
 
@@ -33,7 +25,7 @@ The system was evaluated on **30 Android apps across 5 categories** (mental heal
 
 ## Dissertation
 
-The full dissertation — *"App Judge: Automated Quality Assessment for Mobile Applications Using Hybrid Algorithmic and LLM-Based Methods"* — is in [`docs/App_Judge_Dissertation.pdf`](docs/App_Judge_Dissertation.pdf). Submitted in partial fulfilment of the BSc Computer Science degree at King's College London (module 6CCS3PRJ), supervised by Dr Mohammadreza Mousavi.
+The full dissertation — *"App Judge: Automated Quality Assessment for Mobile Applications Using Hybrid Algorithmic and LLM-Based Methods"* — is in [`docs/App_Judge_Dissertation.pdf`](docs/App_Judge_Dissertation.pdf). Submitted in partial fulfilment of the BSc Computer Science degree at King's College London (module 6CCS3PRJ).
 
 ## Acknowledgements
 
